@@ -9,17 +9,18 @@ BLUE := \033[0;34m
 NC := \033[0m # No Color
 
 # Source files
-MAIN_DOC := Cochise_County_Building_Code_2015_IBC_Professional.md
-QUICK_REF := Quick_Reference_Guide.md
-WEASYPRINT_CSS := weasyprint_style.css
-XELATEX_YAML := xelatex_template.yaml
+MAIN_DOC := src/markdown/Cochise_County_Building_Code_2015_IBC_Professional.md
+QUICK_REF := src/markdown/Quick_Reference_Guide.md
+WEASYPRINT_CSS := src/styles/weasyprint_style.css
+XELATEX_YAML := src/templates/xelatex_template.yaml
 
 # Output files
-MAIN_WEASY := Cochise_County_Building_Code_2015_IBC_Professional_weasyprint.pdf
-MAIN_XELATEX := Cochise_County_Building_Code_2015_IBC_Professional_xelatex.pdf
-MAIN_HTML := Cochise_County_Building_Code_2015_IBC_Professional.html
-QUICK_WEASY := Quick_Reference_Guide_weasyprint.pdf
-QUICK_XELATEX := Quick_Reference_Guide_xelatex.pdf
+OUTPUT_DIR := output
+MAIN_WEASY := $(OUTPUT_DIR)/Cochise_County_Building_Code_2015_IBC_Professional_weasyprint.pdf
+MAIN_XELATEX := $(OUTPUT_DIR)/Cochise_County_Building_Code_2015_IBC_Professional_xelatex.pdf
+MAIN_HTML := $(OUTPUT_DIR)/Cochise_County_Building_Code_2015_IBC_Professional.html
+QUICK_WEASY := $(OUTPUT_DIR)/Quick_Reference_Guide_weasyprint.pdf
+QUICK_XELATEX := $(OUTPUT_DIR)/Quick_Reference_Guide_xelatex.pdf
 
 # Check for required and optional tools
 PANDOC := $(shell command -v pandoc 2> /dev/null)

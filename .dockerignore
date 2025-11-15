@@ -1,6 +1,7 @@
 # Docker ignore file - exclude unnecessary files from build context
 
 # Generated outputs
+output/
 *.pdf
 *.html
 *.zip

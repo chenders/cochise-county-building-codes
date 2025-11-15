@@ -1,10 +1,11 @@
-# Large PDF outputs (can be regenerated)
+# Generated outputs (keep output directory structure)
+output/*.pdf
+output/*.html
+output/*.zip
+
+# Old location outputs (if any remain)
 *.pdf
-
-# Large HTML outputs
 *.html
-
-# Zip archives
 *.zip
 
 # Python cache

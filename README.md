@@ -255,32 +255,43 @@ Use the [Quick Start](#quick-start) commands to generate final PDFs.
 
 ```
 building-codes/
-├── README.md                          # This file
-├── CLAUDE.md                          # Project specification
-├── PROFESSIONAL_FORMATTING_SUMMARY.md # Implementation docs
+├── README.md                   # Project documentation
+├── Makefile                    # Build automation
+├── Dockerfile                  # Docker containerization
+├── docker-compose.yml          # Docker Compose configuration
+├── .gitignore                  # Git ignore patterns
+├── .dockerignore               # Docker ignore patterns
 │
-├── Source Documents
-│   ├── Cochise_County_Building_Code_2015_IBC_Professional.md  # Main document
-│   ├── Quick_Reference_Guide.md                              # Quick reference
-│   └── Cross_Reference_Index.md                              # Cross-reference
+├── docs/                       # Documentation
+│   ├── CLAUDE.md              # Project specification
+│   └── PROFESSIONAL_FORMATTING_SUMMARY.md
 │
-├── Output PDFs
-│   ├── Cochise_County_Building_Code_2015_IBC_Professional_weasyprint.pdf
-│   ├── Cochise_County_Building_Code_2015_IBC_Professional_xelatex.pdf
-│   ├── Cochise_County_Building_Code_2015_IBC_Professional.html
-│   ├── Quick_Reference_Guide_weasyprint.pdf
-│   └── Quick_Reference_Guide_XeLaTeX.pdf
+├── src/                        # Source files
+│   ├── markdown/              # Source documents
+│   │   ├── Cochise_County_Building_Code_2015_IBC_Professional.md
+│   │   ├── Quick_Reference_Guide.md
+│   │   └── Cross_Reference_Index.md
+│   ├── styles/                # CSS stylesheets
+│   │   ├── weasyprint_style.css
+│   │   └── professional_style.css
+│   └── templates/             # Document templates
+│       ├── xelatex_template.yaml
+│       └── professional_template.yaml
 │
-├── Styles & Templates
-│   ├── weasyprint_style.css          # WeasyPrint CSS
-│   ├── professional_style.css        # Original CSS
-│   └── xelatex_template.yaml         # XeLaTeX template
+├── data/                       # Parsed data
+│   └── parsed_amendments.json
 │
-└── Scripts
-    ├── extract_ibc_full.py            # Extract IBC from ICC website
-    ├── parse_amendments.py            # Parse county amendments
-    ├── build_full_document.py         # Combine IBC + amendments
-    └── apply_professional_formatting.py  # Apply styling
+├── scripts/                    # Build scripts
+│   ├── extract_ibc_full.py
+│   ├── parse_amendments.py
+│   ├── build_full_document.py
+│   ├── apply_professional_formatting.py
+│   └── ... (additional utility scripts)
+│
+└── output/                     # Generated files (gitignored)
+    ├── *_weasyprint.pdf
+    ├── *_xelatex.pdf
+    └── *.html
 ```
 
 ## Professional Formatting Features

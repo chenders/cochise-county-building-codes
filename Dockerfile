@@ -31,11 +31,9 @@ RUN pip3 install --no-cache-dir \
 # Set working directory
 WORKDIR /workspace
 
-# Copy source files
-COPY *.md ./
-COPY *.css ./
-COPY *.yaml ./
-COPY parsed_amendments.json ./
+# Copy source files with new structure
+COPY src/ ./src/
+COPY data/ ./data/
 COPY Makefile ./
 
 # Default command: build using make
@@ -63,10 +61,9 @@ RUN pip3 install --no-cache-dir weasyprint
 
 WORKDIR /workspace
 
-COPY *.md ./
-COPY *.css ./
-COPY *.yaml ./
-COPY parsed_amendments.json ./
+# Copy source files with new structure
+COPY src/ ./src/
+COPY data/ ./data/
 COPY Makefile ./
 
 # Default command: build with WeasyPrint
