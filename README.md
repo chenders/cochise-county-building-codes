@@ -1,529 +1,169 @@
-# Cochise County Building Code - Professional Documentation Project
+# Cochise County Building Code - Professional Documentation
 
-A comprehensive, professionally-formatted building code document combining the 2015 International Building Code (IBC) with Cochise County, Arizona local amendments.
+A professionally-formatted building code document combining the 2015 International Building Code (IBC) with Cochise County, Arizona local amendments. Generates print-ready PDFs with visual distinction for local amendments, professional typography, and comprehensive table of contents.
 
 [![License](https://img.shields.io/badge/License-Fair%20Use-blue.svg)](LICENSE)
 [![Code](https://img.shields.io/badge/Code-2015%20IBC-green.svg)](https://codes.iccsafe.org/)
 
-## Overview
-
-This project creates a professional-grade reference document for the Cochise County Building Code by:
-- Extracting content from the ICC Digital Codes platform (2015 IBC)
-- Parsing Cochise County local amendments from municipal code documents
-- Combining them into a single, well-formatted document
-- Generating professional PDFs with proper styling and typography
-
-## Features
-
-- **Professional Formatting**: Matches ICC and municipal code publication standards
-- **Visual Amendment Distinction**: Shaded boxes clearly identify local amendments
-- **Multiple Output Formats**:
-  - WeasyPrint PDFs (3.0MB) - Fast, clean generation
-  - XeLaTeX PDFs (3.4MB) - Advanced typography
-  - HTML (2.7MB) - Web viewing with CSS styling
-- **Quick Reference Guide**: Contractor-friendly summary of critical requirements
-- **Cross-Reference Index**: Easy navigation between sections
-- **Print-Ready**: Headers, footers, page numbers, table of contents
-
-## Table of Contents
-
-- [Prerequisites](#prerequisites)
-- [Quick Start](#quick-start)
-- [Full Build Process](#full-build-process)
-- [Output Files](#output-files)
-- [Project Structure](#project-structure)
-- [Troubleshooting](#troubleshooting)
-- [License](#license)
-
-## Prerequisites
-
-### Required Software
-
-```bash
-# Python 3.x
-python3 --version  # Should be 3.7 or later
-
-# Pandoc (document converter)
-brew install pandoc  # macOS
-# or
-sudo apt-get install pandoc  # Linux
-
-# PDF Engines (install one or both)
-pip3 install weasyprint  # Recommended for most users
-```
-
-### Optional: XeLaTeX Setup
-
-For XeLaTeX PDF generation (optional):
-
-```bash
-# macOS: Install MacTeX or BasicTeX
-brew install --cask mactex  # Full (~4GB)
-# or
-brew install --cask basictex  # Minimal (~100MB)
-
-# Install required LaTeX packages
-sudo tlmgr update --self
-sudo tlmgr install lastpage fancyhdr xcolor colortbl mdframed \
-                   tabularx booktabs longtable titlesec pgf zref
-```
-
-### Python Dependencies
-
-```bash
-pip3 install playwright pypdf weasyprint
-python3 -m playwright install chromium
-```
-
 ## Quick Start
 
-### Easiest Method: Using Docker (Zero Installation)
+### Recommended: Docker (Zero Installation)
 
-If you have Docker installed, you can build PDFs without installing any other dependencies:
+Build PDFs with a single command - no local dependencies needed:
 
 ```bash
 make docker
 ```
 
 This will:
-- Build a Docker container with all necessary tools (pandoc, weasyprint)
-- Generate PDFs inside the container
-- Save the PDFs to your local directory
-- No local installation of pandoc, python, or weasyprint needed!
+- Build a containerized environment with all tools (pandoc, weasyprint)
+- Generate professional PDFs from the source markdown
+- Save outputs to `output/` directory
+- Requires only Docker - nothing else to install!
 
-Other Docker commands:
+**First time?** Install Docker:
+- **macOS**: `brew install --cask docker` or [docker.com](https://www.docker.com/products/docker-desktop)
+- **Linux**: `sudo apt-get install docker.io`
+- **Windows**: Download from [docker.com](https://www.docker.com/products/docker-desktop)
+
+**Other Docker options:**
 ```bash
-make docker-check  # Check if Docker is installed
-make docker-full   # Build with XeLaTeX support (larger image)
-make docker-html   # Build HTML version
+make docker-check  # Verify Docker is installed
+make docker-full   # Build all formats (includes XeLaTeX, ~1.5GB image)
+make docker-html   # Generate HTML version only
 ```
 
-**Install Docker** (if needed):
-- macOS: `brew install --cask docker` or download from [docker.com](https://www.docker.com/products/docker-desktop)
-- Linux: `sudo apt-get install docker.io`
-- Windows: Download from [docker.com](https://www.docker.com/products/docker-desktop)
+### Alternative: Local Build
 
-### Alternative: Using Make (Local Installation)
-
-If you prefer to install tools locally, just run:
+If you prefer to install tools locally:
 
 ```bash
-make
+make  # Auto-detects installed tools and builds PDFs
 ```
 
-This will:
-- Automatically detect which tools you have installed (pandoc, weasyprint, xelatex)
-- Prompt you with installation instructions for any missing dependencies
-- Build PDFs using the best available method
+Requires: `pandoc` and `weasyprint`. The Makefile will guide you through installation if anything is missing.
 
-Other useful commands:
-```bash
-make check        # Check what tools are installed
-make install-help # Show installation instructions
-make weasyprint   # Generate WeasyPrint PDFs specifically
-make xelatex      # Generate XeLaTeX PDFs specifically
-make everything   # Generate all possible formats
-make help         # Show all available targets
-```
+**Advanced users:** See [docs/BUILDING.md](docs/BUILDING.md) for manual pandoc commands, XeLaTeX setup, and full build process.
 
-### Alternative: Manual Pandoc Commands
+## What You Get
 
-If you prefer to run pandoc directly or need more control:
+**Main Document** (`output/` directory):
+- `Cochise_County_Building_Code_2015_IBC_Professional_weasyprint.pdf` (3.0MB)
+  - All 35 IBC chapters + Cochise County amendments
+  - Professional formatting with headers, footers, TOC
+  - Visual distinction for local amendments (shaded boxes)
+- `Cochise_County_Building_Code_2015_IBC_Professional.html` (2.7MB)
+  - Web-viewable version with CSS styling
 
-#### WeasyPrint (Recommended)
+**Quick Reference Guide**:
+- `Quick_Reference_Guide_weasyprint.pdf` (531KB)
+  - Contractor-friendly summary of critical requirements
+  - Climatic design criteria, permit checklist, key amendments
 
-```bash
-# Main building code document
-pandoc Cochise_County_Building_Code_2015_IBC_Professional.md \
-  -o Cochise_County_Building_Code_2015_IBC_Professional_weasyprint.pdf \
-  --css=weasyprint_style.css \
-  --pdf-engine=weasyprint \
-  --toc \
-  --toc-depth=3
+**Optional XeLaTeX** (advanced typography):
+- Add `_xelatex.pdf` versions with `make docker-full` or `make xelatex`
 
-# Quick Reference Guide
-pandoc Quick_Reference_Guide.md \
-  -o Quick_Reference_Guide_weasyprint.pdf \
-  --css=weasyprint_style.css \
-  --pdf-engine=weasyprint
-```
+## Features
 
-#### XeLaTeX (Advanced Typography)
-
-```bash
-# Main building code document
-pandoc Cochise_County_Building_Code_2015_IBC_Professional.md \
-  -o Cochise_County_Building_Code_2015_IBC_Professional_xelatex.pdf \
-  --metadata-file=xelatex_template.yaml \
-  --pdf-engine=xelatex \
-  --toc \
-  --toc-depth=3
-
-# Quick Reference Guide
-pandoc Quick_Reference_Guide.md \
-  -o Quick_Reference_Guide_xelatex.pdf \
-  --pdf-engine=xelatex
-```
-
-#### HTML Version
-
-```bash
-pandoc Cochise_County_Building_Code_2015_IBC_Professional.md \
-  -o Cochise_County_Building_Code_2015_IBC_Professional.html \
-  --css=weasyprint_style.css \
-  --embed-resources \
-  --standalone \
-  --toc \
-  --toc-depth=3 \
-  --metadata title="Cochise County Building Code"
-```
-
-## Full Build Process
-
-### Step 1: Extract IBC Content from ICC Website
-
-```bash
-python3 extract_ibc_full.py
-```
-
-This script:
-- Uses Playwright to extract all 35 IBC chapters from ICC Digital Codes
-- Saves chapters to `ibc_chapters/` directory
-- Respects ICC servers with 3-second delays between requests
-- Takes ~3-4 minutes total
-- Creates `extraction_progress.json` for progress tracking
-
-### Step 2: Parse Local Amendments
-
-```bash
-python3 parse_amendments.py
-```
-
-This script:
-- Extracts text from Cochise County amendment PDFs
-- Parses amendments for all 11 codes (IBC, IRC, IPC, IMC, NEC, etc.)
-- Creates `parsed_amendments.json` with structured data
-
-### Step 3: Build Combined Document
-
-```bash
-python3 build_full_document.py
-```
-
-This script:
-- Combines all 35 IBC chapters
-- Integrates Cochise County amendments
-- Adds cover page, disclaimers, and summary
-- Creates `Cochise_County_Building_Code_2015_IBC.md`
-
-### Step 4: Apply Professional Formatting
-
-```bash
-python3 apply_professional_formatting.py
-```
-
-This script:
-- Applies professional styling and structure
-- Creates amendment boxes with shading
-- Enhances section headers
-- Generates `Cochise_County_Building_Code_2015_IBC_Professional.md`
-
-### Step 5: Generate PDFs
-
-Use the [Quick Start](#quick-start) commands to generate final PDFs.
-
-## Output Files
-
-### Main Documents
-
-| File | Format | Size | Engine | Best For |
-|------|--------|------|--------|----------|
-| `*_weasyprint.pdf` | PDF | 3.0MB | WeasyPrint | General use, printing |
-| `*_xelatex.pdf` | PDF | 3.4MB | XeLaTeX | Advanced typography |
-| `*.html` | HTML | 2.7MB | - | Web viewing, searching |
-| `*.md` | Markdown | 2.5MB | - | Editing, version control |
-
-### Quick Reference Guides
-
-| File | Size | Description |
-|------|------|-------------|
-| `Quick_Reference_Guide_weasyprint.pdf` | 531KB | Contractor quick reference |
-| `Quick_Reference_Guide_XeLaTeX.pdf` | 43KB | XeLaTeX version |
-| `Quick_Reference_Guide.md` | 8.5KB | Source markdown |
+- **Professional Typography**: Times New Roman 12pt, ICC publication standards
+- **Visual Amendment Markers**: Shaded boxes clearly identify Cochise County modifications
+- **Print-Ready**: Headers, footers, page numbers, multi-level table of contents
+- **Multiple Formats**: PDF (WeasyPrint/XeLaTeX) and HTML
 
 ## Project Structure
 
 ```
 building-codes/
-├── README.md                   # Project documentation
+├── README.md                   # This file
 ├── Makefile                    # Build automation
 ├── Dockerfile                  # Docker containerization
 ├── docker-compose.yml          # Docker Compose configuration
-├── .gitignore                  # Git ignore patterns
-├── .dockerignore               # Docker ignore patterns
 │
 ├── docs/                       # Documentation
+│   ├── BUILDING.md            # Advanced build instructions
 │   ├── CLAUDE.md              # Project specification
 │   └── PROFESSIONAL_FORMATTING_SUMMARY.md
 │
 ├── src/                        # Source files
 │   ├── markdown/              # Source documents
-│   │   ├── Cochise_County_Building_Code_2015_IBC_Professional.md
-│   │   ├── Quick_Reference_Guide.md
-│   │   └── Cross_Reference_Index.md
 │   ├── styles/                # CSS stylesheets
-│   │   ├── weasyprint_style.css
-│   │   └── professional_style.css
 │   └── templates/             # Document templates
-│       ├── xelatex_template.yaml
-│       └── professional_template.yaml
 │
-├── data/                       # Parsed data
-│   └── parsed_amendments.json
-│
+├── data/                       # Parsed amendment data
 ├── scripts/                    # Build scripts
-│   ├── extract_ibc_full.py
-│   ├── parse_amendments.py
-│   ├── build_full_document.py
-│   ├── apply_professional_formatting.py
-│   └── ... (additional utility scripts)
-│
-└── output/                     # Generated files (gitignored)
-    ├── *_weasyprint.pdf
-    ├── *_xelatex.pdf
-    └── *.html
+└── output/                     # Generated PDFs (gitignored)
 ```
 
-## Professional Formatting Features
+## Advanced Usage
 
-### Typography Standards
+For detailed information about:
+- **Full build process** (extracting from ICC, parsing amendments, combining)
+- **Manual pandoc commands**
+- **XeLaTeX setup**
+- **Troubleshooting**
+- **Professional formatting details**
 
-- **Body Text**: Times New Roman 12pt, 1.4 line spacing
-- **Headers**: Hierarchical sizing (20pt/16pt/14pt/12pt)
-- **Page Layout**: 1.25" left margin (binding), 1" top/bottom/right
-- **Headers/Footers**: Running headers with chapter names, page numbering
-- **Table of Contents**: Multi-level TOC (3-4 levels deep)
+See **[docs/BUILDING.md](docs/BUILDING.md)**
 
-### Amendment Visual Distinction
+## Common Issues
 
-All Cochise County amendments are clearly marked with:
-- **Shaded boxes**: Light gray background (#f5f5f5)
-- **Borders**: 2pt solid dark gray (#666)
-- **Headers**: Bold **[COCHISE COUNTY AMENDMENT]** labels
-- **Page-break avoidance**: Amendments stay together on pages
-
-### Quick Reference Guide Contents
-
-- Top 10 critical amendments contractors must know
-- Climatic design criteria (wind speed, snow load, seismic, frost depth)
-- Permit requirements checklist
-- Code comparison tables (Base IBC vs. Cochise County)
-- Emergency contact information
-- Symbol and notation key
-
-## Troubleshooting
-
-### WeasyPrint CSS Warnings
-
-You may see these warnings (they're harmless):
-
-```
-WARNING: Ignored `gap: min(4vw, 1.5em)` at 7:32, invalid value.
-WARNING: Ignored `overflow-x: auto` at 8:28, unknown property.
-```
-
-**Why**: WeasyPrint doesn't support all CSS3 features. The PDF generates correctly.
-
-**Solution**: Ignore these warnings or use XeLaTeX instead.
-
-### XeLaTeX Missing Packages
-
-**Error**: `LaTeX Error: File 'lastpage.sty' not found`
-
-**Solution**:
-
+**Docker not installed?**
 ```bash
-# Install missing package
-sudo tlmgr install lastpage
-
-# Or install all required packages at once
-sudo tlmgr install lastpage fancyhdr xcolor colortbl mdframed \
-                   tabularx booktabs longtable titlesec pgf zref
+make docker-check  # Shows installation instructions for your OS
 ```
 
-### XeLaTeX Emoji Warnings
-
-**Warning**: `Missing character: There is no 🚰 (U+1F6B0) in font`
-
-**Why**: XeLaTeX cannot render emojis with default fonts.
-
-**Solution**: This is expected. The PDF generates successfully; emojis just don't display. Use WeasyPrint if emoji rendering matters.
-
-### Playwright Installation Issues
-
-**Error**: `Executable doesn't exist at ...`
-
-**Solution**:
-
+**Want local installation instead?**
 ```bash
-python3 -m playwright install chromium
+make install-help  # Shows what to install for your OS
 ```
 
-## Document Contents
-
-### Cover Section
-- Title and effective date
-- Important disclaimers and copyright notices
-- Instructions for use
-- Contact information
-
-### Cochise County Summary
-- All adopted codes (IBC, IRC, IPC, IMC, NEC, IFC, IFGC, IEBC, IECC, ISPSC)
-- Climatic and geographic design criteria (wind, snow, seismic, frost)
-- Key amendment highlights
-
-### 2015 International Building Code
-All 35 chapters:
-1. Scope and Administration
-2. Definitions
-3. Use and Occupancy Classification
-4. Special Detailed Requirements
-5. General Building Heights and Areas
-6. Types of Construction
-7. Fire and Smoke Protection Features
-8. Interior Finishes
-9. Fire Protection Systems
-10. Means of Egress
-11. Accessibility
-12. Interior Environment
-13. Energy Efficiency
-14. Exterior Walls
-15. Roof Assemblies and Rooftop Structures
-16. Structural Design
-17. Special Inspections and Tests
-18. Soils and Foundations
-19. Concrete
-20. Aluminum
-21. Masonry
-22. Steel
-23. Wood
-24. Glass and Glazing
-25. Gypsum Board and Plaster
-26. Plastic
-27. Electrical
-28. Mechanical Systems
-29. Plumbing Systems
-30. Elevators and Conveying Systems
-31. Special Construction
-32. Encroachments Into Public Right-of-Way
-33. Safeguards During Construction
-34. Reserved
-35. Referenced Standards
-
-### Comprehensive Amendments
-- Full text of all Cochise County amendments
-- Organized by code (IBC, IRC, IPC, IMC, NEC, IEBC, IFC, IECC, IFGC, ISPSC)
-- Appendix Q Tiny Houses (2018 IRC)
+**Build errors?**
+- Check [docs/BUILDING.md#troubleshooting](docs/BUILDING.md#troubleshooting)
+- WeasyPrint CSS warnings are harmless
+- XeLaTeX emoji warnings are expected
 
 ## Important Legal Information
 
-### Disclaimers
-
-- **Unofficial Document**: This is an UNOFFICIAL reference created for personal use only
+**⚠️ Disclaimers**
+- This is an **UNOFFICIAL** reference created for personal use
 - **Official Authority**: Cochise County Development Services maintains official hard copies
-- **Always Verify**: Verify current code adoptions before beginning any project
+- **Always Verify**: Confirm current code adoptions before starting any project
 - **No Warranty**: Provided "as-is" without warranty of any kind
 
-### Copyright
-
-- **Base Code**: 2015 IBC © International Code Council, Inc.
-- **Source**: Extracted from ICC Digital Codes free viewer under fair use
+**Copyright**
+- **2015 IBC**: © International Code Council, Inc. - Extracted from ICC Digital Codes under fair use
 - **Local Amendments**: Public domain (government documents)
 - **This Compilation**: Personal, non-commercial use only
 
-### Verification
+**Jurisdiction**
+- Applies to **unincorporated Cochise County** areas only
+- Incorporated cities (Bisbee, Sierra Vista, Douglas, Tombstone, Willcox, Benson) have separate codes
 
-Always verify with:
+**Always verify with:**
 
 **Cochise County Development Services**
-- Address: 1415 Melody Lane, Building F, Bisbee, AZ 85603
-- Phone: (520) 432-9300
-- Email: developmentservices@cochise.az.gov
-- Website: www.cochise.az.gov/211/Building-Safety
+- 📍 1415 Melody Lane, Building F, Bisbee, AZ 85603
+- ☎️ (520) 432-9300
+- ✉️ developmentservices@cochise.az.gov
+- 🌐 www.cochise.az.gov/211/Building-Safety
 - Building Official: Paul Esparza (pesparza@cochise.az.gov)
-
-### Incorporated Cities
-
-Cochise County codes apply only to **unincorporated areas**. Incorporated cities (Bisbee, Sierra Vista, Douglas, Tombstone, Willcox, Benson) maintain their own separate codes.
-
-## Project Statistics
-
-- **Development Time**: ~8-10 hours
-- **Documents Created**: 7 professional files
-- **Content**: 35 IBC Chapters, 100+ Amendments
-- **Lines of Text**: 50,000+
-- **File Sizes**:
-  - Markdown: 2.5MB
-  - HTML: 2.7MB
-  - PDF: 3.0-3.4MB
-- **Code Lines**: 800+ (Python + CSS + YAML)
-
-## Contributing
-
-This is a personal reference project, but suggestions are welcome:
-
-1. Verify against official sources first
-2. Open an issue describing the problem/suggestion
-3. Include specific section references
-4. For code contributions, maintain existing style and structure
-
-## Changelog
-
-### Version 1.0 (November 2025)
-- Initial professional formatting implementation
-- WeasyPrint and XeLaTeX PDF generation
-- Quick Reference Guide created
-- Cross-reference index added
-- Professional styling with ICC standards
-- Multi-format output (MD, HTML, PDF)
-
-## Tools & Technologies
-
-- **Python 3**: Scripting and automation
-- **Playwright**: Browser automation for ICC extraction
-- **pypdf**: PDF text extraction
-- **Pandoc**: Document format conversion
-- **WeasyPrint**: PDF generation engine
-- **XeLaTeX**: Advanced PDF typography
-- **CSS3**: Professional styling
-- **YAML**: Template configuration
 
 ## License
 
-- **Base Code (2015 IBC)**: © International Code Council, Inc. - Fair use for personal reference
-- **Local Amendments**: Public domain (government documents)
-- **This Compilation**: Personal, non-commercial use only
+See [LICENSE](LICENSE) for full details.
 
-See [LICENSE](LICENSE) for details.
-
-## Acknowledgments
-
-- **International Code Council (ICC)** - Publishers of 2015 IBC
-- **Cochise County Development Services** - For making amendments publicly available
-- **Python Community** - For excellent libraries
-- **Pandoc** - For document conversion capabilities
+- **Base Code**: Fair use for personal reference
+- **Amendments**: Public domain
+- **Compilation**: Non-commercial use only
 
 ## Support
 
-For questions about:
-- **Cochise County Codes**: Contact Cochise County Development Services (520) 432-9300
-- **This Project**: Open a GitHub issue
+- **Code Questions**: Contact Cochise County Development Services (520) 432-9300
+- **Project Issues**: Open a [GitHub issue](../../issues)
 - **Code Interpretations**: Contact Building Official Paul Esparza
 
 ---
 
-**Last Updated**: November 2025
-**Version**: 1.0 Professional
-**Status**: Production Ready
+**Version**: 1.0 Professional | **Last Updated**: November 2025 | **Status**: Production Ready
 
 **For official code information, always contact Cochise County Development Services**
