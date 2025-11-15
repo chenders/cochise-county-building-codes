@@ -1,0 +1,58 @@
+---
+# Simplified XeLaTeX Template for Building Code
+title: "COCHISE COUNTY BUILDING CODE"
+subtitle: "2015 International Building Code with Local Amendments"
+author: "Cochise County Development Services"
+date: "November 2025"
+
+# Page geometry
+geometry:
+  - top=1in
+  - bottom=1in
+  - left=1.25in
+  - right=1in
+
+# Typography
+fontsize: 12pt
+mainfont: "Times New Roman"
+sansfont: "Arial"
+monofont: "Courier New"
+
+# Document class
+documentclass: report
+classoption:
+  - oneside
+  - openany
+
+# Table of contents
+toc: true
+toc-depth: 3
+toc-title: "TABLE OF CONTENTS"
+
+# Section numbering
+numbersections: true
+secnumdepth: 3
+
+# Links
+linkcolor: blue
+urlcolor: blue
+toccolor: black
+colorlinks: true
+
+# Headers and footers - simplified
+header-includes: |
+  \usepackage{fancyhdr}
+  \usepackage{lastpage}
+  \usepackage{xcolor}
+  \usepackage{longtable}
+  \usepackage{booktabs}
+
+  \pagestyle{fancy}
+  \fancyhf{}
+  \fancyhead[L]{\small\textsc{Cochise County Building Code}}
+  \fancyhead[R]{\small\textsc{\leftmark}}
+  \fancyfoot[L]{\small 2015 IBC with Local Amendments}
+  \fancyfoot[R]{\small Page \thepage\ of \pageref{LastPage}}
+  \renewcommand{\headrulewidth}{0.4pt}
+  \renewcommand{\footrulewidth}{0.4pt}
+---

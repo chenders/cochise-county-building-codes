@@ -1,0 +1,64 @@
+# Large PDF outputs (can be regenerated)
+*.pdf
+
+# Large HTML outputs
+*.html
+
+# Zip archives
+*.zip
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+venv/
+ENV/
+env/
+.venv
+
+# IDE files
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Extracted text files (can be regenerated)
+cochise-building-safety-codes.txt
+cochise-local-amendments.txt
+
+# JSON progress/cache files
+extraction_progress.json
+ibc_extracted.json
+
+# Playwright browsers
+.playwright/
+
+# Test outputs
+test-output/
+*.log
+
+# Temporary files
+*.tmp
+*.bak
+.cache/

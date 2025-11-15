@@ -1,0 +1,660 @@
+{
+  "IBC": {
+    "name": "International Building Code",
+    "amendments": []
+  },
+  "IRC": {
+    "name": "International Residential Code",
+    "amendments": [
+      {
+        "number": "1",
+        "section": "R101.1",
+        "text": "1. At Section R101.1 Title, change to read: \"These provisions shall be known as the Residential Code for\nOne and Two-Family Dwellings of the County of Cochise, and shall be cited as such and will be \nreferred to herein as this code.\"",
+        "page": 3
+      },
+      {
+        "number": "2",
+        "section": "R103.1",
+        "text": "2. At Section R103.1, change to read: \"There exists a Building Safety Division under the Cochise County\nDevelopment Services Department and the official in charge thereof shall be known as the Building \nOfficial.”",
+        "page": 3
+      },
+      {
+        "number": "3",
+        "section": "105.2",
+        "text": "3. At Section 105.2 Work Exempt from permit, shall be amended to read:\n \n Building: \n1. One-story detached accessory structures, provided that the floor area does not 200 square \nfeet provided there are no utilities.  \n2. Fences not over 7 feet (2134 mm) high. However, if any of the following applies an \ninformational permit is required: Located on a corner lot and greater than 3 feet in height; \nand/or Located within a designated FEMA Flood Hazard Area; and/or Located within a \ndesignated wash; and/or in a platted subdivision.  \n5. Sidewalks, and Driveways, Concrete walkways, not in County right-of-way, and patio slabs. \n6. Painting, papering, tiling, carpeting, cabinets, counter tops and similar finish work including. \nflooring of wood, vinyl, ceramic, stone, masonry or carpeting.  \n10. Decks less than 30-inches in height above the lowest grade within 5-feet of deck edge.  \n11. Re-roofing (when no structural changes are proposed or any reinforcement is required to add \nheavier roofing materials), re-siding or replacement of exterior trim.  \n12. Replacing or adding gutters or downspouts.  \n13. Replacing or adding soffit, gable, or roof ventilation.  \n14. Replacing existing windows or doors with no structural changes.  \n15. Replacing existing appliances or internal light fixtures.  \n16. Replacing like for like or repairing existing furnace, air-conditioner, cooler, heat pump, or \nheater.",
+        "page": 3
+      },
+      {
+        "number": "5",
+        "section": "R108.3",
+        "text": "5. At Section R108.3, Change to read: The valuation of work for a permit shall be determined from the\nCounty adopted ICC Bi-Yearly Building Valuation Data and/or the adopted Residential Building \nPermit Fee Rate Schedule. If a project is covered under an adopted Flat Fee rate the value of the \nwork is still required for reporting purposes. For Remodeling, Tenant improvements and Phased \nProject work the applicant for a permit shall provide an estimated permit value at the time of \napplication. Permit valuations shall include total value of work, including materials and labor, for \nwhich the permit is being issued, such as electrical, gas, mechanical, plumbing equipment, and \npermanent systems. If, in the opinion of the Building Official, the valuation is underestimated on the \napplication, the permit shall be denied, unless the applicant can show detailed estimates to meet \nthe approval of the Building Official. Final building permit valuation shall be set by the Building \nOfficial",
+        "page": 4
+      },
+      {
+        "number": "6",
+        "section": "R301.2(1)",
+        "text": "6. At Table R301.2(1), insert the following data:\n \nGround snow load: \nAbove 4600 ft, insert [5 lb] \nAbove 5000 ft, insert [10 lb] \nWind speed, insert [115 mph 3-second gust] Wind exposure category, insert [C] \nSeismic design category, insert [B] Live load, insert [20 lb] \nRainfall, insert [3” per hour] Weathering, insert [Negligible] Frost line depth: \nBelow 5500 ft, insert [0 inches] \nAbove 5500 ft, insert [12 inches] Termite, insert [Very heavy] Decay, insert [None to slight] \nWinter design temp, insert [18-20 degrees] Ice barrier required, insert [No] \nFlood hazards, insert [12/4/84, 5/19/87, 4/17/89, 2/13/00, 2/14/00, 2/15/00, 8/28/08, 02/03/16 and \nnew panels as adopted by FEMA] \nAir freezing index, insert [50] \nMean annual temp, insert [62 degrees]",
+        "page": 5
+      },
+      {
+        "number": "7",
+        "section": "R302.6",
+        "text": "7. At Table R302.6, change the references of \"1 / 2-inch gypsum board\" to \"5 / 8-inch Type X gypsum\nboard.\"",
+        "page": 5
+      },
+      {
+        "number": "8",
+        "section": "R302.6",
+        "text": "8. At Section R302.6 , insert new subsection R302.6.1 Attic access opening. The attic access opening\nprotection supports shall be of noncombustible material. Where a pull- down ladder is installed, it \nshall be a fire-rated ladder assembly.”",
+        "page": 5
+      },
+      {
+        "number": "9",
+        "section": "R314.6",
+        "text": "9. At Section R314.6, insert the following after the second sentence: \"Smoke alarms shall not be\ninstalled on a dedicated circuit and shall originate from a general-purpose branch circuit.”",
+        "page": 5
+      },
+      {
+        "number": "10",
+        "section": "R606.11",
+        "text": "10. At Section R606.11, change to read: \"Masonry walls shall be reinforced and anchored.”",
+        "page": 5
+      },
+      {
+        "number": "11",
+        "section": "606.11(2)",
+        "text": "11. At Section 606.11(2), retitle to read: Requirements for Reinforced Grouted Masonry Construction\nin Seismic Design Category B, and change the following: change #4 bars at 10 ft. o.c. to 4’ o.c.; add  \none ½” bar @ top of foundation; add two ½” bars @ bottom of foundation; add one ½” bar @ top \nof wall; add one ½” bar @ roof connection.",
+        "page": 5
+      },
+      {
+        "number": "12",
+        "section": "R606.12.2.3.3",
+        "text": "12. At Section R606.12.2.3.3, end of first paragraph, change to read: …., and at a maximum spacing of\n4 feet.”",
+        "page": 5
+      },
+      {
+        "number": "13",
+        "section": "Chapter",
+        "text": "13. At Chapter 11- Delete this chapter from the 2015 IRC and revert to the provisions of Chapter 4 in\nthe 2012 IECC. Where any referenced code section conflicts with this amendment, the Building \nOfficial shall have authority to make determinations, at such time, for code compliance.”",
+        "page": 5
+      },
+      {
+        "number": "14",
+        "section": "E3601.6.2",
+        "text": "14. At Section E3601.6.2, amend by adding the following at the end of the first paragraph: \"Service\ndisconnecting means and risers shall be surface mounted.\"",
+        "page": 5
+      },
+      {
+        "number": "15",
+        "section": "E3602.1",
+        "text": "15. At Section E3602.1 amend the second sentence to read: \"For one -family dwellings, the rating of\nthe ungrounded conductor shall be not less than 200 amperes. Exception: Existing structures.\"",
+        "page": 6
+      },
+      {
+        "number": "16",
+        "section": "E3608.1",
+        "text": "16. At Section E3608.1 , insert a second paragraph to  read: “All accessory structures with a concrete\nfooting require the installation of a concrete-encased electrode as required by Section E3608.1.2.”",
+        "page": 6
+      },
+      {
+        "number": "17",
+        "section": "E3901.2.2",
+        "text": "17. At Section E3901.2.2 subparagraph 1, delete the word \"fireplaces.\"",
+        "page": 6
+      },
+      {
+        "number": "18",
+        "section": "E3901.10",
+        "text": "18. At Section E3901.10, insert after the first sentence: \"Hallways and foyers 5 -feet or greater in\nwidth shall have receptacle spacing as required by Section E3901.2.\"",
+        "page": 6
+      },
+      {
+        "number": "19",
+        "section": "E4003.12",
+        "text": "19. At Section E4003.12, insert a new paragraph at the end of the section to read: Doorbell\ntransformers shall not be permitted in a cl oset, pantry or storage room. If a receptacle is installed \nfor an alarm system transformer, it shall be located above the door.” \n \n20. Specifically adopt Appendices A, B, C, D, G, H, J, K",
+        "page": 6
+      }
+    ]
+  },
+  "IPC": {
+    "name": "International Plumbing Code",
+    "amendments": [
+      {
+        "number": "1",
+        "section": "101.1",
+        "text": "1. At Section 101.1, insert “Cochise County”.",
+        "page": 7
+      },
+      {
+        "number": "2",
+        "section": "101.2",
+        "text": "2. At Section 101.2, number the existing exception as Exception 1; Exception 2 to read: Plumbing\nsystems in existing buildings undergoing repair, alteration or addition, and change of occupancy shall \nbe permitted to comply with the International Existing Building Code.",
+        "page": 7
+      },
+      {
+        "number": "3",
+        "section": "103.1",
+        "text": "3. At Section 103.1, Change it to read: Enforcement agency. There exists a Building Safety Division\nunder the Development Services Department. The code official in charge thereof shall be known as \nthe Building Official.",
+        "page": 7
+      },
+      {
+        "number": "4",
+        "section": "103.2",
+        "text": "4. At Section 103.2, Delete the entire section.",
+        "page": 7
+      },
+      {
+        "number": "5",
+        "section": "103.3",
+        "text": "5. At Section 103.3, Delete the entire section.",
+        "page": 7
+      },
+      {
+        "number": "6",
+        "section": "106.6.2",
+        "text": "6. At Section 106.6.2, Delete the entire section and insert: The valuation of work for a permit shall be\ndetermined from the County adopted ICC Bi-Yearly Building Valuation Data or the adopted Building \nPermit Fee Rate Schedule.",
+        "page": 7
+      },
+      {
+        "number": "7",
+        "section": "106.6.3",
+        "text": "7. At Section 106.6.3, Delete the entire section and insert in lieu thereof the International Building\nCode, 2015 edition, Section 109.6, as amended.",
+        "page": 7
+      },
+      {
+        "number": "8",
+        "section": "903.1",
+        "text": "8. At Section 903.1, insert in the [number], “6”.",
+        "page": 7
+      },
+      {
+        "number": "9",
+        "section": "1003.1",
+        "text": "9. At Section 1003.1, insert at the end of this section: A grease interceptor is required if a food\nestablishment that produces grease in their wastewater is served by a septic system.",
+        "page": 7
+      },
+      {
+        "number": "10",
+        "section": "1003.3.4.1",
+        "text": "10. At Section 1003.3.4.1, insert at the end of this section: Grease interceptors shall be designed for size\nin accordance with the Arizona Administrative Code.",
+        "page": 7
+      },
+      {
+        "number": "11",
+        "section": "1003.4.2.1",
+        "text": "11. At Section 1003.4.2.1, insert at the end of this section: Oil interceptors shall be designed for size in\naccordance with the Arizona Administrative Code.",
+        "page": 7
+      },
+      {
+        "number": "12",
+        "section": "1108.1",
+        "text": "12. At Section 1108.1, insert at the end of this section: The overflow opening in the\ndownspout/rainwater leader box shall not be considered the secondary (emergency) roof drain of a \nscupper. Regardless of the size of the roof drain or scupper, secondary (emergency) roof drains or \nscuppers are required. Secondary (emergency) roof drains or scuppers shall be the same size as the \nroof drains or scuppers with the inlet flow line 2 inches maximum above the low point of the roof and \nshall be independent from the roof drain or scupper. \n13. Specifically adopt Appendices B [3” per hour], C and E. \n14. Insert Water Conservation Code, as follows:  \n \nWater Conservation Code  \n \nCertification \n \nThe plumbing fixtures and devices required to be installed pursuant to this article shall be certified by the \nInternational Association of Plumbing and Mechanical Officials and comply with all applicable American-\nNational Standards Institute standards. All new plumbing features are required to use WaterSense or \nEnergy Star-rated products when such labeled fixtures are available. \n \nDefinitions \n \nIn this article, unless the context otherwise requires: \n \n1. \"Commercial, industrial and public construction\" means buildings used for commercial, \nindustrial or public purposes, including restaurants, bars, nightclubs, public buildings, comfort \nstations, schools, gymnasia, factories, offices, athletic clubs, hotels and motels. \n2. \"Person\" means an individual, public or private corporation, company, partnership, firm, \nassociation, society, estate or trust, any other private organization or enterprise, the United \nStates, any state, territory or country or a governmental entity, political subdivision or \nmunicipal corporation organized under or subject to the constitution and laws of this state. \n3. \"Plumbing fixture\" means a lavatory faucet, lavatory faucet replacement aerator, kitchen \nfaucet, kitchen faucet replacement aerator, shower head, urinal, water closet, evaporative \ncooler or decorative fountain. Plumbing fixture does not include parts necessary for routine \nmaintenance. \n4. \"PSI\" means pounds per square inch of water pressure. \n5.  \"Residential construction\" or \"residential dwelling\" means buildings used for temporary or \npermanent human habitation, including single family residences and accessory guest houses, \nmulti-family dwellings, townhouses, condominiums, apartments, the sleeping quarters of \nhotels and motels, dormitories and group housing units. \n6. \"Urinal\" means a fixture that consists of a water flushed bowl, and any associated flush valve, \nand that is used for the disposal of human urine. \n7. \"Water closet\" means a fixture that consists of a water flushed bowl, and any associated flush \nvalve, and that is used for the disposal of all wastes from the human body.",
+        "page": 8
+      },
+      {
+        "number": "1",
+        "section": "101.1",
+        "text": "1. At Section 101.1, insert “Cochise County”.",
+        "page": 11
+      },
+      {
+        "number": "2",
+        "section": "103.1",
+        "text": "2. At Section 103.1, Change it to read: Enforcement agency. There exists a Building Safety Division\nunder the Development Services Department. The code official in charge thereof shall be known as \nthe Building Official.",
+        "page": 11
+      },
+      {
+        "number": "3",
+        "section": "103.2",
+        "text": "3. At Section 103.2, Delete the entire section.",
+        "page": 11
+      },
+      {
+        "number": "4",
+        "section": "103.3",
+        "text": "4. At Section 103.3, Delete the entire section.",
+        "page": 11
+      },
+      {
+        "number": "5",
+        "section": "106.5.2",
+        "text": "5. At Section 106.5.2, Delete the entire section and insert: The valuation of work for a permit shall be\ndetermined from the County adopted ICC Bi-Yearly Building Valuation Data or the adopted Building \nPermit Fee Rate Schedule.",
+        "page": 11
+      },
+      {
+        "number": "6",
+        "section": "106.5.3",
+        "text": "6. At Section 106.5.3, Delete the entire section and insert in lieu thereof the International Building\nCode, 2015 edition, Section 109.6, as amended.",
+        "page": 11
+      },
+      {
+        "number": "7",
+        "section": "202",
+        "text": "7. At Section 202, add the definition, Warming Kitchen- a facility or portion thereof, for the utilization of\ndomestic cooking appliances used to reheat precooked and /or prepared meals.",
+        "page": 11
+      },
+      {
+        "number": "8",
+        "section": "507.12",
+        "text": "8. At Section 507.12 insert after the paragraph, “Exception-Domestic cooking appliances used in a\n“Warming Kitchen”. Domestic appliances must still meet the provisions of Section 505.",
+        "page": 11
+      },
+      {
+        "number": "1",
+        "section": "210.8",
+        "text": "1. At Article 210.8 (A)(5) – Amend to read: All 125-volt, single phase, 15-and 20-ampere receptacles\ninstalled in ground level rooms and unfinished basements shall have ground-fault circuit- \ninterrupter protection for personnel. For purposes of this section, ground level rooms and \nunfinished basements are defined as areas not intended as habitable rooms and limited to storage \nareas, work areas, and the like. (The exception shall remain unchanged.)",
+        "page": 12
+      },
+      {
+        "number": "2",
+        "section": "210.8",
+        "text": "2. At Article 210.8 (B)(3) – Amend to read: Rooftops. The receptacle(s) shall have the reset\nlocated on the roof.",
+        "page": 12
+      },
+      {
+        "number": "3",
+        "section": "210.52",
+        "text": "3. At Article 210.52 (H), amend by adding the following at the end the first sentence: “Hallways\nand foyers 5 feet or greater in width shall have receptacle spacing as required by Article \n210.52 (A).”",
+        "page": 12
+      },
+      {
+        "number": "4",
+        "section": "210",
+        "text": "4. At Article 210 – Amend by adding – Article 210.65 Commercial Buildings. 125-volt, single\nphase, 15-or 20-ampere-rated receptacle outlets shall be provided in the locations specified \nbelow. \na. Outdoors, at both the front and rear entrances, accessible at grade level. NEC \nArticle 210.8 (B) shall apply. \nb. In all restrooms, adjacent to and within 3 feet of the outside edge of one basin. \nNEC Article 210.8 (B) shall apply.",
+        "page": 12
+      },
+      {
+        "number": "5",
+        "section": "210.70",
+        "text": "5. At Article 210.70 – Amend by adding Article 210.71 Smoke Alarms. Where required, smoke\nalarms shall not be installed on a dedicated circuit and shall originate from a general-purpose \nbranch circuit.",
+        "page": 12
+      },
+      {
+        "number": "6",
+        "section": "215.2",
+        "text": "6. At Article 215.2 (A)(1) – Amend by adding the following before the first sentence:Feeder\nconductors shall have an ampacity of the highest rating of the equipment.",
+        "page": 12
+      },
+      {
+        "number": "7",
+        "section": "230.6",
+        "text": "7. At Article 230.6 – Amend by adding a second paragraph: A recessed service entry isnot\npermitted.",
+        "page": 12
+      },
+      {
+        "number": "8",
+        "section": "230.70",
+        "text": "8. At Article 230.70 – Amend by adding the following after the first paragraph: Service\ndisconnecting means and risers shall be surface mounted.",
+        "page": 12
+      },
+      {
+        "number": "9",
+        "section": "230.70",
+        "text": "9. At Article 230.70 (A)(1) – Amend to read: The service disconnecting means shall be installed at a\nreadily accessible location outside the building or structure. Exception: The service disconnecting \nmeans may be installed inside of the building when a remote means of disconnecting the service \nis provided from outside of the building.",
+        "page": 13
+      },
+      {
+        "number": "10",
+        "section": "230.70",
+        "text": "10. At Article 230.70 (A)(1) – Amend by adding a second paragraph: For one-family dwellings, except\nmobile and manufactured homes, the service disconnecting means shall be permanently installed \non the outside of the structure.",
+        "page": 13
+      },
+      {
+        "number": "11",
+        "section": "230.79",
+        "text": "11. At Article 230.79 (C) – Amend to read: For a one-family dwelling, the service disconnecting means\nshall have a rating of not less than 200 amperes, 3-wire. Exception: Existingstructures.",
+        "page": 13
+      },
+      {
+        "number": "12",
+        "section": "230.90",
+        "text": "12. At Article 230.90 (A) – Amend by adding the following before the first sentence: The\nungrounded service conductors shall have an ampacity of the highest rating(s) of the service \nequipment.",
+        "page": 13
+      },
+      {
+        "number": "13",
+        "section": "250.50",
+        "text": "13. At Article 250.50 – Amend by adding a second paragraph: All new accessory structures with a\nconcrete foundation require the installation of a concrete-encased electrode as required by NEC \n250.52 (A)(3) and IRC Section E3508.1.2.",
+        "page": 13
+      },
+      {
+        "number": "14",
+        "section": "408",
+        "text": "14. At Article 408 – Amend by adding – Article 408.31 Panel boards and Low-Voltage Boxes. Panel\nboards and low-voltage boxes shall not be recessed in any firewall, fire barrier, fire partition, or in \nthe garage side of the common wall separating the dwelling from a garage or carport. Panel \nboards and low-voltage boxes may be surface mounted on any of the above-mentioned walls.",
+        "page": 13
+      },
+      {
+        "number": "15",
+        "section": "410.16",
+        "text": "15. At Article 410.16 – All references in this article and section to closet or clothes closet shall apply\nto clothes closets, pantries, and storage rooms. Amend the title to read: \"Luminaires in Clothes \nClosets, Pantries, and Storage Rooms\".",
+        "page": 13
+      },
+      {
+        "number": "16",
+        "section": "410.30",
+        "text": "16. At Article 410.30 (B)(3) – Amend the first sentence: All metal poles supporting lighting fixtures shall\nhave a 20-foot coil of #4 copper installed at the base of the footing and extended to a separate \ngrounding termination point on the pole.",
+        "page": 13
+      },
+      {
+        "number": "17",
+        "section": "450.13",
+        "text": "17. At Article 450.13 – Amend by adding paragr aph (C): (C) Doorbell transformers shall not be\npermitted in a closet, pantry, or storage room. If a remote receptacle is installed for an alarm \nsystem transformer, it shall be located above the door.",
+        "page": 13
+      },
+      {
+        "number": "18",
+        "section": "720.11",
+        "text": "18. At Article 720.11 – Amend to read: Circuits operating at less than 50 volts shall be installed in a\nneat and workmanlike manner. Cables and all conductors operating at 50 volts or less shall be \nsupported by the building structure, independently of suspended ceiling wires, every 6 feet. Cables \nshall be installed parallel or perpendicular to the building frame.",
+        "page": 13
+      },
+      {
+        "number": "1",
+        "section": "101.1",
+        "text": "1. At Section 101.1, insert “Cochise County”.",
+        "page": 14
+      },
+      {
+        "number": "2",
+        "section": "101.4.2",
+        "text": "2. At Section 101.4.2, delete reference to International Property Maintenance Code.",
+        "page": 14
+      },
+      {
+        "number": "3",
+        "section": "103.1",
+        "text": "3. At Section 103.1, Change it to read: Enforcement agency. There exists a Building Safety Division\nunder the Development Services Department. The code official in charge thereof shall be known as \nthe Building Official.",
+        "page": 14
+      },
+      {
+        "number": "4",
+        "section": "103.2",
+        "text": "4. At Section 103.2, delete the entire section.",
+        "page": 14
+      },
+      {
+        "number": "5",
+        "section": "103.3",
+        "text": "5. At Section 103.3, delete the entire section.",
+        "page": 14
+      },
+      {
+        "number": "6",
+        "section": "302.2",
+        "text": "6. At Section 302.2, delete reference to International Property Maintenance Code and International\nPrivate Sewage Disposal Code.",
+        "page": 14
+      },
+      {
+        "number": "7",
+        "section": "609.2",
+        "text": "7. At Section 609.2, delete the exception.",
+        "page": 14
+      },
+      {
+        "number": "8",
+        "section": "1301.2",
+        "text": "8. At Section 1301.2, delete reference to International Property Maintenance Code.",
+        "page": 14
+      },
+      {
+        "number": "9",
+        "section": "1401.3.2",
+        "text": "9. At Section 1401.3.2, delete reference to International Property Maintenance Code.\n10. Specifically adopt Appendices A and B.",
+        "page": 14
+      },
+      {
+        "number": "1",
+        "section": "101.1",
+        "text": "1. At Section 101.1, insert “Cochise County”.",
+        "page": 15
+      },
+      {
+        "number": "2",
+        "section": "103.1",
+        "text": "2. At Section 103.1, Change it to read: Enforcement agency. There exists a Building Safety Division\nunder the Development Services Department. The code official in charge thereof shall be known as \nthe Building Official. Any code reference to fire code official shall be replaced by Building Official.",
+        "page": 15
+      },
+      {
+        "number": "3",
+        "section": "103.2",
+        "text": "3. At Section 103.2, delete the entire section.",
+        "page": 15
+      },
+      {
+        "number": "4",
+        "section": "103.3",
+        "text": "4. At Section 103.3, delete the entire section.",
+        "page": 15
+      },
+      {
+        "number": "5",
+        "section": "105.4.1",
+        "text": "5. At Section 105.4.1, change the second sentence to read: The construction documents shall be\nprepared by a registered design professional.",
+        "page": 15
+      },
+      {
+        "number": "6",
+        "section": "503.3",
+        "text": "6. At Section 503.3, change to read: “Fire lanes shall be marked with free standing signs or marked\ncurbs, sidewalks, or other traffic surfaces that have the words NO PARKING-FIRE LANE painted in \ncontrasting colors at a size and spacing approved by the Building Official.”",
+        "page": 15
+      },
+      {
+        "number": "7",
+        "section": "901.4.6",
+        "text": "7. At Section 901.4.6, change last paragraph to read: “Fire pump and automatic sprinkler system riser\nrooms shall be provided with an exterior door(s) …”",
+        "page": 15
+      },
+      {
+        "number": "8",
+        "section": "1011.7.3",
+        "text": "8. At Section 1011.7.3, exception, change the reference of 1/2- inch gypsum board to 5/8 -inch Type X\ngypsum board. \n9. Specifically adopt Appendices B, D, E, F and G.",
+        "page": 15
+      },
+      {
+        "number": "1",
+        "section": "C101.1",
+        "text": "1. At Section C101.1, insert “Cochise County”.",
+        "page": 16
+      },
+      {
+        "number": "2",
+        "section": "R401.3",
+        "text": "2. At Section R401.3, Delete the entire section.",
+        "page": 16
+      },
+      {
+        "number": "3",
+        "section": "R402.1.1",
+        "text": "3. At Table R402.1.1, For Climate Zone 3, replace wood frame wall R-value with “19” and basement wall\nR-value with “0”.",
+        "page": 16
+      },
+      {
+        "number": "4",
+        "section": "R402.2.4",
+        "text": "4. At Section R402.2.4, Delete the entire section.",
+        "page": 16
+      },
+      {
+        "number": "5",
+        "section": "R402.4.1.1",
+        "text": "5. At Table R402.4.1.1, Delete the second sentence under Fireplace criteria.",
+        "page": 16
+      },
+      {
+        "number": "6",
+        "section": "R402.4.1.2",
+        "text": "6. At Section R402.4.1.2, Delete the entire section.",
+        "page": 16
+      },
+      {
+        "number": "7",
+        "section": "R405.4.2",
+        "text": "7. At Section R405.4.2, Change to read: Compliance software tools or other comparable tools that\ngenerate a report that documents….",
+        "page": 16
+      },
+      {
+        "number": "8",
+        "section": "R405.4.3",
+        "text": "8. At Section R405.4.3, Change to read: The code official may require the following documents:",
+        "page": 16
+      },
+      {
+        "number": "1",
+        "section": "101.1",
+        "text": "1. At Section 101.1, insert “Cochise County”.",
+        "page": 17
+      },
+      {
+        "number": "2",
+        "section": "103.1",
+        "text": "2. At Section 103.1, Change it to read: Enforcement agency. There exists a Building Safety Division\nunder the Development Services Department. The code official in charge thereof shall be known as \nthe Building Official.",
+        "page": 17
+      },
+      {
+        "number": "3",
+        "section": "103.2",
+        "text": "3. At Section 103.2, delete the entire section.",
+        "page": 17
+      },
+      {
+        "number": "4",
+        "section": "103.3",
+        "text": "4. At Section 103.3, delete the entire section.",
+        "page": 17
+      },
+      {
+        "number": "5",
+        "section": "106.6.2",
+        "text": "5. At Section 106.6.2, Delete the entire section and insert: The valuation of work for a permit shall be\ndetermined from the County adopted ICC Bi-Yearly Building Valuation Data or the adopted Building \nPermit Fee Rate Schedule.",
+        "page": 17
+      },
+      {
+        "number": "6",
+        "section": "106.6.3",
+        "text": "6. At Section 106.6.3, Delete the entire section and insert in lieu thereof the International Building\nCode, 2015 edition, Section 109.6, as amended.",
+        "page": 17
+      },
+      {
+        "number": "7",
+        "section": "303.7",
+        "text": "7. At Section 303.7, insert subsection 303.7.1 to read: “Liquefied petroleum gas piping shall not\nserve any gas appliance located in a pit or basement where heavier-than-air gas might collect to \nform a flammable mixture.” \n \n8. Specifically adopt Appendices A, B, C, and D.",
+        "page": 17
+      },
+      {
+        "number": "1",
+        "section": "101.1",
+        "text": "1. At Section 101.1, insert “Cochise County”.",
+        "page": 18
+      },
+      {
+        "number": "2",
+        "section": "103.1",
+        "text": "2. At Section 103.1, Change it to read: Enforcement agency. There exists a Building Safety Division\nunder the Development Services Department. The code official in charge thereof shall be known as \nthe Building Official.",
+        "page": 18
+      },
+      {
+        "number": "3",
+        "section": "103.2",
+        "text": "3. At Section 103.2, Delete the entire section.",
+        "page": 18
+      },
+      {
+        "number": "4",
+        "section": "103.3",
+        "text": "4. At Section 103.3, Delete the entire section.",
+        "page": 18
+      },
+      {
+        "number": "5",
+        "section": "105.6.2",
+        "text": "5. At Section 105.6.2, Delete the entire section and insert: The valuation of work for a permit shall be\ndetermined from the County adopted ICC Bi-Yearly Building Valuation Data or the adopted Building \nPermit Fee Rate Schedule.",
+        "page": 18
+      },
+      {
+        "number": "6",
+        "section": "105.6.3",
+        "text": "6. At Section 105.6.3, Delete the entire section.",
+        "page": 18
+      },
+      {
+        "number": "7",
+        "section": "202",
+        "text": "7. At Section 202 amend the definition of \"RESIDENTIAL SWIMMING POOL” (Residential Pool) by\ndeleting the first two sentences, and replacing them with, \"Is any structure, which is accessory to a \nresidential use, intended for swimming or recreational bathing that contains water over 24 inches \n(610 mm) deep. This includes onground storable pools, and permanent inground swimming pools.",
+        "page": 18
+      },
+      {
+        "number": "8",
+        "section": "303.1.3",
+        "text": "8. At Section 303.1.3, add to the end of the first sentence, “and requirements in the Cochise County\nZoning Regulations, section 1816 and 1819.01(A).”",
+        "page": 18
+      },
+      {
+        "number": "9",
+        "section": "305.2.1",
+        "text": "9. At Section 305.2.1 (1), Change to read, “The top of the barrier shall be not less than 60 inches…”",
+        "page": 18
+      },
+      {
+        "number": "10",
+        "section": "305.5",
+        "text": "10. At Section 305.5 (1), Change to read, “…, the top of the wall is not less than 60 inches…”",
+        "page": 18
+      },
+      {
+        "number": "11",
+        "section": "305.5",
+        "text": "11. At Section 305.5 (2), Change to read, “…, the top of the barrier is not less than 60 inches…”",
+        "page": 18
+      },
+      {
+        "number": "1",
+        "section": "101.1",
+        "text": "1. At Section 101.1, replace second sentence with: Tiny houses shall comply with the 2015 IRC code\nexcept as otherwise stated in this appendix.",
+        "page": 19
+      },
+      {
+        "number": "2",
+        "section": "102.1",
+        "text": "2. At Section 102.1, delete the second sentence.",
+        "page": 19
+      },
+      {
+        "number": "3",
+        "section": "About",
+        "text": "3. At About this appendix, replace first sentence to read, “…between 296 and 400 square feet in area.”",
+        "page": 19
+      }
+    ]
+  },
+  "IMC": {
+    "name": "International Mechanical Code",
+    "amendments": []
+  },
+  "NEC": {
+    "name": "National Electrical Code",
+    "amendments": []
+  },
+  "IEBC": {
+    "name": "International Existing Building Code",
+    "amendments": []
+  },
+  "IFC": {
+    "name": "International Fire Code",
+    "amendments": []
+  },
+  "IECC": {
+    "name": "International Energy Conservation Code",
+    "amendments": []
+  },
+  "IFGC": {
+    "name": "International Fuel Gas Code",
+    "amendments": []
+  },
+  "ISPSC": {
+    "name": "International Swimming Pool and Spa Code",
+    "amendments": []
+  },
+  "TINY": {
+    "name": "Appendix Q Tiny Houses",
+    "amendments": []
+  }
+}

@@ -1,0 +1,190 @@
+---
+# Professional Building Code Document Template
+# Pandoc YAML metadata for LaTeX/PDF generation
+
+title: "COCHISE COUNTY BUILDING CODE"
+subtitle: "2015 International Building Code with Local Amendments"
+author: "Cochise County Development Services"
+date: "November 2025"
+
+# Document metadata
+keywords:
+  - building code
+  - Cochise County
+  - IBC 2015
+  - local amendments
+  - Arizona
+subject: "Cochise County Building Code - 2015 IBC with Local Amendments"
+
+# PDF metadata
+pdfauthor: "Cochise County Development Services, Building Safety Division"
+pdftitle: "Cochise County Building Code - 2015 IBC with Local Amendments"
+pdfsubject: "Official Building Code for Unincorporated Cochise County, Arizona"
+pdfkeywords: "building code, IBC 2015, Cochise County, Arizona, local amendments"
+
+# Page geometry
+geometry:
+  - top=1in
+  - bottom=1in
+  - left=1.25in  # Extra for binding
+  - right=1in
+  - bindingoffset=0.25in
+
+# Typography
+fontsize: 12pt
+fontfamily: times  # Times New Roman
+linestretch: 1.15
+mainfont: "Times New Roman"
+sansfont: "Arial"
+monofont: "Courier New"
+
+# Document class and options
+documentclass: report
+classoption:
+  - oneside
+  - openany
+
+# Table of contents
+toc: true
+toc-depth: 4
+toc-title: "TABLE OF CONTENTS"
+lot: true  # List of tables
+lof: false  # List of figures (if needed)
+
+# Section numbering
+numbersections: true
+secnumdepth: 4
+
+# Links and cross-references
+linkcolor: blue
+urlcolor: blue
+toccolor: black
+links-as-notes: false
+colorlinks: true
+
+# Headers and footers
+header-includes: |
+  \usepackage{fancyhdr}
+  \usepackage{lastpage}
+  \usepackage{xcolor}
+  \usepackage{colortbl}
+  \usepackage{framed}
+  \usepackage{mdframed}
+  \usepackage{tabularx}
+  \usepackage{booktabs}
+  \usepackage{longtable}
+
+  % Define colors for amendments
+  \definecolor{amendmentbg}{RGB}{240,240,240}
+  \definecolor{amendmentborder}{RGB}{100,100,100}
+  \definecolor{headerbg}{RGB}{220,220,220}
+
+  % Custom environment for amendments
+  \newmdenv[
+    backgroundcolor=amendmentbg,
+    linecolor=amendmentborder,
+    linewidth=2pt,
+    topline=true,
+    bottomline=true,
+    leftline=true,
+    rightline=true,
+    innertopmargin=10pt,
+    innerbottommargin=10pt,
+    innerleftmargin=10pt,
+    innerrightmargin=10pt
+  ]{amendmentbox}
+
+  % Header and footer styling
+  \pagestyle{fancy}
+  \fancyhf{}
+  \fancyhead[L]{\small\textsc{Cochise County Building Code}}
+  \fancyhead[R]{\small\textsc{\leftmark}}
+  \fancyfoot[L]{\small 2015 IBC with Local Amendments}
+  \fancyfoot[R]{\small Page \thepage\ of \pageref{LastPage}}
+  \renewcommand{\headrulewidth}{0.4pt}
+  \renewcommand{\footrulewidth}{0.4pt}
+
+  % Chapter heading formatting
+  \usepackage{titlesec}
+  \titleformat{\chapter}[display]
+    {\normalfont\huge\bfseries}{\chaptertitlename\ \thechapter}{20pt}{\Huge}
+  \titlespacing*{\chapter}{0pt}{0pt}{40pt}
+
+  % Custom title page
+  \usepackage{tikz}
+  \newcommand{\customtitlepage}{
+    \begin{titlepage}
+    \centering
+
+    \vspace*{1cm}
+
+    {\Huge\bfseries COCHISE COUNTY, ARIZONA\par}
+    \vspace{1cm}
+    {\huge\bfseries BUILDING CODE\par}
+    \vspace{1.5cm}
+    {\Large\bfseries 2015 International Building Code\par}
+    {\Large with Local Amendments\par}
+    \vspace{2cm}
+
+    \begin{tikzpicture}
+    \draw[line width=2pt] (-6,0) -- (6,0);
+    \end{tikzpicture}
+
+    \vspace{1cm}
+    {\large
+    \begin{tabular}{rl}
+    \textbf{Adopted by:} & Board of Supervisors, Cochise County, Arizona \\
+    \textbf{Resolution:} & Resolution 21-15 \\
+    \textbf{Adoption Date:} & August 26, 2021 \\
+    \textbf{Effective Date:} & August 26, 2021 \\
+    \textbf{Jurisdiction:} & Unincorporated areas of Cochise County \\
+    \end{tabular}
+    \par}
+
+    \vspace{1.5cm}
+
+    \begin{tikzpicture}
+    \draw[line width=2pt] (-6,0) -- (6,0);
+    \end{tikzpicture}
+
+    \vspace{1cm}
+    {\large
+    \textbf{Issued by:}\\
+    Cochise County Development Services\\
+    1415 Melody Lane, Building F\\
+    Bisbee, Arizona 85603\\
+    \vspace{0.5cm}
+    Phone: (520) 432-9300\\
+    Email: developmentservices@cochise.az.gov\\
+    Web: www.cochise.az.gov/211/Building-Safety
+    \par}
+
+    \vfill
+
+    {\small
+    \textbf{Document Version:} 1.0 | \textbf{Date:} November 2025\\
+    \textbf{Status:} Unofficial Reference Document\\
+    \vspace{0.5cm}
+    \textit{Base Code © 2015 International Code Council, Inc.}\\
+    \textit{Local Amendments: Public Domain (Government Documents)}\\
+    \textit{This document: Personal reference use only}
+    \par}
+
+    \end{titlepage}
+  }
+
+  % Amendment markers in margin
+  \newcommand{\amendmentmarker}{%
+    \marginpar{\rule{2pt}{1em}}%
+  }
+
+# Custom LaTeX commands
+include-before: |
+  \customtitlepage
+  \clearpage
+  \pagenumbering{roman}
+
+include-after: |
+  \clearpage
+  \pagenumbering{arabic}
+---
