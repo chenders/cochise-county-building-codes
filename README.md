@@ -77,9 +77,32 @@ python3 -m playwright install chromium
 
 ## Quick Start
 
-### Generate PDFs from Existing Markdown
+### Easiest Method: Using Make
 
-The fastest way to generate PDFs if you already have the markdown files:
+The simplest way to build PDFs - just run:
+
+```bash
+make
+```
+
+This will:
+- Automatically detect which tools you have installed (pandoc, weasyprint, xelatex)
+- Prompt you with installation instructions for any missing dependencies
+- Build PDFs using the best available method
+
+Other useful commands:
+```bash
+make check        # Check what tools are installed
+make install-help # Show installation instructions
+make weasyprint   # Generate WeasyPrint PDFs specifically
+make xelatex      # Generate XeLaTeX PDFs specifically
+make everything   # Generate all possible formats
+make help         # Show all available targets
+```
+
+### Alternative: Manual Pandoc Commands
+
+If you prefer to run pandoc directly or need more control:
 
 #### WeasyPrint (Recommended)
 

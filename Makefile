@@ -1,0 +1,313 @@
+# Cochise County Building Code - Professional Documentation
+# Makefile for generating PDFs with automatic dependency detection
+
+# Color output for better readability
+RED := \033[0;31m
+GREEN := \033[0;32m
+YELLOW := \033[0;33m
+BLUE := \033[0;34m
+NC := \033[0m # No Color
+
+# Source files
+MAIN_DOC := Cochise_County_Building_Code_2015_IBC_Professional.md
+QUICK_REF := Quick_Reference_Guide.md
+WEASYPRINT_CSS := weasyprint_style.css
+XELATEX_YAML := xelatex_template.yaml
+
+# Output files
+MAIN_WEASY := Cochise_County_Building_Code_2015_IBC_Professional_weasyprint.pdf
+MAIN_XELATEX := Cochise_County_Building_Code_2015_IBC_Professional_xelatex.pdf
+MAIN_HTML := Cochise_County_Building_Code_2015_IBC_Professional.html
+QUICK_WEASY := Quick_Reference_Guide_weasyprint.pdf
+QUICK_XELATEX := Quick_Reference_Guide_xelatex.pdf
+
+# Check for required and optional tools
+PANDOC := $(shell command -v pandoc 2> /dev/null)
+PYTHON3 := $(shell command -v python3 2> /dev/null)
+WEASYPRINT := $(shell python3 -c "import weasyprint" 2> /dev/null && echo "yes" || echo "no")
+XELATEX := $(shell command -v xelatex 2> /dev/null)
+
+# Detect OS for installation instructions
+UNAME_S := $(shell uname -s)
+ifeq ($(UNAME_S),Darwin)
+    OS := macOS
+    PKG_MGR := brew
+else ifeq ($(UNAME_S),Linux)
+    OS := Linux
+    PKG_MGR := apt-get
+else
+    OS := Unknown
+    PKG_MGR := your package manager
+endif
+
+.PHONY: all check help clean weasyprint xelatex html quick-ref install-help
+
+# Default target - build what we can
+all: check-deps
+	@echo "$(GREEN)Building PDFs with available tools...$(NC)"
+	@$(MAKE) --no-print-directory build-available
+
+# Check dependencies and build accordingly
+build-available:
+ifeq ($(WEASYPRINT),yes)
+	@echo "$(GREEN)✓ WeasyPrint found - generating WeasyPrint PDFs$(NC)"
+	@$(MAKE) --no-print-directory weasyprint
+else ifneq ($(XELATEX),)
+	@echo "$(YELLOW)⚠ WeasyPrint not found, using XeLaTeX$(NC)"
+	@$(MAKE) --no-print-directory xelatex
+else
+	@echo "$(RED)✗ No PDF engine found. Please install WeasyPrint or XeLaTeX.$(NC)"
+	@$(MAKE) --no-print-directory install-help
+	@exit 1
+endif
+
+# Check all dependencies
+check-deps:
+	@echo "$(BLUE)Checking dependencies...$(NC)"
+ifndef PANDOC
+	@echo "$(RED)✗ pandoc is NOT installed$(NC)"
+	@echo "  Install: $(PKG_MGR) install pandoc"
+	@exit 1
+else
+	@echo "$(GREEN)✓ pandoc found: $(PANDOC)$(NC)"
+endif
+ifndef PYTHON3
+	@echo "$(RED)✗ python3 is NOT installed$(NC)"
+	@echo "  Install: $(PKG_MGR) install python3"
+	@exit 1
+else
+	@echo "$(GREEN)✓ python3 found: $(PYTHON3)$(NC)"
+endif
+ifeq ($(WEASYPRINT),yes)
+	@echo "$(GREEN)✓ weasyprint found (Python module)$(NC)"
+else
+	@echo "$(YELLOW)⚠ weasyprint is NOT installed$(NC)"
+	@echo "  Install: pip3 install weasyprint"
+endif
+ifneq ($(XELATEX),)
+	@echo "$(GREEN)✓ xelatex found: $(XELATEX)$(NC)"
+else
+	@echo "$(YELLOW)⚠ xelatex is NOT installed (optional)$(NC)"
+ifeq ($(OS),macOS)
+	@echo "  Install: brew install --cask basictex"
+	@echo "  Then: sudo tlmgr update --self"
+	@echo "  Then: sudo tlmgr install lastpage fancyhdr xcolor colortbl mdframed tabularx booktabs longtable titlesec pgf zref"
+else ifeq ($(OS),Linux)
+	@echo "  Install: sudo apt-get install texlive-xetex texlive-latex-extra"
+endif
+endif
+	@echo ""
+
+# Detailed status check
+check:
+	@echo "$(BLUE)=== Dependency Status ===$(NC)"
+	@echo ""
+	@$(MAKE) --no-print-directory check-deps
+	@echo "$(BLUE)=== Capabilities ===$(NC)"
+ifeq ($(WEASYPRINT),yes)
+	@echo "$(GREEN)✓ Can generate WeasyPrint PDFs (recommended)$(NC)"
+else
+	@echo "$(RED)✗ Cannot generate WeasyPrint PDFs$(NC)"
+endif
+ifneq ($(XELATEX),)
+	@echo "$(GREEN)✓ Can generate XeLaTeX PDFs (advanced typography)$(NC)"
+else
+	@echo "$(RED)✗ Cannot generate XeLaTeX PDFs$(NC)"
+endif
+ifdef PANDOC
+	@echo "$(GREEN)✓ Can generate HTML$(NC)"
+endif
+	@echo ""
+
+# WeasyPrint PDFs (recommended)
+weasyprint: check-deps-weasyprint $(MAIN_WEASY) $(QUICK_WEASY)
+	@echo "$(GREEN)✓ WeasyPrint PDFs generated successfully!$(NC)"
+
+check-deps-weasyprint:
+ifndef PANDOC
+	@echo "$(RED)Error: pandoc not found$(NC)"
+	@exit 1
+endif
+ifneq ($(WEASYPRINT),yes)
+	@echo "$(RED)Error: weasyprint not found$(NC)"
+	@echo "Install with: pip3 install weasyprint"
+	@exit 1
+endif
+
+$(MAIN_WEASY): $(MAIN_DOC) $(WEASYPRINT_CSS)
+	@echo "$(BLUE)Generating $(MAIN_WEASY)...$(NC)"
+	@pandoc $(MAIN_DOC) \
+		-o $(MAIN_WEASY) \
+		--css=$(WEASYPRINT_CSS) \
+		--pdf-engine=weasyprint \
+		--toc \
+		--toc-depth=3
+	@echo "$(GREEN)✓ $(MAIN_WEASY) created ($(shell ls -lh $(MAIN_WEASY) | awk '{print $$5}'))$(NC)"
+
+$(QUICK_WEASY): $(QUICK_REF) $(WEASYPRINT_CSS)
+	@echo "$(BLUE)Generating $(QUICK_WEASY)...$(NC)"
+	@pandoc $(QUICK_REF) \
+		-o $(QUICK_WEASY) \
+		--css=$(WEASYPRINT_CSS) \
+		--pdf-engine=weasyprint
+	@echo "$(GREEN)✓ $(QUICK_WEASY) created ($(shell ls -lh $(QUICK_WEASY) | awk '{print $$5}'))$(NC)"
+
+# XeLaTeX PDFs (advanced typography)
+xelatex: check-deps-xelatex $(MAIN_XELATEX) $(QUICK_XELATEX)
+	@echo "$(GREEN)✓ XeLaTeX PDFs generated successfully!$(NC)"
+
+check-deps-xelatex:
+ifndef PANDOC
+	@echo "$(RED)Error: pandoc not found$(NC)"
+	@exit 1
+endif
+ifndef XELATEX
+	@echo "$(RED)Error: xelatex not found$(NC)"
+ifeq ($(OS),macOS)
+	@echo "Install with: brew install --cask basictex"
+	@echo "Then install packages: sudo tlmgr install lastpage fancyhdr xcolor colortbl mdframed tabularx booktabs longtable titlesec pgf zref"
+else ifeq ($(OS),Linux)
+	@echo "Install with: sudo apt-get install texlive-xetex texlive-latex-extra"
+endif
+	@exit 1
+endif
+
+$(MAIN_XELATEX): $(MAIN_DOC) $(XELATEX_YAML)
+	@echo "$(BLUE)Generating $(MAIN_XELATEX)...$(NC)"
+	@echo "$(YELLOW)Note: XeLaTeX may take several minutes and show emoji warnings (these are harmless)$(NC)"
+	@pandoc $(MAIN_DOC) \
+		-o $(MAIN_XELATEX) \
+		--metadata-file=$(XELATEX_YAML) \
+		--pdf-engine=xelatex \
+		--toc \
+		--toc-depth=3
+	@echo "$(GREEN)✓ $(MAIN_XELATEX) created ($(shell ls -lh $(MAIN_XELATEX) | awk '{print $$5}'))$(NC)"
+
+$(QUICK_XELATEX): $(QUICK_REF)
+	@echo "$(BLUE)Generating $(QUICK_XELATEX)...$(NC)"
+	@pandoc $(QUICK_REF) \
+		-o $(QUICK_XELATEX) \
+		--pdf-engine=xelatex
+	@echo "$(GREEN)✓ $(QUICK_XELATEX) created ($(shell ls -lh $(QUICK_XELATEX) | awk '{print $$5}'))$(NC)"
+
+# HTML output
+html: check-deps-html $(MAIN_HTML)
+	@echo "$(GREEN)✓ HTML generated successfully!$(NC)"
+
+check-deps-html:
+ifndef PANDOC
+	@echo "$(RED)Error: pandoc not found$(NC)"
+	@exit 1
+endif
+
+$(MAIN_HTML): $(MAIN_DOC) $(WEASYPRINT_CSS)
+	@echo "$(BLUE)Generating $(MAIN_HTML)...$(NC)"
+	@pandoc $(MAIN_DOC) \
+		-o $(MAIN_HTML) \
+		--css=$(WEASYPRINT_CSS) \
+		--embed-resources \
+		--standalone \
+		--toc \
+		--toc-depth=3 \
+		--metadata title="Cochise County Building Code"
+	@echo "$(GREEN)✓ $(MAIN_HTML) created ($(shell ls -lh $(MAIN_HTML) | awk '{print $$5}'))$(NC)"
+
+# Quick reference only
+quick-ref: check-deps
+ifeq ($(WEASYPRINT),yes)
+	@$(MAKE) --no-print-directory $(QUICK_WEASY)
+else ifneq ($(XELATEX),)
+	@$(MAKE) --no-print-directory $(QUICK_XELATEX)
+else
+	@echo "$(RED)No PDF engine available$(NC)"
+	@exit 1
+endif
+
+# Generate all possible outputs
+everything: check-deps
+	@echo "$(BLUE)Generating all possible outputs...$(NC)"
+ifeq ($(WEASYPRINT),yes)
+	@$(MAKE) --no-print-directory weasyprint
+else
+	@echo "$(YELLOW)⚠ Skipping WeasyPrint (not installed)$(NC)"
+endif
+ifneq ($(XELATEX),)
+	@$(MAKE) --no-print-directory xelatex
+else
+	@echo "$(YELLOW)⚠ Skipping XeLaTeX (not installed)$(NC)"
+endif
+ifdef PANDOC
+	@$(MAKE) --no-print-directory html
+endif
+	@echo "$(GREEN)✓ All available outputs generated!$(NC)"
+
+# Installation help
+install-help:
+	@echo "$(BLUE)=== Installation Instructions for $(OS) ===$(NC)"
+	@echo ""
+	@echo "$(YELLOW)Required:$(NC)"
+	@echo "  1. Pandoc (document converter)"
+ifeq ($(OS),macOS)
+	@echo "     brew install pandoc"
+else ifeq ($(OS),Linux)
+	@echo "     sudo apt-get install pandoc"
+else
+	@echo "     Visit: https://pandoc.org/installing.html"
+endif
+	@echo ""
+	@echo "$(YELLOW)Recommended (for WeasyPrint PDFs):$(NC)"
+	@echo "  2. Python 3 + WeasyPrint"
+ifeq ($(OS),macOS)
+	@echo "     brew install python3"
+endif
+	@echo "     pip3 install weasyprint"
+	@echo ""
+	@echo "$(YELLOW)Optional (for XeLaTeX PDFs with advanced typography):$(NC)"
+	@echo "  3. XeLaTeX + LaTeX packages"
+ifeq ($(OS),macOS)
+	@echo "     brew install --cask basictex"
+	@echo "     sudo tlmgr update --self"
+	@echo "     sudo tlmgr install lastpage fancyhdr xcolor colortbl mdframed \\"
+	@echo "                        tabularx booktabs longtable titlesec pgf zref"
+else ifeq ($(OS),Linux)
+	@echo "     sudo apt-get install texlive-xetex texlive-latex-extra"
+else
+	@echo "     Visit: https://www.latex-project.org/get/"
+endif
+	@echo ""
+	@echo "After installation, run '$(GREEN)make check$(NC)' to verify."
+	@echo ""
+
+# Help
+help:
+	@echo "$(BLUE)Cochise County Building Code - Makefile Help$(NC)"
+	@echo ""
+	@echo "$(YELLOW)Quick Start:$(NC)"
+	@echo "  make              - Build PDFs using best available method"
+	@echo "  make check        - Check what tools are installed"
+	@echo "  make install-help - Show installation instructions"
+	@echo ""
+	@echo "$(YELLOW)Specific Targets:$(NC)"
+	@echo "  make weasyprint   - Generate PDFs using WeasyPrint (recommended)"
+	@echo "  make xelatex      - Generate PDFs using XeLaTeX (advanced typography)"
+	@echo "  make html         - Generate HTML version"
+	@echo "  make quick-ref    - Generate Quick Reference Guide only"
+	@echo "  make everything   - Generate all possible formats"
+	@echo ""
+	@echo "$(YELLOW)Maintenance:$(NC)"
+	@echo "  make clean        - Remove generated PDF and HTML files"
+	@echo "  make help         - Show this help message"
+	@echo ""
+	@echo "$(YELLOW)Output Files:$(NC)"
+	@echo "  WeasyPrint:  $(MAIN_WEASY)"
+	@echo "               $(QUICK_WEASY)"
+	@echo "  XeLaTeX:     $(MAIN_XELATEX)"
+	@echo "               $(QUICK_XELATEX)"
+	@echo "  HTML:        $(MAIN_HTML)"
+	@echo ""
+
+# Clean generated files
+clean:
+	@echo "$(BLUE)Cleaning generated files...$(NC)"
+	@rm -f $(MAIN_WEASY) $(MAIN_XELATEX) $(MAIN_HTML) $(QUICK_WEASY) $(QUICK_XELATEX)
+	@echo "$(GREEN)✓ Clean complete$(NC)"
