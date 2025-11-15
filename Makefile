@@ -40,7 +40,12 @@ else
     PKG_MGR := your package manager
 endif
 
+# Check for Docker
+DOCKER := $(shell command -v docker 2> /dev/null)
+DOCKER_COMPOSE := $(shell command -v docker-compose 2> /dev/null)
+
 .PHONY: all check help clean weasyprint xelatex html quick-ref install-help
+.PHONY: docker docker-weasyprint docker-full docker-html docker-build docker-check
 
 # Default target - build what we can
 all: check-deps
@@ -305,6 +310,100 @@ help:
 	@echo "               $(QUICK_XELATEX)"
 	@echo "  HTML:        $(MAIN_HTML)"
 	@echo ""
+	@echo "$(YELLOW)Docker (no local installation required):$(NC)"
+	@echo "  make docker           - Build PDFs using Docker (WeasyPrint)"
+	@echo "  make docker-full      - Build all formats using Docker (includes XeLaTeX)"
+	@echo "  make docker-check     - Check if Docker is installed"
+	@echo ""
+
+# ============================================================================
+# Docker Targets - Build without installing dependencies locally
+# ============================================================================
+
+# Check if Docker is available
+docker-check:
+ifndef DOCKER
+	@echo "$(RED)✗ Docker is not installed$(NC)"
+	@echo ""
+	@echo "Docker allows you to build PDFs without installing pandoc, weasyprint, or xelatex."
+	@echo ""
+	@echo "$(YELLOW)Install Docker:$(NC)"
+ifeq ($(OS),macOS)
+	@echo "  brew install --cask docker"
+	@echo "  Or download from: https://www.docker.com/products/docker-desktop"
+else ifeq ($(OS),Linux)
+	@echo "  sudo apt-get install docker.io docker-compose"
+	@echo "  Or visit: https://docs.docker.com/engine/install/"
+else
+	@echo "  Visit: https://docs.docker.com/get-docker/"
+endif
+	@echo ""
+	@exit 1
+else
+	@echo "$(GREEN)✓ Docker found: $(DOCKER)$(NC)"
+ifneq ($(DOCKER_COMPOSE),)
+	@echo "$(GREEN)✓ Docker Compose found: $(DOCKER_COMPOSE)$(NC)"
+else
+	@echo "$(YELLOW)⚠ Docker Compose not found (optional)$(NC)"
+endif
+endif
+
+# Build using Docker with WeasyPrint (recommended, fast, small image)
+docker: docker-check
+	@echo "$(BLUE)Building PDFs using Docker (WeasyPrint)...$(NC)"
+	@echo "$(YELLOW)Note: First build may take a few minutes to download the image$(NC)"
+	@docker build --target builder-weasyprint -t building-codes:weasyprint .
+	@docker run --rm -v "$(PWD):/workspace" building-codes:weasyprint make weasyprint
+	@echo "$(GREEN)✓ Docker build complete!$(NC)"
+
+# Quick alias for docker
+docker-weasyprint: docker
+
+# Build all formats using Docker with full environment (includes XeLaTeX)
+docker-full: docker-check
+	@echo "$(BLUE)Building all formats using Docker (WeasyPrint + XeLaTeX)...$(NC)"
+	@echo "$(YELLOW)Note: First build may take 10-15 minutes due to XeLaTeX packages$(NC)"
+	@docker build --target builder-full -t building-codes:full .
+	@docker run --rm -v "$(PWD):/workspace" building-codes:full make everything
+	@echo "$(GREEN)✓ Docker build complete!$(NC)"
+
+# Build HTML using Docker
+docker-html: docker-check
+	@echo "$(BLUE)Building HTML using Docker...$(NC)"
+	@docker build --target builder-weasyprint -t building-codes:weasyprint .
+	@docker run --rm -v "$(PWD):/workspace" building-codes:weasyprint make html
+	@echo "$(GREEN)✓ Docker build complete!$(NC)"
+
+# Build Docker image only (for testing)
+docker-build: docker-check
+	@echo "$(BLUE)Building Docker image...$(NC)"
+	@docker build --target builder-weasyprint -t building-codes:weasyprint .
+	@echo "$(GREEN)✓ Docker image built$(NC)"
+
+# Alternative: Use docker-compose
+docker-compose-weasyprint:
+ifneq ($(DOCKER_COMPOSE),)
+	@echo "$(BLUE)Building with Docker Compose (WeasyPrint)...$(NC)"
+	@docker-compose run --rm build-weasyprint
+	@echo "$(GREEN)✓ Docker Compose build complete!$(NC)"
+else
+	@echo "$(RED)Docker Compose not found. Using docker directly...$(NC)"
+	@$(MAKE) docker
+endif
+
+docker-compose-full:
+ifneq ($(DOCKER_COMPOSE),)
+	@echo "$(BLUE)Building with Docker Compose (Full)...$(NC)"
+	@docker-compose run --rm build-full
+	@echo "$(GREEN)✓ Docker Compose build complete!$(NC)"
+else
+	@echo "$(RED)Docker Compose not found. Using docker directly...$(NC)"
+	@$(MAKE) docker-full
+endif
+
+# ============================================================================
+# Maintenance
+# ============================================================================
 
 # Clean generated files
 clean:

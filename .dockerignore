@@ -1,0 +1,75 @@
+# Docker ignore file - exclude unnecessary files from build context
+
+# Generated outputs
+*.pdf
+*.html
+*.zip
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+venv/
+ENV/
+env/
+.venv
+
+# IDE files
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+*.iml
+
+# Git
+.git/
+.gitignore
+
+# Extracted/temporary files
+cochise-building-safety-codes.txt
+cochise-local-amendments.txt
+extraction_progress.json
+ibc_extracted.json
+.playwright/
+test-output/
+*.log
+*.tmp
+*.bak
+.cache/
+
+# Documentation (keep only essential MD files)
+.claude/
+PROFESSIONAL_FORMATTING_SUMMARY.md
+
+# Scripts not needed for building (only need source files)
+extract_ibc.py
+extract_ibc_full.py
+extract_pdf.py
+parse_amendments.py
+build_combined_document.py
+build_full_document.py
+apply_professional_formatting.py
+create_cross_reference.py
+clean_for_xelatex.py
+fix_formatting_issues.py
+remove_emojis.py
+test_building_codes.py

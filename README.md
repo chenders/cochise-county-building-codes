@@ -77,9 +77,35 @@ python3 -m playwright install chromium
 
 ## Quick Start
 
-### Easiest Method: Using Make
+### Easiest Method: Using Docker (Zero Installation)
 
-The simplest way to build PDFs - just run:
+If you have Docker installed, you can build PDFs without installing any other dependencies:
+
+```bash
+make docker
+```
+
+This will:
+- Build a Docker container with all necessary tools (pandoc, weasyprint)
+- Generate PDFs inside the container
+- Save the PDFs to your local directory
+- No local installation of pandoc, python, or weasyprint needed!
+
+Other Docker commands:
+```bash
+make docker-check  # Check if Docker is installed
+make docker-full   # Build with XeLaTeX support (larger image)
+make docker-html   # Build HTML version
+```
+
+**Install Docker** (if needed):
+- macOS: `brew install --cask docker` or download from [docker.com](https://www.docker.com/products/docker-desktop)
+- Linux: `sudo apt-get install docker.io`
+- Windows: Download from [docker.com](https://www.docker.com/products/docker-desktop)
+
+### Alternative: Using Make (Local Installation)
+
+If you prefer to install tools locally, just run:
 
 ```bash
 make

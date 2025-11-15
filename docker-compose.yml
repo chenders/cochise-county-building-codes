@@ -1,0 +1,38 @@
+version: '3.8'
+
+services:
+  # Lightweight WeasyPrint-only build (recommended, faster)
+  build-weasyprint:
+    build:
+      context: .
+      target: builder-weasyprint
+    volumes:
+      - ./:/workspace
+    command: make weasyprint
+
+  # Full build with XeLaTeX support (larger image, slower)
+  build-full:
+    build:
+      context: .
+      target: builder-full
+    volumes:
+      - ./:/workspace
+    command: make everything
+
+  # Build HTML version
+  build-html:
+    build:
+      context: .
+      target: builder-weasyprint
+    volumes:
+      - ./:/workspace
+    command: make html
+
+  # Quick Reference Guide only
+  build-quick-ref:
+    build:
+      context: .
+      target: builder-weasyprint
+    volumes:
+      - ./:/workspace
+    command: make quick-ref
