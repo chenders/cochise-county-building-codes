@@ -106,6 +106,31 @@ Requires: `pandoc` and `weasyprint`. The Makefile will guide you through install
 - **Print-Ready**: Headers, footers, page numbers, multi-level table of contents
 - **Multiple Formats**: PDF (WeasyPrint/XeLaTeX) and HTML
 
+## Data Quality
+
+**Validation Score: 97.6%** (121/124 amendments matched to base code)
+
+| Code | Amendments | Match Rate | Base Code Status |
+|------|------------|------------|------------------|
+| IBC | 22 | 100% | 22 sections extracted |
+| IRC | 18 | 94.4% | 15 sections extracted |
+| NEC | 18 | 94.4% | NFPA auth required |
+| IPC | 12 | 100% | 47 sections extracted |
+| ISPSC | 11 | 100% | 10 sections extracted |
+| IEBC | 9 | 100% | 9 sections extracted |
+| IMC | 8 | 100% | 8 sections extracted |
+| IFC | 8 | 100% | 8 sections extracted |
+| IECC | 8 | 100% | 8 sections extracted |
+| IFGC | 7 | 100% | 7 sections extracted |
+| TINY | 3 | 66.7% | 4 sections extracted |
+
+**Outstanding Issues (3):**
+- NEC: Base code requires NFPA authentication (amendment text only)
+- IRC: Chapter 11 reference (not a specific section)
+- TINY: "About this appendix" (not a standard section number)
+
+Run `python3 scripts/validate_amendments.py` for full validation report.
+
 ## Project Structure
 
 ```
@@ -121,6 +146,7 @@ building-codes/
 │
 ├── data/                       # Extracted code sections (JSON)
 │   ├── parsed_amendments.json  # All 124 county amendments
+│   ├── validation_report.json  # Data quality metrics
 │   ├── ibc_sections.json       # 2015 IBC base code (~26KB)
 │   ├── irc_sections.json       # 2015 IRC base code (~26KB)
 │   ├── ipc_sections.json       # 2015 IPC base code (~18KB)
@@ -129,7 +155,8 @@ building-codes/
 ├── scripts/                    # Extraction and generation tools
 │   ├── parse_amendments.py     # Parse county amendment PDFs
 │   ├── extract_*_sections.py   # Extract base code from ICC
-│   └── generate_combined_documents.py  # Combine base + amendments
+│   ├── generate_combined_documents.py  # Combine base + amendments
+│   └── validate_amendments.py  # Cross-check amendments vs base codes
 │
 ├── docs/                       # Additional documentation
 │   ├── BUILDING.md            # PDF build instructions
