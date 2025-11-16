@@ -34,8 +34,14 @@ def clean_base_text(text: str) -> str:
     return text.strip()
 
 
-def apply_amendment(base_text: str, amendment: dict) -> str:
-    """Apply a single amendment to base text."""
+def apply_amendment(base_text: str, amendment: dict, include_base: bool = True) -> str:
+    """Apply a single amendment to base text.
+
+    Args:
+        base_text: The original IPC section text
+        amendment: The amendment dictionary
+        include_base: Whether to include base text (False for subsequent amendments to same section)
+    """
     operation = amendment.get('operation', 'manual_review')
     new_text = amendment.get('new_text', '')
     old_text = amendment.get('old_text', '')
@@ -48,17 +54,29 @@ def apply_amendment(base_text: str, amendment: dict) -> str:
 """
 
     if operation == 'replace':
-        result = f"""**ORIGINAL IPC TEXT:**
+        if include_base:
+            result = f"""**ORIGINAL IPC TEXT:**
 {base_text}
 
 {marker}
 **AMENDED TEXT (replaces above):**
 {new_text}
 """
+        else:
+            result = f"""{marker}
+**AMENDED TEXT (replaces above):**
+{new_text}
+"""
     elif operation in ['insert_after', 'insert_subsection']:
-        result = f"""{base_text}
+        if include_base:
+            result = f"""{base_text}
 
 {marker}
+**ADDED BY AMENDMENT:**
+{new_text}
+"""
+        else:
+            result = f"""{marker}
 **ADDED BY AMENDMENT:**
 {new_text}
 """
@@ -66,45 +84,85 @@ def apply_amendment(base_text: str, amendment: dict) -> str:
         if old_text and new_text:
             if old_text in base_text:
                 modified = base_text.replace(old_text, f"~~{old_text}~~ **{new_text}**")
-                result = f"""{marker}
+                if include_base:
+                    result = f"""{marker}
 {modified}
 """
+                else:
+                    result = f"""{marker}
+**TEXT MODIFICATION:**
+- Find: `{old_text}`
+- Replace with: `{new_text}`
+"""
             else:
-                result = f"""{base_text}
+                if include_base:
+                    result = f"""{base_text}
 
 {marker}
 **TEXT MODIFICATION:**
 - Find: `{old_text}`
 - Replace with: `{new_text}`
 """
+                else:
+                    result = f"""{marker}
+**TEXT MODIFICATION:**
+- Find: `{old_text}`
+- Replace with: `{new_text}`
+"""
         else:
-            result = f"""{base_text}
+            if include_base:
+                result = f"""{base_text}
 
 {marker}
 {new_text}
 """
+            else:
+                result = f"""{marker}
+{new_text}
+"""
     elif operation == 'delete':
-        result = f"""{marker}
+        if include_base:
+            result = f"""{marker}
 **SECTION DELETED BY AMENDMENT**
 
 ~~{base_text}~~
 """
+        else:
+            result = f"""{marker}
+**SECTION DELETED BY AMENDMENT**
+"""
     elif operation == 'delete_word':
         if old_text and old_text in base_text:
             modified = base_text.replace(old_text, f"~~{old_text}~~")
-            result = f"""{marker}
+            if include_base:
+                result = f"""{marker}
 {modified}
 """
+            else:
+                result = f"""{marker}
+**DELETE:** `{old_text}`
+"""
         else:
-            result = f"""{base_text}
+            if include_base:
+                result = f"""{base_text}
 
 {marker}
 **DELETE:** `{old_text}`
 """
+            else:
+                result = f"""{marker}
+**DELETE:** `{old_text}`
+"""
     elif operation == 'append':
-        result = f"""{base_text}
+        if include_base:
+            result = f"""{base_text}
 
 {marker}
+**APPENDED TEXT:**
+{new_text}
+"""
+        else:
+            result = f"""{marker}
 **APPENDED TEXT:**
 {new_text}
 """
@@ -114,9 +172,17 @@ def apply_amendment(base_text: str, amendment: dict) -> str:
 """
     else:
         original_instruction = amendment.get('original_instruction', 'See original document')
-        result = f"""{base_text}
+        if include_base:
+            result = f"""{base_text}
 
 {marker}
+**MANUAL REVIEW REQUIRED**
+
+Original amendment instruction:
+> {original_instruction}
+"""
+        else:
+            result = f"""{marker}
 **MANUAL REVIEW REQUIRED**
 
 Original amendment instruction:
@@ -221,8 +287,10 @@ def generate_document():
             doc_lines.append("")
 
             if section_amendments:
-                for amendment in section_amendments:
-                    amended_content = apply_amendment(base_text, amendment)
+                for i, amendment in enumerate(section_amendments):
+                    # Only include base text for first amendment to avoid duplication
+                    include_base = (i == 0)
+                    amended_content = apply_amendment(base_text, amendment, include_base)
                     doc_lines.append(amended_content)
             else:
                 doc_lines.append("*No amendment for this section*")
