@@ -1,13 +1,49 @@
-# Cochise County Building Code - Professional Documentation
+# Cochise County Building Code Reference
 
-A professionally-formatted building code document combining the 2015 International Building Code (IBC) with Cochise County, Arizona local amendments. Generates print-ready PDFs with visual distinction for local amendments, professional typography, and comprehensive table of contents.
+Comprehensive building code documentation combining the 2015 International Code Series with Cochise County, Arizona local amendments (Resolution 21-15). Includes all 11 adopted codes with 124 local amendments.
 
 [![License](https://img.shields.io/badge/License-Fair%20Use-blue.svg)](LICENSE)
-[![Code](https://img.shields.io/badge/Code-2015%20IBC-green.svg)](https://codes.iccsafe.org/)
+[![Codes](https://img.shields.io/badge/Codes-11%20Total-green.svg)](https://codes.iccsafe.org/)
+[![Amendments](https://img.shields.io/badge/Amendments-124-orange.svg)](output/combined_codes/)
 
 ## Quick Start
 
-### Recommended: Docker (Zero Installation)
+### View Combined Code Documents (Start Here)
+
+Open `output/combined_codes/` to find reference documents for all 11 codes:
+
+```bash
+open output/combined_codes/EXECUTIVE_SUMMARY_Key_Amendments.md
+```
+
+**Key Files:**
+- **EXECUTIVE_SUMMARY_Key_Amendments.md** - Critical requirements at a glance
+- **Cochise_County_Building_Codes_Index.md** - Master index of all codes
+- **Cochise_County_[CODE]_[YEAR].md** - Individual code documents with base text + amendments
+
+**Generate HTML versions:**
+```bash
+cd output/combined_codes
+for f in *.md; do pandoc "$f" -o "${f%.md}.html" --standalone --toc; done
+```
+
+### Codes Covered
+
+| Code | Version | Amendments | Key Focus |
+|------|---------|------------|-----------|
+| IBC | 2015 | 22 | Commercial/multi-family buildings |
+| IRC | 2015 | 18 | Residential construction |
+| NEC | 2014 | 18 | Electrical requirements |
+| IPC | 2015 | 12 | Plumbing & water conservation |
+| ISPSC | 2015 | 11 | Swimming pools & spas |
+| IEBC | 2015 | 9 | Existing building renovations |
+| IMC | 2015 | 8 | Mechanical systems |
+| IFC | 2015 | 8 | Fire protection |
+| IECC | 2012 | 8 | Energy efficiency |
+| IFGC | 2015 | 7 | Fuel gas systems |
+| TINY | 2018 | 3 | Tiny houses (400 sq ft or less) |
+
+### Professional PDF Generation (Docker)
 
 Build PDFs with a single command - no local dependencies needed:
 
@@ -77,21 +113,31 @@ building-codes/
 ├── README.md                   # This file
 ├── Makefile                    # Build automation
 ├── Dockerfile                  # Docker containerization
-├── docker-compose.yml          # Docker Compose configuration
 │
-├── docs/                       # Documentation
-│   ├── BUILDING.md            # Advanced build instructions
-│   ├── CLAUDE.md              # Project specification
+├── output/combined_codes/      # Combined code reference documents
+│   ├── EXECUTIVE_SUMMARY_Key_Amendments.md  # Critical requirements
+│   ├── Cochise_County_Building_Codes_Index.md
+│   └── Cochise_County_[CODE]_[YEAR].md (11 files)
+│
+├── data/                       # Extracted code sections (JSON)
+│   ├── parsed_amendments.json  # All 124 county amendments
+│   ├── ibc_sections.json       # 2015 IBC base code (~26KB)
+│   ├── irc_sections.json       # 2015 IRC base code (~26KB)
+│   ├── ipc_sections.json       # 2015 IPC base code (~18KB)
+│   └── ... (10 more code files)
+│
+├── scripts/                    # Extraction and generation tools
+│   ├── parse_amendments.py     # Parse county amendment PDFs
+│   ├── extract_*_sections.py   # Extract base code from ICC
+│   └── generate_combined_documents.py  # Combine base + amendments
+│
+├── docs/                       # Additional documentation
+│   ├── BUILDING.md            # PDF build instructions
 │   └── PROFESSIONAL_FORMATTING_SUMMARY.md
 │
-├── src/                        # Source files
-│   ├── markdown/              # Source documents
-│   ├── styles/                # CSS stylesheets
-│   └── templates/             # Document templates
-│
-├── data/                       # Parsed amendment data
-├── scripts/                    # Build scripts
-└── output/                     # Generated PDFs (gitignored)
+└── src/                        # Source files for PDF generation
+    ├── markdown/              # Source documents
+    └── styles/                # CSS stylesheets
 ```
 
 ## Advanced Usage
