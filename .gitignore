@@ -63,3 +63,4 @@ test-output/
 *.tmp
 *.bak
 .cache/
+*.iml
