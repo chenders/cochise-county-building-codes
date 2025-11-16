@@ -47,6 +47,7 @@ DOCKER_COMPOSE := $(shell command -v docker-compose 2> /dev/null)
 
 .PHONY: all check help clean weasyprint xelatex html quick-ref install-help
 .PHONY: docker docker-weasyprint docker-full docker-html docker-build docker-check
+.PHONY: codes-html codes-zip codes-dist
 
 # Default target - build what we can
 all: check-deps
@@ -295,6 +296,11 @@ help:
 	@echo "  make quick-ref    - Generate Quick Reference Guide only"
 	@echo "  make everything   - Generate all possible formats"
 	@echo ""
+	@echo "$(YELLOW)Combined Codes Reference:$(NC)"
+	@echo "  make codes-html   - Generate HTML for all code reference docs"
+	@echo "  make codes-zip    - Create distribution ZIP (~164KB)"
+	@echo "  make codes-dist   - Generate HTML + ZIP distribution package"
+	@echo ""
 	@echo "$(YELLOW)Maintenance:$(NC)"
 	@echo "  make clean        - Remove generated PDF and HTML files"
 	@echo "  make help         - Show this help message"
@@ -398,6 +404,42 @@ else
 endif
 
 # ============================================================================
+# Combined Codes Reference Documents
+# ============================================================================
+
+# Directory for combined code documents
+CODES_DIR := output/combined_codes
+DIST_ZIP := output/Cochise_County_Building_Codes.zip
+
+# Generate HTML for all combined code markdown files
+codes-html: check-deps-html
+	@echo "$(BLUE)Generating HTML for all combined code documents...$(NC)"
+	@count=0; \
+	for f in $(CODES_DIR)/*.md; do \
+		if [ -f "$$f" ]; then \
+			name=$$(basename "$$f" .md); \
+			echo "  Converting $$name.md to HTML..."; \
+			pandoc "$$f" -o "$(CODES_DIR)/$$name.html" --standalone --toc --toc-depth=2 2>/dev/null; \
+			count=$$((count + 1)); \
+		fi; \
+	done; \
+	echo "$(GREEN)✓ Generated $$count HTML files$(NC)"
+
+# Create distribution ZIP with all reference documents
+codes-zip: codes-html
+	@echo "$(BLUE)Creating distribution ZIP...$(NC)"
+	@cd output && zip -r Cochise_County_Building_Codes.zip combined_codes/*.html combined_codes/*.md -x "*/.DS_Store" 2>/dev/null
+	@size=$$(ls -lh $(DIST_ZIP) | awk '{print $$5}'); \
+	echo "$(GREEN)✓ Created $(DIST_ZIP) ($$size)$(NC)"
+
+# Full distribution: regenerate combined docs + HTML + ZIP
+codes-dist: codes-html codes-zip
+	@echo "$(GREEN)✓ Distribution package ready!$(NC)"
+	@echo "  ZIP: $(DIST_ZIP)"
+	@echo "  HTML files: $$(ls $(CODES_DIR)/*.html 2>/dev/null | wc -l | tr -d ' ') files"
+	@echo "  Markdown sources: $$(ls $(CODES_DIR)/*.md 2>/dev/null | wc -l | tr -d ' ') files"
+
+# ============================================================================
 # Maintenance
 # ============================================================================
 
@@ -405,4 +447,5 @@ endif
 clean:
 	@echo "$(BLUE)Cleaning generated files...$(NC)"
 	@rm -f $(MAIN_WEASY) $(MAIN_XELATEX) $(MAIN_HTML) $(QUICK_WEASY) $(QUICK_XELATEX)
+	@rm -f $(CODES_DIR)/*.html $(DIST_ZIP)
 	@echo "$(GREEN)✓ Clean complete$(NC)"
