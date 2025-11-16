@@ -1,0 +1,138 @@
+{
+  "summary": {
+    "total_amendments": 124,
+    "matched": 121,
+    "unmatched": 1,
+    "unknown": 2,
+    "match_rate": "97.6%"
+  },
+  "by_code": {
+    "IBC": {
+      "total_amendments": 22,
+      "matched": 22,
+      "unmatched": 0,
+      "unknown": 0,
+      "missing_sections": [],
+      "unknown_sections": [],
+      "has_base_code": true,
+      "sections_with_content": 22,
+      "total_base_sections": 22
+    },
+    "IRC": {
+      "total_amendments": 18,
+      "matched": 17,
+      "unmatched": 0,
+      "unknown": 1,
+      "missing_sections": [],
+      "unknown_sections": [
+        "13. At Chapter 11- Delete this chapter from the 2015 IRC and revert to the provisions of Chapter 4 i"
+      ],
+      "has_base_code": true,
+      "sections_with_content": 15,
+      "total_base_sections": 15
+    },
+    "IPC": {
+      "total_amendments": 12,
+      "matched": 12,
+      "unmatched": 0,
+      "unknown": 0,
+      "missing_sections": [],
+      "unknown_sections": [],
+      "has_base_code": true,
+      "sections_with_content": 41,
+      "total_base_sections": 47
+    },
+    "IMC": {
+      "total_amendments": 8,
+      "matched": 8,
+      "unmatched": 0,
+      "unknown": 0,
+      "missing_sections": [],
+      "unknown_sections": [],
+      "has_base_code": true,
+      "sections_with_content": 8,
+      "total_base_sections": 8
+    },
+    "NEC": {
+      "total_amendments": 18,
+      "matched": 17,
+      "unmatched": 1,
+      "unknown": 0,
+      "missing_sections": [
+        "210"
+      ],
+      "unknown_sections": [],
+      "has_base_code": false,
+      "sections_with_content": 0,
+      "total_base_sections": 14
+    },
+    "IEBC": {
+      "total_amendments": 9,
+      "matched": 9,
+      "unmatched": 0,
+      "unknown": 0,
+      "missing_sections": [],
+      "unknown_sections": [],
+      "has_base_code": true,
+      "sections_with_content": 9,
+      "total_base_sections": 9
+    },
+    "IFC": {
+      "total_amendments": 8,
+      "matched": 8,
+      "unmatched": 0,
+      "unknown": 0,
+      "missing_sections": [],
+      "unknown_sections": [],
+      "has_base_code": true,
+      "sections_with_content": 8,
+      "total_base_sections": 8
+    },
+    "IECC": {
+      "total_amendments": 8,
+      "matched": 8,
+      "unmatched": 0,
+      "unknown": 0,
+      "missing_sections": [],
+      "unknown_sections": [],
+      "has_base_code": true,
+      "sections_with_content": 8,
+      "total_base_sections": 8
+    },
+    "IFGC": {
+      "total_amendments": 7,
+      "matched": 7,
+      "unmatched": 0,
+      "unknown": 0,
+      "missing_sections": [],
+      "unknown_sections": [],
+      "has_base_code": true,
+      "sections_with_content": 7,
+      "total_base_sections": 7
+    },
+    "ISPSC": {
+      "total_amendments": 11,
+      "matched": 11,
+      "unmatched": 0,
+      "unknown": 0,
+      "missing_sections": [],
+      "unknown_sections": [],
+      "has_base_code": true,
+      "sections_with_content": 10,
+      "total_base_sections": 10
+    },
+    "TINY": {
+      "total_amendments": 3,
+      "matched": 2,
+      "unmatched": 0,
+      "unknown": 1,
+      "missing_sections": [],
+      "unknown_sections": [
+        "3. At About this appendix, replace first sentence to read, \u201c\u2026between 296 and 400 square feet in area"
+      ],
+      "has_base_code": true,
+      "sections_with_content": 4,
+      "total_base_sections": 4
+    }
+  }
+}
