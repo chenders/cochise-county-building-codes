@@ -141,13 +141,8 @@ ifneq ($(WEASYPRINT),yes)
 endif
 
 $(MAIN_WEASY): $(MAIN_DOC) $(WEASYPRINT_CSS)
-	@echo "$(BLUE)Generating $(MAIN_WEASY)...$(NC)"
-	@pandoc $(MAIN_DOC) \
-		-o $(MAIN_WEASY) \
-		--css=$(WEASYPRINT_CSS) \
-		--pdf-engine=weasyprint \
-		--toc \
-		--toc-depth=3
+	@echo "$(BLUE)Generating $(MAIN_WEASY) using memory-efficient split-markdown build...$(NC)"
+	@python3 -u scripts/build_pdf_split_markdown.py
 	@echo "$(GREEN)✓ $(MAIN_WEASY) created ($(shell ls -lh $(MAIN_WEASY) | awk '{print $$5}'))$(NC)"
 
 $(QUICK_WEASY): $(QUICK_REF) $(WEASYPRINT_CSS)

@@ -34,6 +34,7 @@ WORKDIR /workspace
 # Copy source files with new structure
 COPY src/ ./src/
 COPY data/ ./data/
+COPY scripts/ ./scripts/
 COPY Makefile ./
 
 # Default command: build using make
@@ -55,14 +56,15 @@ RUN apt-get update && apt-get install -y \
     libpangoft2-1.0-0 \
     && rm -rf /var/lib/apt/lists/*
 
-# Install WeasyPrint
-RUN pip3 install --no-cache-dir weasyprint
+# Install WeasyPrint and pypdf for PDF merging
+RUN pip3 install --no-cache-dir weasyprint pypdf
 
 WORKDIR /workspace
 
 # Copy source files with new structure
 COPY src/ ./src/
 COPY data/ ./data/
+COPY scripts/ ./scripts/
 COPY Makefile ./
 
 # Default command: build with WeasyPrint
