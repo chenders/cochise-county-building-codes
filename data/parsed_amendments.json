@@ -40,7 +40,7 @@
       },
       {
         "number": "7",
-        "section": "Section",
+        "section": "110.3.7",
         "text": "7. At Section, 110.3.7, Delete this section and renumber the remaining sections “110.3.7-110.3.9.”",
         "page": 1
       },
@@ -207,7 +207,7 @@
       },
       {
         "number": "13",
-        "section": "Chapter",
+        "section": "Unknown",
         "text": "13. At Chapter 11- Delete this chapter from the 2015 IRC and revert to the provisions of Chapter 4 in\nthe 2012 IECC. Where any referenced code section conflicts with this amendment, the Building \nOfficial shall have authority to make determinations, at such time, for code compliance.”",
         "page": 5
       },
@@ -792,7 +792,7 @@
       },
       {
         "number": "3",
-        "section": "About",
+        "section": "Unknown",
         "text": "3. At About this appendix, replace first sentence to read, “…between 296 and 400 square feet in area.”",
         "page": 19
       }

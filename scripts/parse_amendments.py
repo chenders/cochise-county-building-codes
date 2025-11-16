@@ -82,7 +82,8 @@ def parse_amendments(text_file):
                 j += 1
 
             # Extract section reference
-            section_match = re.search(r'At\s+(?:Section\s+|Article\s+|Table\s+)?([\w.()]+)', amendment_text)
+            # Handle patterns like "At Section 101.1" and "At Section, 110.3.7"
+            section_match = re.search(r'At\s+(?:Section[,\s]+|Article\s+|Table\s+)([\d.\w()]+)', amendment_text)
             section_ref = section_match.group(1) if section_match else 'Unknown'
 
             # Use current_code from header detection (most reliable)
