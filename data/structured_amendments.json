@@ -249,121 +249,22 @@
         "notes": [
           "Simple insertion"
         ]
-      },
-      {
-        "code": "IRC",
-        "amendment_number": "2",
-        "operation": "delete",
-        "target_section": "R401.3",
-        "target_title": null,
-        "new_text": null,
-        "old_text": null,
-        "page": 16,
-        "original_instruction": "2. At Section R401.3, Delete the entire section.",
-        "confidence": 0.95,
-        "notes": [
-          "Delete operation: entire"
-        ]
-      },
-      {
-        "code": "IRC",
-        "amendment_number": "3",
-        "operation": "manual_review",
-        "target_section": "R402.1.1",
-        "target_title": null,
-        "new_text": null,
-        "old_text": null,
-        "page": 16,
-        "original_instruction": "3. At Table R402.1.1, For Climate Zone 3, replace wood frame wall R-value with \"19\" and basement wall\nR-value with \"0\".",
-        "confidence": 0.1,
-        "notes": [
-          "Could not determine operation type - manual review required"
-        ]
-      },
-      {
-        "code": "IRC",
-        "amendment_number": "4",
-        "operation": "delete",
-        "target_section": "R402.2.4",
-        "target_title": null,
-        "new_text": null,
-        "old_text": null,
-        "page": 16,
-        "original_instruction": "4. At Section R402.2.4, Delete the entire section.",
-        "confidence": 0.95,
-        "notes": [
-          "Delete operation: entire"
-        ]
-      },
-      {
-        "code": "IRC",
-        "amendment_number": "5",
-        "operation": "delete_word",
-        "target_section": "R402.4.1.1",
-        "target_title": null,
-        "new_text": null,
-        "old_text": null,
-        "page": 16,
-        "original_instruction": "5. At Table R402.4.1.1, Delete the second sentence under Fireplace criteria.",
-        "confidence": 0.0,
-        "notes": []
-      },
-      {
-        "code": "IRC",
-        "amendment_number": "6",
-        "operation": "delete",
-        "target_section": "R402.4.1.2",
-        "target_title": null,
-        "new_text": null,
-        "old_text": null,
-        "page": 16,
-        "original_instruction": "6. At Section R402.4.1.2, Delete the entire section.",
-        "confidence": 0.95,
-        "notes": [
-          "Delete operation: entire"
-        ]
-      },
-      {
-        "code": "IRC",
-        "amendment_number": "7",
-        "operation": "replace",
-        "target_section": "R405.4.2",
-        "target_title": null,
-        "new_text": "Compliance software tools or other comparable tools that\ngenerate a report that documents….",
-        "old_text": null,
-        "page": 16,
-        "original_instruction": "7. At Section R405.4.2, Change to read: Compliance software tools or other comparable tools that\ngenerate a report that documents….",
-        "confidence": 0.9,
-        "notes": []
-      },
-      {
-        "code": "IRC",
-        "amendment_number": "8",
-        "operation": "replace",
-        "target_section": "R405.4.3",
-        "target_title": null,
-        "new_text": "The code official may require the following documents:",
-        "old_text": null,
-        "page": 16,
-        "original_instruction": "8. At Section R405.4.3, Change to read: The code official may require the following documents:",
-        "confidence": 0.9,
-        "notes": []
       }
     ],
     "statistics": {
-      "total": 25,
-      "auto_applicable": 22,
-      "needs_review": 3,
+      "total": 18,
+      "auto_applicable": 17,
+      "needs_review": 1,
       "by_operation": {
-        "replace": 8,
-        "manual_review": 2,
+        "replace": 6,
+        "manual_review": 1,
         "modify_text": 2,
         "insert_subsection": 1,
         "insert_after": 4,
         "retitle": 1,
-        "delete": 4,
+        "delete": 1,
         "append": 1,
-        "delete_word": 2
+        "delete_word": 1
       }
     }
   },
@@ -539,9 +440,26 @@
         "original_instruction": "12. At Section 1108.1, insert at the end of this section: The overflow opening in the\ndownspout/rainwater leader box shall not be considered the secondary (emergency) roof drain of a \nscupper. Regardless of the size of the roof drain or scupper, secondary (emergency) roof drains or \nscuppers are required. Secondary (emergency) roof drains or scuppers shall be the same size as the \nroof drains or scuppers with the inlet flow line 2 inches maximum above the low point of the roof and \nshall be independent from the roof drain or scupper. \n13. Specifically adopt Appendices B [3\" per hour], C and E. \n14. Insert Water Conservation Code, as follows:  \n \nWater Conservation Code  \n \nCertification \n \nThe plumbing fixtures and devices required to be installed pursuant to this article shall be certified by the \nInternational Association of Plumbing and Mechanical Officials and comply with all applicable American-\nNational Standards Institute standards. All new plumbing features are required to use WaterSense or \nEnergy Star-rated products when such labeled fixtures are available. \n \nDefinitions \n \nIn this article, unless the context otherwise requires: \n \n1. \"Commercial, industrial and public construction\" means buildings used for commercial, \nindustrial or public purposes, including restaurants, bars, nightclubs, public buildings, comfort \nstations, schools, gymnasia, factories, offices, athletic clubs, hotels and motels. \n2. \"Person\" means an individual, public or private corporation, company, partnership, firm, \nassociation, society, estate or trust, any other private organization or enterprise, the United \nStates, any state, territory or country or a governmental entity, political subdivision or \nmunicipal corporation organized under or subject to the constitution and laws of this state. \n3. \"Plumbing fixture\" means a lavatory faucet, lavatory faucet replacement aerator, kitchen \nfaucet, kitchen faucet replacement aerator, shower head, urinal, water closet, evaporative \ncooler or decorative fountain. Plumbing fixture does not include parts necessary for routine \nmaintenance. \n4. \"PSI\" means pounds per square inch of water pressure. \n5.  \"Residential construction\" or \"residential dwelling\" means buildings used for temporary or \npermanent human habitation, including single family residences and accessory guest houses, \nmulti-family dwellings, townhouses, condominiums, apartments, the sleeping quarters of \nhotels and motels, dormitories and group housing units. \n6. \"Urinal\" means a fixture that consists of a water flushed bowl, and any associated flush valve, \nand that is used for the disposal of human urine. \n7. \"Water closet\" means a fixture that consists of a water flushed bowl, and any associated flush \nvalve, and that is used for the disposal of all wastes from the human body.",
         "confidence": 0.85,
         "notes": []
-      },
+      }
+    ],
+    "statistics": {
+      "total": 12,
+      "auto_applicable": 11,
+      "needs_review": 1,
+      "by_operation": {
+        "insert_after": 2,
+        "manual_review": 1,
+        "replace": 3,
+        "delete": 2,
+        "append": 4
+      }
+    }
+  },
+  "IMC": {
+    "name": "International Mechanical Code",
+    "amendments": [
       {
-        "code": "IPC",
+        "code": "IMC",
         "amendment_number": "1",
         "operation": "insert_after",
         "target_section": "101.1",
@@ -556,7 +474,7 @@
         ]
       },
       {
-        "code": "IPC",
+        "code": "IMC",
         "amendment_number": "2",
         "operation": "replace",
         "target_section": "103.1",
@@ -569,7 +487,7 @@
         "notes": []
       },
       {
-        "code": "IPC",
+        "code": "IMC",
         "amendment_number": "3",
         "operation": "delete",
         "target_section": "103.2",
@@ -584,7 +502,7 @@
         ]
       },
       {
-        "code": "IPC",
+        "code": "IMC",
         "amendment_number": "4",
         "operation": "delete",
         "target_section": "103.3",
@@ -599,7 +517,7 @@
         ]
       },
       {
-        "code": "IPC",
+        "code": "IMC",
         "amendment_number": "5",
         "operation": "replace",
         "target_section": "106.5.2",
@@ -614,7 +532,7 @@
         ]
       },
       {
-        "code": "IPC",
+        "code": "IMC",
         "amendment_number": "6",
         "operation": "replace",
         "target_section": "106.5.3",
@@ -629,7 +547,7 @@
         ]
       },
       {
-        "code": "IPC",
+        "code": "IMC",
         "amendment_number": "7",
         "operation": "insert_after",
         "target_section": "202",
@@ -644,7 +562,7 @@
         ]
       },
       {
-        "code": "IPC",
+        "code": "IMC",
         "amendment_number": "8",
         "operation": "insert_after",
         "target_section": "507.12",
@@ -655,581 +573,16 @@
         "original_instruction": "8. At Section 507.12 insert after the paragraph, \"Exception-Domestic cooking appliances used in a\n\"Warming Kitchen\". Domestic appliances must still meet the provisions of Section 505.",
         "confidence": 0.85,
         "notes": []
-      },
-      {
-        "code": "IPC",
-        "amendment_number": "1",
-        "operation": "insert_after",
-        "target_section": "101.1",
-        "target_title": null,
-        "new_text": "Cochise County",
-        "old_text": null,
-        "page": 14,
-        "original_instruction": "1. At Section 101.1, insert \"Cochise County\".",
-        "confidence": 0.8,
-        "notes": [
-          "Simple insertion"
-        ]
-      },
-      {
-        "code": "IPC",
-        "amendment_number": "2",
-        "operation": "delete_word",
-        "target_section": "101.4.2",
-        "target_title": null,
-        "new_text": null,
-        "old_text": null,
-        "page": 14,
-        "original_instruction": "2. At Section 101.4.2, delete reference to International Property Maintenance Code.",
-        "confidence": 0.75,
-        "notes": [
-          "Word deletion - may need manual verification"
-        ]
-      },
-      {
-        "code": "IPC",
-        "amendment_number": "3",
-        "operation": "replace",
-        "target_section": "103.1",
-        "target_title": null,
-        "new_text": "Enforcement agency. There exists a Building Safety Division\nunder the Development Services Department. The code official in charge thereof shall be known as \nthe Building Official.",
-        "old_text": null,
-        "page": 14,
-        "original_instruction": "3. At Section 103.1, Change it to read: Enforcement agency. There exists a Building Safety Division\nunder the Development Services Department. The code official in charge thereof shall be known as \nthe Building Official.",
-        "confidence": 0.9,
-        "notes": []
-      },
-      {
-        "code": "IPC",
-        "amendment_number": "4",
-        "operation": "delete",
-        "target_section": "103.2",
-        "target_title": null,
-        "new_text": null,
-        "old_text": null,
-        "page": 14,
-        "original_instruction": "4. At Section 103.2, delete the entire section.",
-        "confidence": 0.95,
-        "notes": [
-          "Delete operation: entire"
-        ]
-      },
-      {
-        "code": "IPC",
-        "amendment_number": "5",
-        "operation": "delete",
-        "target_section": "103.3",
-        "target_title": null,
-        "new_text": null,
-        "old_text": null,
-        "page": 14,
-        "original_instruction": "5. At Section 103.3, delete the entire section.",
-        "confidence": 0.95,
-        "notes": [
-          "Delete operation: entire"
-        ]
-      },
-      {
-        "code": "IPC",
-        "amendment_number": "6",
-        "operation": "delete_word",
-        "target_section": "302.2",
-        "target_title": null,
-        "new_text": null,
-        "old_text": null,
-        "page": 14,
-        "original_instruction": "6. At Section 302.2, delete reference to International Property Maintenance Code and International\nPrivate Sewage Disposal Code.",
-        "confidence": 0.75,
-        "notes": [
-          "Word deletion - may need manual verification"
-        ]
-      },
-      {
-        "code": "IPC",
-        "amendment_number": "7",
-        "operation": "delete_word",
-        "target_section": "609.2",
-        "target_title": null,
-        "new_text": null,
-        "old_text": null,
-        "page": 14,
-        "original_instruction": "7. At Section 609.2, delete the exception.",
-        "confidence": 0.75,
-        "notes": [
-          "Word deletion - may need manual verification"
-        ]
-      },
-      {
-        "code": "IPC",
-        "amendment_number": "8",
-        "operation": "delete_word",
-        "target_section": "1301.2",
-        "target_title": null,
-        "new_text": null,
-        "old_text": null,
-        "page": 14,
-        "original_instruction": "8. At Section 1301.2, delete reference to International Property Maintenance Code.",
-        "confidence": 0.75,
-        "notes": [
-          "Word deletion - may need manual verification"
-        ]
-      },
-      {
-        "code": "IPC",
-        "amendment_number": "9",
-        "operation": "delete_word",
-        "target_section": "1401.3.2",
-        "target_title": null,
-        "new_text": null,
-        "old_text": null,
-        "page": 14,
-        "original_instruction": "9. At Section 1401.3.2, delete reference to International Property Maintenance Code.\n10. Specifically adopt Appendices A and B.",
-        "confidence": 0.75,
-        "notes": [
-          "Word deletion - may need manual verification"
-        ]
-      },
-      {
-        "code": "IPC",
-        "amendment_number": "1",
-        "operation": "insert_after",
-        "target_section": "101.1",
-        "target_title": null,
-        "new_text": "Cochise County",
-        "old_text": null,
-        "page": 15,
-        "original_instruction": "1. At Section 101.1, insert \"Cochise County\".",
-        "confidence": 0.8,
-        "notes": [
-          "Simple insertion"
-        ]
-      },
-      {
-        "code": "IPC",
-        "amendment_number": "2",
-        "operation": "replace",
-        "target_section": "103.1",
-        "target_title": null,
-        "new_text": "Enforcement agency. There exists a Building Safety Division\nunder the Development Services Department. The code official in charge thereof shall be known as \nthe Building Official. Any code reference to fire code official shall be replaced by Building Official.",
-        "old_text": null,
-        "page": 15,
-        "original_instruction": "2. At Section 103.1, Change it to read: Enforcement agency. There exists a Building Safety Division\nunder the Development Services Department. The code official in charge thereof shall be known as \nthe Building Official. Any code reference to fire code official shall be replaced by Building Official.",
-        "confidence": 0.9,
-        "notes": []
-      },
-      {
-        "code": "IPC",
-        "amendment_number": "3",
-        "operation": "delete",
-        "target_section": "103.2",
-        "target_title": null,
-        "new_text": null,
-        "old_text": null,
-        "page": 15,
-        "original_instruction": "3. At Section 103.2, delete the entire section.",
-        "confidence": 0.95,
-        "notes": [
-          "Delete operation: entire"
-        ]
-      },
-      {
-        "code": "IPC",
-        "amendment_number": "4",
-        "operation": "delete",
-        "target_section": "103.3",
-        "target_title": null,
-        "new_text": null,
-        "old_text": null,
-        "page": 15,
-        "original_instruction": "4. At Section 103.3, delete the entire section.",
-        "confidence": 0.95,
-        "notes": [
-          "Delete operation: entire"
-        ]
-      },
-      {
-        "code": "IPC",
-        "amendment_number": "5",
-        "operation": "replace",
-        "target_section": "105.4.1",
-        "target_title": null,
-        "new_text": "The construction documents shall be\nprepared by a registered design professional.",
-        "old_text": null,
-        "page": 15,
-        "original_instruction": "5. At Section 105.4.1, change the second sentence to read: The construction documents shall be\nprepared by a registered design professional.",
-        "confidence": 0.9,
-        "notes": []
-      },
-      {
-        "code": "IPC",
-        "amendment_number": "6",
-        "operation": "replace",
-        "target_section": "503.3",
-        "target_title": null,
-        "new_text": "Fire lanes shall be marked with free standing signs or marked\ncurbs, sidewalks, or other traffic surfaces that have the words NO PARKING-FIRE LANE painted in \ncontrasting colors at a size and spacing approved by the Building Official.",
-        "old_text": null,
-        "page": 15,
-        "original_instruction": "6. At Section 503.3, change to read: \"Fire lanes shall be marked with free standing signs or marked\ncurbs, sidewalks, or other traffic surfaces that have the words NO PARKING-FIRE LANE painted in \ncontrasting colors at a size and spacing approved by the Building Official.\"",
-        "confidence": 0.9,
-        "notes": []
-      },
-      {
-        "code": "IPC",
-        "amendment_number": "7",
-        "operation": "replace",
-        "target_section": "901.4.6",
-        "target_title": null,
-        "new_text": "Fire pump and automatic sprinkler system riser\nrooms shall be provided with an exterior door(s) …",
-        "old_text": null,
-        "page": 15,
-        "original_instruction": "7. At Section 901.4.6, change last paragraph to read: \"Fire pump and automatic sprinkler system riser\nrooms shall be provided with an exterior door(s) …\"",
-        "confidence": 0.9,
-        "notes": []
-      },
-      {
-        "code": "IPC",
-        "amendment_number": "8",
-        "operation": "manual_review",
-        "target_section": "1011.7.3",
-        "target_title": null,
-        "new_text": null,
-        "old_text": null,
-        "page": 15,
-        "original_instruction": "8. At Section 1011.7.3, exception, change the reference of 1/2- inch gypsum board to 5/8 -inch Type X\ngypsum board. \n9. Specifically adopt Appendices B, D, E, F and G.",
-        "confidence": 0.3,
-        "notes": [
-          "Could not parse text modification"
-        ]
-      },
-      {
-        "code": "IPC",
-        "amendment_number": "1",
-        "operation": "insert_after",
-        "target_section": "C101.1",
-        "target_title": null,
-        "new_text": "Cochise County",
-        "old_text": null,
-        "page": 16,
-        "original_instruction": "1. At Section C101.1, insert \"Cochise County\".",
-        "confidence": 0.8,
-        "notes": [
-          "Simple insertion"
-        ]
-      },
-      {
-        "code": "IPC",
-        "amendment_number": "1",
-        "operation": "insert_after",
-        "target_section": "101.1",
-        "target_title": null,
-        "new_text": "Cochise County",
-        "old_text": null,
-        "page": 17,
-        "original_instruction": "1. At Section 101.1, insert \"Cochise County\".",
-        "confidence": 0.8,
-        "notes": [
-          "Simple insertion"
-        ]
-      },
-      {
-        "code": "IPC",
-        "amendment_number": "2",
-        "operation": "replace",
-        "target_section": "103.1",
-        "target_title": null,
-        "new_text": "Enforcement agency. There exists a Building Safety Division\nunder the Development Services Department. The code official in charge thereof shall be known as \nthe Building Official.",
-        "old_text": null,
-        "page": 17,
-        "original_instruction": "2. At Section 103.1, Change it to read: Enforcement agency. There exists a Building Safety Division\nunder the Development Services Department. The code official in charge thereof shall be known as \nthe Building Official.",
-        "confidence": 0.9,
-        "notes": []
-      },
-      {
-        "code": "IPC",
-        "amendment_number": "3",
-        "operation": "delete",
-        "target_section": "103.2",
-        "target_title": null,
-        "new_text": null,
-        "old_text": null,
-        "page": 17,
-        "original_instruction": "3. At Section 103.2, delete the entire section.",
-        "confidence": 0.95,
-        "notes": [
-          "Delete operation: entire"
-        ]
-      },
-      {
-        "code": "IPC",
-        "amendment_number": "4",
-        "operation": "delete",
-        "target_section": "103.3",
-        "target_title": null,
-        "new_text": null,
-        "old_text": null,
-        "page": 17,
-        "original_instruction": "4. At Section 103.3, delete the entire section.",
-        "confidence": 0.95,
-        "notes": [
-          "Delete operation: entire"
-        ]
-      },
-      {
-        "code": "IPC",
-        "amendment_number": "5",
-        "operation": "replace",
-        "target_section": "106.6.2",
-        "target_title": null,
-        "new_text": "The valuation of work for a permit shall be\ndetermined from the County adopted ICC Bi-Yearly Building Valuation Data or the adopted Building \nPermit Fee Rate Schedule.",
-        "old_text": null,
-        "page": 17,
-        "original_instruction": "5. At Section 106.6.2, Delete the entire section and insert: The valuation of work for a permit shall be\ndetermined from the County adopted ICC Bi-Yearly Building Valuation Data or the adopted Building \nPermit Fee Rate Schedule.",
-        "confidence": 0.9,
-        "notes": [
-          "Delete and replace operation"
-        ]
-      },
-      {
-        "code": "IPC",
-        "amendment_number": "6",
-        "operation": "replace",
-        "target_section": "106.6.3",
-        "target_title": null,
-        "new_text": "the International Building\nCode, 2015 edition, Section 109.6, as amended.",
-        "old_text": null,
-        "page": 17,
-        "original_instruction": "6. At Section 106.6.3, Delete the entire section and insert in lieu thereof the International Building\nCode, 2015 edition, Section 109.6, as amended.",
-        "confidence": 0.9,
-        "notes": [
-          "Delete and replace operation"
-        ]
-      },
-      {
-        "code": "IPC",
-        "amendment_number": "7",
-        "operation": "adopt",
-        "target_section": "303.7",
-        "target_title": null,
-        "new_text": "Adopt: A, B, C, and D",
-        "old_text": null,
-        "page": 17,
-        "original_instruction": "7. At Section 303.7, insert subsection 303.7.1 to read: \"Liquefied petroleum gas piping shall not\nserve any gas appliance located in a pit or basement where heavier-than-air gas might collect to \nform a flammable mixture.\" \n \n8. Specifically adopt Appendices A, B, C, and D.",
-        "confidence": 0.8,
-        "notes": []
-      },
-      {
-        "code": "IPC",
-        "amendment_number": "1",
-        "operation": "insert_after",
-        "target_section": "101.1",
-        "target_title": null,
-        "new_text": "Cochise County",
-        "old_text": null,
-        "page": 18,
-        "original_instruction": "1. At Section 101.1, insert \"Cochise County\".",
-        "confidence": 0.8,
-        "notes": [
-          "Simple insertion"
-        ]
-      },
-      {
-        "code": "IPC",
-        "amendment_number": "2",
-        "operation": "replace",
-        "target_section": "103.1",
-        "target_title": null,
-        "new_text": "Enforcement agency. There exists a Building Safety Division\nunder the Development Services Department. The code official in charge thereof shall be known as \nthe Building Official.",
-        "old_text": null,
-        "page": 18,
-        "original_instruction": "2. At Section 103.1, Change it to read: Enforcement agency. There exists a Building Safety Division\nunder the Development Services Department. The code official in charge thereof shall be known as \nthe Building Official.",
-        "confidence": 0.9,
-        "notes": []
-      },
-      {
-        "code": "IPC",
-        "amendment_number": "3",
-        "operation": "delete",
-        "target_section": "103.2",
-        "target_title": null,
-        "new_text": null,
-        "old_text": null,
-        "page": 18,
-        "original_instruction": "3. At Section 103.2, Delete the entire section.",
-        "confidence": 0.95,
-        "notes": [
-          "Delete operation: entire"
-        ]
-      },
-      {
-        "code": "IPC",
-        "amendment_number": "4",
-        "operation": "delete",
-        "target_section": "103.3",
-        "target_title": null,
-        "new_text": null,
-        "old_text": null,
-        "page": 18,
-        "original_instruction": "4. At Section 103.3, Delete the entire section.",
-        "confidence": 0.95,
-        "notes": [
-          "Delete operation: entire"
-        ]
-      },
-      {
-        "code": "IPC",
-        "amendment_number": "5",
-        "operation": "replace",
-        "target_section": "105.6.2",
-        "target_title": null,
-        "new_text": "The valuation of work for a permit shall be\ndetermined from the County adopted ICC Bi-Yearly Building Valuation Data or the adopted Building \nPermit Fee Rate Schedule.",
-        "old_text": null,
-        "page": 18,
-        "original_instruction": "5. At Section 105.6.2, Delete the entire section and insert: The valuation of work for a permit shall be\ndetermined from the County adopted ICC Bi-Yearly Building Valuation Data or the adopted Building \nPermit Fee Rate Schedule.",
-        "confidence": 0.9,
-        "notes": [
-          "Delete and replace operation"
-        ]
-      },
-      {
-        "code": "IPC",
-        "amendment_number": "6",
-        "operation": "delete",
-        "target_section": "105.6.3",
-        "target_title": null,
-        "new_text": null,
-        "old_text": null,
-        "page": 18,
-        "original_instruction": "6. At Section 105.6.3, Delete the entire section.",
-        "confidence": 0.95,
-        "notes": [
-          "Delete operation: entire"
-        ]
-      },
-      {
-        "code": "IPC",
-        "amendment_number": "7",
-        "operation": "manual_review",
-        "target_section": "202",
-        "target_title": null,
-        "new_text": null,
-        "old_text": null,
-        "page": 18,
-        "original_instruction": "7. At Section 202 amend the definition of \"RESIDENTIAL SWIMMING POOL\" (Residential Pool) by\ndeleting the first two sentences, and replacing them with, \"Is any structure, which is accessory to a \nresidential use, intended for swimming or recreational bathing that contains water over 24 inches \n(610 mm) deep. This includes onground storable pools, and permanent inground swimming pools.",
-        "confidence": 0.1,
-        "notes": [
-          "Could not determine operation type - manual review required"
-        ]
-      },
-      {
-        "code": "IPC",
-        "amendment_number": "8",
-        "operation": "manual_review",
-        "target_section": "303.1.3",
-        "target_title": null,
-        "new_text": null,
-        "old_text": null,
-        "page": 18,
-        "original_instruction": "8. At Section 303.1.3, add to the end of the first sentence, \"and requirements in the Cochise County\nZoning Regulations, section 1816 and 1819.01(A).\"",
-        "confidence": 0.3,
-        "notes": [
-          "Could not parse append instruction"
-        ]
-      },
-      {
-        "code": "IPC",
-        "amendment_number": "9",
-        "operation": "replace",
-        "target_section": "305.2.1 (1)",
-        "target_title": null,
-        "new_text": "The top of the barrier shall be not less than 60 inches…",
-        "old_text": null,
-        "page": 18,
-        "original_instruction": "9. At Section 305.2.1 (1), Change to read, \"The top of the barrier shall be not less than 60 inches…\"",
-        "confidence": 0.9,
-        "notes": []
-      },
-      {
-        "code": "IPC",
-        "amendment_number": "10",
-        "operation": "replace",
-        "target_section": "305.5 (1)",
-        "target_title": null,
-        "new_text": "…, the top of the wall is not less than 60 inches…",
-        "old_text": null,
-        "page": 18,
-        "original_instruction": "10. At Section 305.5 (1), Change to read, \"…, the top of the wall is not less than 60 inches…\"",
-        "confidence": 0.9,
-        "notes": []
-      },
-      {
-        "code": "IPC",
-        "amendment_number": "11",
-        "operation": "replace",
-        "target_section": "305.5 (2)",
-        "target_title": null,
-        "new_text": "…, the top of the barrier is not less than 60 inches…",
-        "old_text": null,
-        "page": 18,
-        "original_instruction": "11. At Section 305.5 (2), Change to read, \"…, the top of the barrier is not less than 60 inches…\"",
-        "confidence": 0.9,
-        "notes": []
-      },
-      {
-        "code": "IPC",
-        "amendment_number": "1",
-        "operation": "replace",
-        "target_section": "101.1",
-        "target_title": null,
-        "new_text": "Tiny houses shall comply with the 2015 IRC code\nexcept as otherwise stated in this appendix.",
-        "old_text": null,
-        "page": 19,
-        "original_instruction": "1. At Section 101.1, replace second sentence with: Tiny houses shall comply with the 2015 IRC code\nexcept as otherwise stated in this appendix.",
-        "confidence": 0.9,
-        "notes": []
-      },
-      {
-        "code": "IPC",
-        "amendment_number": "2",
-        "operation": "delete_word",
-        "target_section": "102.1",
-        "target_title": null,
-        "new_text": null,
-        "old_text": null,
-        "page": 19,
-        "original_instruction": "2. At Section 102.1, delete the second sentence.",
-        "confidence": 0.75,
-        "notes": [
-          "Word deletion - may need manual verification"
-        ]
-      },
-      {
-        "code": "IPC",
-        "amendment_number": "3",
-        "operation": "manual_review",
-        "target_section": "About",
-        "target_title": null,
-        "new_text": null,
-        "old_text": null,
-        "page": 19,
-        "original_instruction": "3. At About this appendix, replace first sentence to read, \"…between 296 and 400 square feet in area.\"",
-        "confidence": 0.3,
-        "notes": [
-          "Could not extract replacement text"
-        ]
       }
     ],
     "statistics": {
-      "total": 59,
-      "auto_applicable": 54,
-      "needs_review": 5,
+      "total": 8,
+      "auto_applicable": 8,
+      "needs_review": 0,
       "by_operation": {
-        "insert_after": 10,
-        "manual_review": 5,
-        "replace": 20,
-        "delete": 13,
-        "append": 4,
-        "delete_word": 6,
-        "adopt": 1
+        "insert_after": 3,
+        "replace": 3,
+        "delete": 2
       }
     }
   },
@@ -1480,6 +833,762 @@
       "by_operation": {
         "replace": 6,
         "append": 11,
+        "manual_review": 1
+      }
+    }
+  },
+  "IEBC": {
+    "name": "International Existing Building Code",
+    "amendments": [
+      {
+        "code": "IEBC",
+        "amendment_number": "1",
+        "operation": "insert_after",
+        "target_section": "101.1",
+        "target_title": null,
+        "new_text": "Cochise County",
+        "old_text": null,
+        "page": 14,
+        "original_instruction": "1. At Section 101.1, insert \"Cochise County\".",
+        "confidence": 0.8,
+        "notes": [
+          "Simple insertion"
+        ]
+      },
+      {
+        "code": "IEBC",
+        "amendment_number": "2",
+        "operation": "delete_word",
+        "target_section": "101.4.2",
+        "target_title": null,
+        "new_text": null,
+        "old_text": null,
+        "page": 14,
+        "original_instruction": "2. At Section 101.4.2, delete reference to International Property Maintenance Code.",
+        "confidence": 0.75,
+        "notes": [
+          "Word deletion - may need manual verification"
+        ]
+      },
+      {
+        "code": "IEBC",
+        "amendment_number": "3",
+        "operation": "replace",
+        "target_section": "103.1",
+        "target_title": null,
+        "new_text": "Enforcement agency. There exists a Building Safety Division\nunder the Development Services Department. The code official in charge thereof shall be known as \nthe Building Official.",
+        "old_text": null,
+        "page": 14,
+        "original_instruction": "3. At Section 103.1, Change it to read: Enforcement agency. There exists a Building Safety Division\nunder the Development Services Department. The code official in charge thereof shall be known as \nthe Building Official.",
+        "confidence": 0.9,
+        "notes": []
+      },
+      {
+        "code": "IEBC",
+        "amendment_number": "4",
+        "operation": "delete",
+        "target_section": "103.2",
+        "target_title": null,
+        "new_text": null,
+        "old_text": null,
+        "page": 14,
+        "original_instruction": "4. At Section 103.2, delete the entire section.",
+        "confidence": 0.95,
+        "notes": [
+          "Delete operation: entire"
+        ]
+      },
+      {
+        "code": "IEBC",
+        "amendment_number": "5",
+        "operation": "delete",
+        "target_section": "103.3",
+        "target_title": null,
+        "new_text": null,
+        "old_text": null,
+        "page": 14,
+        "original_instruction": "5. At Section 103.3, delete the entire section.",
+        "confidence": 0.95,
+        "notes": [
+          "Delete operation: entire"
+        ]
+      },
+      {
+        "code": "IEBC",
+        "amendment_number": "6",
+        "operation": "delete_word",
+        "target_section": "302.2",
+        "target_title": null,
+        "new_text": null,
+        "old_text": null,
+        "page": 14,
+        "original_instruction": "6. At Section 302.2, delete reference to International Property Maintenance Code and International\nPrivate Sewage Disposal Code.",
+        "confidence": 0.75,
+        "notes": [
+          "Word deletion - may need manual verification"
+        ]
+      },
+      {
+        "code": "IEBC",
+        "amendment_number": "7",
+        "operation": "delete_word",
+        "target_section": "609.2",
+        "target_title": null,
+        "new_text": null,
+        "old_text": null,
+        "page": 14,
+        "original_instruction": "7. At Section 609.2, delete the exception.",
+        "confidence": 0.75,
+        "notes": [
+          "Word deletion - may need manual verification"
+        ]
+      },
+      {
+        "code": "IEBC",
+        "amendment_number": "8",
+        "operation": "delete_word",
+        "target_section": "1301.2",
+        "target_title": null,
+        "new_text": null,
+        "old_text": null,
+        "page": 14,
+        "original_instruction": "8. At Section 1301.2, delete reference to International Property Maintenance Code.",
+        "confidence": 0.75,
+        "notes": [
+          "Word deletion - may need manual verification"
+        ]
+      },
+      {
+        "code": "IEBC",
+        "amendment_number": "9",
+        "operation": "delete_word",
+        "target_section": "1401.3.2",
+        "target_title": null,
+        "new_text": null,
+        "old_text": null,
+        "page": 14,
+        "original_instruction": "9. At Section 1401.3.2, delete reference to International Property Maintenance Code.\n10. Specifically adopt Appendices A and B.",
+        "confidence": 0.75,
+        "notes": [
+          "Word deletion - may need manual verification"
+        ]
+      }
+    ],
+    "statistics": {
+      "total": 9,
+      "auto_applicable": 9,
+      "needs_review": 0,
+      "by_operation": {
+        "insert_after": 1,
+        "delete_word": 5,
+        "replace": 1,
+        "delete": 2
+      }
+    }
+  },
+  "IFC": {
+    "name": "International Fire Code",
+    "amendments": [
+      {
+        "code": "IFC",
+        "amendment_number": "1",
+        "operation": "insert_after",
+        "target_section": "101.1",
+        "target_title": null,
+        "new_text": "Cochise County",
+        "old_text": null,
+        "page": 15,
+        "original_instruction": "1. At Section 101.1, insert \"Cochise County\".",
+        "confidence": 0.8,
+        "notes": [
+          "Simple insertion"
+        ]
+      },
+      {
+        "code": "IFC",
+        "amendment_number": "2",
+        "operation": "replace",
+        "target_section": "103.1",
+        "target_title": null,
+        "new_text": "Enforcement agency. There exists a Building Safety Division\nunder the Development Services Department. The code official in charge thereof shall be known as \nthe Building Official. Any code reference to fire code official shall be replaced by Building Official.",
+        "old_text": null,
+        "page": 15,
+        "original_instruction": "2. At Section 103.1, Change it to read: Enforcement agency. There exists a Building Safety Division\nunder the Development Services Department. The code official in charge thereof shall be known as \nthe Building Official. Any code reference to fire code official shall be replaced by Building Official.",
+        "confidence": 0.9,
+        "notes": []
+      },
+      {
+        "code": "IFC",
+        "amendment_number": "3",
+        "operation": "delete",
+        "target_section": "103.2",
+        "target_title": null,
+        "new_text": null,
+        "old_text": null,
+        "page": 15,
+        "original_instruction": "3. At Section 103.2, delete the entire section.",
+        "confidence": 0.95,
+        "notes": [
+          "Delete operation: entire"
+        ]
+      },
+      {
+        "code": "IFC",
+        "amendment_number": "4",
+        "operation": "delete",
+        "target_section": "103.3",
+        "target_title": null,
+        "new_text": null,
+        "old_text": null,
+        "page": 15,
+        "original_instruction": "4. At Section 103.3, delete the entire section.",
+        "confidence": 0.95,
+        "notes": [
+          "Delete operation: entire"
+        ]
+      },
+      {
+        "code": "IFC",
+        "amendment_number": "5",
+        "operation": "replace",
+        "target_section": "105.4.1",
+        "target_title": null,
+        "new_text": "The construction documents shall be\nprepared by a registered design professional.",
+        "old_text": null,
+        "page": 15,
+        "original_instruction": "5. At Section 105.4.1, change the second sentence to read: The construction documents shall be\nprepared by a registered design professional.",
+        "confidence": 0.9,
+        "notes": []
+      },
+      {
+        "code": "IFC",
+        "amendment_number": "6",
+        "operation": "replace",
+        "target_section": "503.3",
+        "target_title": null,
+        "new_text": "Fire lanes shall be marked with free standing signs or marked\ncurbs, sidewalks, or other traffic surfaces that have the words NO PARKING-FIRE LANE painted in \ncontrasting colors at a size and spacing approved by the Building Official.",
+        "old_text": null,
+        "page": 15,
+        "original_instruction": "6. At Section 503.3, change to read: \"Fire lanes shall be marked with free standing signs or marked\ncurbs, sidewalks, or other traffic surfaces that have the words NO PARKING-FIRE LANE painted in \ncontrasting colors at a size and spacing approved by the Building Official.\"",
+        "confidence": 0.9,
+        "notes": []
+      },
+      {
+        "code": "IFC",
+        "amendment_number": "7",
+        "operation": "replace",
+        "target_section": "901.4.6",
+        "target_title": null,
+        "new_text": "Fire pump and automatic sprinkler system riser\nrooms shall be provided with an exterior door(s) …",
+        "old_text": null,
+        "page": 15,
+        "original_instruction": "7. At Section 901.4.6, change last paragraph to read: \"Fire pump and automatic sprinkler system riser\nrooms shall be provided with an exterior door(s) …\"",
+        "confidence": 0.9,
+        "notes": []
+      },
+      {
+        "code": "IFC",
+        "amendment_number": "8",
+        "operation": "manual_review",
+        "target_section": "1011.7.3",
+        "target_title": null,
+        "new_text": null,
+        "old_text": null,
+        "page": 15,
+        "original_instruction": "8. At Section 1011.7.3, exception, change the reference of 1/2- inch gypsum board to 5/8 -inch Type X\ngypsum board. \n9. Specifically adopt Appendices B, D, E, F and G.",
+        "confidence": 0.3,
+        "notes": [
+          "Could not parse text modification"
+        ]
+      }
+    ],
+    "statistics": {
+      "total": 8,
+      "auto_applicable": 7,
+      "needs_review": 1,
+      "by_operation": {
+        "insert_after": 1,
+        "replace": 4,
+        "delete": 2,
+        "manual_review": 1
+      }
+    }
+  },
+  "IECC": {
+    "name": "International Energy Conservation Code",
+    "amendments": [
+      {
+        "code": "IECC",
+        "amendment_number": "1",
+        "operation": "insert_after",
+        "target_section": "C101.1",
+        "target_title": null,
+        "new_text": "Cochise County",
+        "old_text": null,
+        "page": 16,
+        "original_instruction": "1. At Section C101.1, insert \"Cochise County\".",
+        "confidence": 0.8,
+        "notes": [
+          "Simple insertion"
+        ]
+      },
+      {
+        "code": "IECC",
+        "amendment_number": "2",
+        "operation": "delete",
+        "target_section": "R401.3",
+        "target_title": null,
+        "new_text": null,
+        "old_text": null,
+        "page": 16,
+        "original_instruction": "2. At Section R401.3, Delete the entire section.",
+        "confidence": 0.95,
+        "notes": [
+          "Delete operation: entire"
+        ]
+      },
+      {
+        "code": "IECC",
+        "amendment_number": "3",
+        "operation": "manual_review",
+        "target_section": "R402.1.1",
+        "target_title": null,
+        "new_text": null,
+        "old_text": null,
+        "page": 16,
+        "original_instruction": "3. At Table R402.1.1, For Climate Zone 3, replace wood frame wall R-value with \"19\" and basement wall\nR-value with \"0\".",
+        "confidence": 0.1,
+        "notes": [
+          "Could not determine operation type - manual review required"
+        ]
+      },
+      {
+        "code": "IECC",
+        "amendment_number": "4",
+        "operation": "delete",
+        "target_section": "R402.2.4",
+        "target_title": null,
+        "new_text": null,
+        "old_text": null,
+        "page": 16,
+        "original_instruction": "4. At Section R402.2.4, Delete the entire section.",
+        "confidence": 0.95,
+        "notes": [
+          "Delete operation: entire"
+        ]
+      },
+      {
+        "code": "IECC",
+        "amendment_number": "5",
+        "operation": "delete_word",
+        "target_section": "R402.4.1.1",
+        "target_title": null,
+        "new_text": null,
+        "old_text": null,
+        "page": 16,
+        "original_instruction": "5. At Table R402.4.1.1, Delete the second sentence under Fireplace criteria.",
+        "confidence": 0.0,
+        "notes": []
+      },
+      {
+        "code": "IECC",
+        "amendment_number": "6",
+        "operation": "delete",
+        "target_section": "R402.4.1.2",
+        "target_title": null,
+        "new_text": null,
+        "old_text": null,
+        "page": 16,
+        "original_instruction": "6. At Section R402.4.1.2, Delete the entire section.",
+        "confidence": 0.95,
+        "notes": [
+          "Delete operation: entire"
+        ]
+      },
+      {
+        "code": "IECC",
+        "amendment_number": "7",
+        "operation": "replace",
+        "target_section": "R405.4.2",
+        "target_title": null,
+        "new_text": "Compliance software tools or other comparable tools that\ngenerate a report that documents….",
+        "old_text": null,
+        "page": 16,
+        "original_instruction": "7. At Section R405.4.2, Change to read: Compliance software tools or other comparable tools that\ngenerate a report that documents….",
+        "confidence": 0.9,
+        "notes": []
+      },
+      {
+        "code": "IECC",
+        "amendment_number": "8",
+        "operation": "replace",
+        "target_section": "R405.4.3",
+        "target_title": null,
+        "new_text": "The code official may require the following documents:",
+        "old_text": null,
+        "page": 16,
+        "original_instruction": "8. At Section R405.4.3, Change to read: The code official may require the following documents:",
+        "confidence": 0.9,
+        "notes": []
+      }
+    ],
+    "statistics": {
+      "total": 8,
+      "auto_applicable": 6,
+      "needs_review": 2,
+      "by_operation": {
+        "insert_after": 1,
+        "delete": 3,
+        "manual_review": 1,
+        "delete_word": 1,
+        "replace": 2
+      }
+    }
+  },
+  "IFGC": {
+    "name": "International Fuel Gas Code",
+    "amendments": [
+      {
+        "code": "IFGC",
+        "amendment_number": "1",
+        "operation": "insert_after",
+        "target_section": "101.1",
+        "target_title": null,
+        "new_text": "Cochise County",
+        "old_text": null,
+        "page": 17,
+        "original_instruction": "1. At Section 101.1, insert \"Cochise County\".",
+        "confidence": 0.8,
+        "notes": [
+          "Simple insertion"
+        ]
+      },
+      {
+        "code": "IFGC",
+        "amendment_number": "2",
+        "operation": "replace",
+        "target_section": "103.1",
+        "target_title": null,
+        "new_text": "Enforcement agency. There exists a Building Safety Division\nunder the Development Services Department. The code official in charge thereof shall be known as \nthe Building Official.",
+        "old_text": null,
+        "page": 17,
+        "original_instruction": "2. At Section 103.1, Change it to read: Enforcement agency. There exists a Building Safety Division\nunder the Development Services Department. The code official in charge thereof shall be known as \nthe Building Official.",
+        "confidence": 0.9,
+        "notes": []
+      },
+      {
+        "code": "IFGC",
+        "amendment_number": "3",
+        "operation": "delete",
+        "target_section": "103.2",
+        "target_title": null,
+        "new_text": null,
+        "old_text": null,
+        "page": 17,
+        "original_instruction": "3. At Section 103.2, delete the entire section.",
+        "confidence": 0.95,
+        "notes": [
+          "Delete operation: entire"
+        ]
+      },
+      {
+        "code": "IFGC",
+        "amendment_number": "4",
+        "operation": "delete",
+        "target_section": "103.3",
+        "target_title": null,
+        "new_text": null,
+        "old_text": null,
+        "page": 17,
+        "original_instruction": "4. At Section 103.3, delete the entire section.",
+        "confidence": 0.95,
+        "notes": [
+          "Delete operation: entire"
+        ]
+      },
+      {
+        "code": "IFGC",
+        "amendment_number": "5",
+        "operation": "replace",
+        "target_section": "106.6.2",
+        "target_title": null,
+        "new_text": "The valuation of work for a permit shall be\ndetermined from the County adopted ICC Bi-Yearly Building Valuation Data or the adopted Building \nPermit Fee Rate Schedule.",
+        "old_text": null,
+        "page": 17,
+        "original_instruction": "5. At Section 106.6.2, Delete the entire section and insert: The valuation of work for a permit shall be\ndetermined from the County adopted ICC Bi-Yearly Building Valuation Data or the adopted Building \nPermit Fee Rate Schedule.",
+        "confidence": 0.9,
+        "notes": [
+          "Delete and replace operation"
+        ]
+      },
+      {
+        "code": "IFGC",
+        "amendment_number": "6",
+        "operation": "replace",
+        "target_section": "106.6.3",
+        "target_title": null,
+        "new_text": "the International Building\nCode, 2015 edition, Section 109.6, as amended.",
+        "old_text": null,
+        "page": 17,
+        "original_instruction": "6. At Section 106.6.3, Delete the entire section and insert in lieu thereof the International Building\nCode, 2015 edition, Section 109.6, as amended.",
+        "confidence": 0.9,
+        "notes": [
+          "Delete and replace operation"
+        ]
+      },
+      {
+        "code": "IFGC",
+        "amendment_number": "7",
+        "operation": "adopt",
+        "target_section": "303.7",
+        "target_title": null,
+        "new_text": "Adopt: A, B, C, and D",
+        "old_text": null,
+        "page": 17,
+        "original_instruction": "7. At Section 303.7, insert subsection 303.7.1 to read: \"Liquefied petroleum gas piping shall not\nserve any gas appliance located in a pit or basement where heavier-than-air gas might collect to \nform a flammable mixture.\" \n \n8. Specifically adopt Appendices A, B, C, and D.",
+        "confidence": 0.8,
+        "notes": []
+      }
+    ],
+    "statistics": {
+      "total": 7,
+      "auto_applicable": 7,
+      "needs_review": 0,
+      "by_operation": {
+        "insert_after": 1,
+        "replace": 3,
+        "delete": 2,
+        "adopt": 1
+      }
+    }
+  },
+  "ISPSC": {
+    "name": "International Swimming Pool and Spa Code",
+    "amendments": [
+      {
+        "code": "ISPSC",
+        "amendment_number": "1",
+        "operation": "insert_after",
+        "target_section": "101.1",
+        "target_title": null,
+        "new_text": "Cochise County",
+        "old_text": null,
+        "page": 18,
+        "original_instruction": "1. At Section 101.1, insert \"Cochise County\".",
+        "confidence": 0.8,
+        "notes": [
+          "Simple insertion"
+        ]
+      },
+      {
+        "code": "ISPSC",
+        "amendment_number": "2",
+        "operation": "replace",
+        "target_section": "103.1",
+        "target_title": null,
+        "new_text": "Enforcement agency. There exists a Building Safety Division\nunder the Development Services Department. The code official in charge thereof shall be known as \nthe Building Official.",
+        "old_text": null,
+        "page": 18,
+        "original_instruction": "2. At Section 103.1, Change it to read: Enforcement agency. There exists a Building Safety Division\nunder the Development Services Department. The code official in charge thereof shall be known as \nthe Building Official.",
+        "confidence": 0.9,
+        "notes": []
+      },
+      {
+        "code": "ISPSC",
+        "amendment_number": "3",
+        "operation": "delete",
+        "target_section": "103.2",
+        "target_title": null,
+        "new_text": null,
+        "old_text": null,
+        "page": 18,
+        "original_instruction": "3. At Section 103.2, Delete the entire section.",
+        "confidence": 0.95,
+        "notes": [
+          "Delete operation: entire"
+        ]
+      },
+      {
+        "code": "ISPSC",
+        "amendment_number": "4",
+        "operation": "delete",
+        "target_section": "103.3",
+        "target_title": null,
+        "new_text": null,
+        "old_text": null,
+        "page": 18,
+        "original_instruction": "4. At Section 103.3, Delete the entire section.",
+        "confidence": 0.95,
+        "notes": [
+          "Delete operation: entire"
+        ]
+      },
+      {
+        "code": "ISPSC",
+        "amendment_number": "5",
+        "operation": "replace",
+        "target_section": "105.6.2",
+        "target_title": null,
+        "new_text": "The valuation of work for a permit shall be\ndetermined from the County adopted ICC Bi-Yearly Building Valuation Data or the adopted Building \nPermit Fee Rate Schedule.",
+        "old_text": null,
+        "page": 18,
+        "original_instruction": "5. At Section 105.6.2, Delete the entire section and insert: The valuation of work for a permit shall be\ndetermined from the County adopted ICC Bi-Yearly Building Valuation Data or the adopted Building \nPermit Fee Rate Schedule.",
+        "confidence": 0.9,
+        "notes": [
+          "Delete and replace operation"
+        ]
+      },
+      {
+        "code": "ISPSC",
+        "amendment_number": "6",
+        "operation": "delete",
+        "target_section": "105.6.3",
+        "target_title": null,
+        "new_text": null,
+        "old_text": null,
+        "page": 18,
+        "original_instruction": "6. At Section 105.6.3, Delete the entire section.",
+        "confidence": 0.95,
+        "notes": [
+          "Delete operation: entire"
+        ]
+      },
+      {
+        "code": "ISPSC",
+        "amendment_number": "7",
+        "operation": "manual_review",
+        "target_section": "202",
+        "target_title": null,
+        "new_text": null,
+        "old_text": null,
+        "page": 18,
+        "original_instruction": "7. At Section 202 amend the definition of \"RESIDENTIAL SWIMMING POOL\" (Residential Pool) by\ndeleting the first two sentences, and replacing them with, \"Is any structure, which is accessory to a \nresidential use, intended for swimming or recreational bathing that contains water over 24 inches \n(610 mm) deep. This includes onground storable pools, and permanent inground swimming pools.",
+        "confidence": 0.1,
+        "notes": [
+          "Could not determine operation type - manual review required"
+        ]
+      },
+      {
+        "code": "ISPSC",
+        "amendment_number": "8",
+        "operation": "manual_review",
+        "target_section": "303.1.3",
+        "target_title": null,
+        "new_text": null,
+        "old_text": null,
+        "page": 18,
+        "original_instruction": "8. At Section 303.1.3, add to the end of the first sentence, \"and requirements in the Cochise County\nZoning Regulations, section 1816 and 1819.01(A).\"",
+        "confidence": 0.3,
+        "notes": [
+          "Could not parse append instruction"
+        ]
+      },
+      {
+        "code": "ISPSC",
+        "amendment_number": "9",
+        "operation": "replace",
+        "target_section": "305.2.1 (1)",
+        "target_title": null,
+        "new_text": "The top of the barrier shall be not less than 60 inches…",
+        "old_text": null,
+        "page": 18,
+        "original_instruction": "9. At Section 305.2.1 (1), Change to read, \"The top of the barrier shall be not less than 60 inches…\"",
+        "confidence": 0.9,
+        "notes": []
+      },
+      {
+        "code": "ISPSC",
+        "amendment_number": "10",
+        "operation": "replace",
+        "target_section": "305.5 (1)",
+        "target_title": null,
+        "new_text": "…, the top of the wall is not less than 60 inches…",
+        "old_text": null,
+        "page": 18,
+        "original_instruction": "10. At Section 305.5 (1), Change to read, \"…, the top of the wall is not less than 60 inches…\"",
+        "confidence": 0.9,
+        "notes": []
+      },
+      {
+        "code": "ISPSC",
+        "amendment_number": "11",
+        "operation": "replace",
+        "target_section": "305.5 (2)",
+        "target_title": null,
+        "new_text": "…, the top of the barrier is not less than 60 inches…",
+        "old_text": null,
+        "page": 18,
+        "original_instruction": "11. At Section 305.5 (2), Change to read, \"…, the top of the barrier is not less than 60 inches…\"",
+        "confidence": 0.9,
+        "notes": []
+      }
+    ],
+    "statistics": {
+      "total": 11,
+      "auto_applicable": 9,
+      "needs_review": 2,
+      "by_operation": {
+        "insert_after": 1,
+        "replace": 5,
+        "delete": 3,
+        "manual_review": 2
+      }
+    }
+  },
+  "TINY": {
+    "name": "Appendix Q Tiny Houses",
+    "amendments": [
+      {
+        "code": "TINY",
+        "amendment_number": "1",
+        "operation": "replace",
+        "target_section": "101.1",
+        "target_title": null,
+        "new_text": "Tiny houses shall comply with the 2015 IRC code\nexcept as otherwise stated in this appendix.",
+        "old_text": null,
+        "page": 19,
+        "original_instruction": "1. At Section 101.1, replace second sentence with: Tiny houses shall comply with the 2015 IRC code\nexcept as otherwise stated in this appendix.",
+        "confidence": 0.9,
+        "notes": []
+      },
+      {
+        "code": "TINY",
+        "amendment_number": "2",
+        "operation": "delete_word",
+        "target_section": "102.1",
+        "target_title": null,
+        "new_text": null,
+        "old_text": null,
+        "page": 19,
+        "original_instruction": "2. At Section 102.1, delete the second sentence.",
+        "confidence": 0.75,
+        "notes": [
+          "Word deletion - may need manual verification"
+        ]
+      },
+      {
+        "code": "TINY",
+        "amendment_number": "3",
+        "operation": "manual_review",
+        "target_section": "About",
+        "target_title": null,
+        "new_text": null,
+        "old_text": null,
+        "page": 19,
+        "original_instruction": "3. At About this appendix, replace first sentence to read, \"…between 296 and 400 square feet in area.\"",
+        "confidence": 0.3,
+        "notes": [
+          "Could not extract replacement text"
+        ]
+      }
+    ],
+    "statistics": {
+      "total": 3,
+      "auto_applicable": 2,
+      "needs_review": 1,
+      "by_operation": {
+        "replace": 1,
+        "delete_word": 1,
         "manual_review": 1
       }
     }

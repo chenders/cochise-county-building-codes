@@ -113,48 +113,6 @@
         "section": "E4003.12",
         "text": "19. At Section E4003.12, insert a new paragraph at the end of the section to read: Doorbell\ntransformers shall not be permitted in a cl oset, pantry or storage room. If a receptacle is installed \nfor an alarm system transformer, it shall be located above the door.” \n \n20. Specifically adopt Appendices A, B, C, D, G, H, J, K",
         "page": 6
-      },
-      {
-        "number": "2",
-        "section": "R401.3",
-        "text": "2. At Section R401.3, Delete the entire section.",
-        "page": 16
-      },
-      {
-        "number": "3",
-        "section": "R402.1.1",
-        "text": "3. At Table R402.1.1, For Climate Zone 3, replace wood frame wall R-value with “19” and basement wall\nR-value with “0”.",
-        "page": 16
-      },
-      {
-        "number": "4",
-        "section": "R402.2.4",
-        "text": "4. At Section R402.2.4, Delete the entire section.",
-        "page": 16
-      },
-      {
-        "number": "5",
-        "section": "R402.4.1.1",
-        "text": "5. At Table R402.4.1.1, Delete the second sentence under Fireplace criteria.",
-        "page": 16
-      },
-      {
-        "number": "6",
-        "section": "R402.4.1.2",
-        "text": "6. At Section R402.4.1.2, Delete the entire section.",
-        "page": 16
-      },
-      {
-        "number": "7",
-        "section": "R405.4.2",
-        "text": "7. At Section R405.4.2, Change to read: Compliance software tools or other comparable tools that\ngenerate a report that documents….",
-        "page": 16
-      },
-      {
-        "number": "8",
-        "section": "R405.4.3",
-        "text": "8. At Section R405.4.3, Change to read: The code official may require the following documents:",
-        "page": 16
       }
     ]
   },
@@ -232,7 +190,12 @@
         "section": "1108.1",
         "text": "12. At Section 1108.1, insert at the end of this section: The overflow opening in the\ndownspout/rainwater leader box shall not be considered the secondary (emergency) roof drain of a \nscupper. Regardless of the size of the roof drain or scupper, secondary (emergency) roof drains or \nscuppers are required. Secondary (emergency) roof drains or scuppers shall be the same size as the \nroof drains or scuppers with the inlet flow line 2 inches maximum above the low point of the roof and \nshall be independent from the roof drain or scupper. \n13. Specifically adopt Appendices B [3” per hour], C and E. \n14. Insert Water Conservation Code, as follows:  \n \nWater Conservation Code  \n \nCertification \n \nThe plumbing fixtures and devices required to be installed pursuant to this article shall be certified by the \nInternational Association of Plumbing and Mechanical Officials and comply with all applicable American-\nNational Standards Institute standards. All new plumbing features are required to use WaterSense or \nEnergy Star-rated products when such labeled fixtures are available. \n \nDefinitions \n \nIn this article, unless the context otherwise requires: \n \n1. \"Commercial, industrial and public construction\" means buildings used for commercial, \nindustrial or public purposes, including restaurants, bars, nightclubs, public buildings, comfort \nstations, schools, gymnasia, factories, offices, athletic clubs, hotels and motels. \n2. \"Person\" means an individual, public or private corporation, company, partnership, firm, \nassociation, society, estate or trust, any other private organization or enterprise, the United \nStates, any state, territory or country or a governmental entity, political subdivision or \nmunicipal corporation organized under or subject to the constitution and laws of this state. \n3. \"Plumbing fixture\" means a lavatory faucet, lavatory faucet replacement aerator, kitchen \nfaucet, kitchen faucet replacement aerator, shower head, urinal, water closet, evaporative \ncooler or decorative fountain. Plumbing fixture does not include parts necessary for routine \nmaintenance. \n4. \"PSI\" means pounds per square inch of water pressure. \n5.  \"Residential construction\" or \"residential dwelling\" means buildings used for temporary or \npermanent human habitation, including single family residences and accessory guest houses, \nmulti-family dwellings, townhouses, condominiums, apartments, the sleeping quarters of \nhotels and motels, dormitories and group housing units. \n6. \"Urinal\" means a fixture that consists of a water flushed bowl, and any associated flush valve, \nand that is used for the disposal of human urine. \n7. \"Water closet\" means a fixture that consists of a water flushed bowl, and any associated flush \nvalve, and that is used for the disposal of all wastes from the human body.",
         "page": 8
-      },
+      }
+    ]
+  },
+  "IMC": {
+    "name": "International Mechanical Code",
+    "amendments": [
       {
         "number": "1",
         "section": "101.1",
@@ -280,246 +243,8 @@
         "section": "507.12",
         "text": "8. At Section 507.12 insert after the paragraph, “Exception-Domestic cooking appliances used in a\n“Warming Kitchen”. Domestic appliances must still meet the provisions of Section 505.",
         "page": 11
-      },
-      {
-        "number": "1",
-        "section": "101.1",
-        "text": "1. At Section 101.1, insert “Cochise County”.",
-        "page": 14
-      },
-      {
-        "number": "2",
-        "section": "101.4.2",
-        "text": "2. At Section 101.4.2, delete reference to International Property Maintenance Code.",
-        "page": 14
-      },
-      {
-        "number": "3",
-        "section": "103.1",
-        "text": "3. At Section 103.1, Change it to read: Enforcement agency. There exists a Building Safety Division\nunder the Development Services Department. The code official in charge thereof shall be known as \nthe Building Official.",
-        "page": 14
-      },
-      {
-        "number": "4",
-        "section": "103.2",
-        "text": "4. At Section 103.2, delete the entire section.",
-        "page": 14
-      },
-      {
-        "number": "5",
-        "section": "103.3",
-        "text": "5. At Section 103.3, delete the entire section.",
-        "page": 14
-      },
-      {
-        "number": "6",
-        "section": "302.2",
-        "text": "6. At Section 302.2, delete reference to International Property Maintenance Code and International\nPrivate Sewage Disposal Code.",
-        "page": 14
-      },
-      {
-        "number": "7",
-        "section": "609.2",
-        "text": "7. At Section 609.2, delete the exception.",
-        "page": 14
-      },
-      {
-        "number": "8",
-        "section": "1301.2",
-        "text": "8. At Section 1301.2, delete reference to International Property Maintenance Code.",
-        "page": 14
-      },
-      {
-        "number": "9",
-        "section": "1401.3.2",
-        "text": "9. At Section 1401.3.2, delete reference to International Property Maintenance Code.\n10. Specifically adopt Appendices A and B.",
-        "page": 14
-      },
-      {
-        "number": "1",
-        "section": "101.1",
-        "text": "1. At Section 101.1, insert “Cochise County”.",
-        "page": 15
-      },
-      {
-        "number": "2",
-        "section": "103.1",
-        "text": "2. At Section 103.1, Change it to read: Enforcement agency. There exists a Building Safety Division\nunder the Development Services Department. The code official in charge thereof shall be known as \nthe Building Official. Any code reference to fire code official shall be replaced by Building Official.",
-        "page": 15
-      },
-      {
-        "number": "3",
-        "section": "103.2",
-        "text": "3. At Section 103.2, delete the entire section.",
-        "page": 15
-      },
-      {
-        "number": "4",
-        "section": "103.3",
-        "text": "4. At Section 103.3, delete the entire section.",
-        "page": 15
-      },
-      {
-        "number": "5",
-        "section": "105.4.1",
-        "text": "5. At Section 105.4.1, change the second sentence to read: The construction documents shall be\nprepared by a registered design professional.",
-        "page": 15
-      },
-      {
-        "number": "6",
-        "section": "503.3",
-        "text": "6. At Section 503.3, change to read: “Fire lanes shall be marked with free standing signs or marked\ncurbs, sidewalks, or other traffic surfaces that have the words NO PARKING-FIRE LANE painted in \ncontrasting colors at a size and spacing approved by the Building Official.”",
-        "page": 15
-      },
-      {
-        "number": "7",
-        "section": "901.4.6",
-        "text": "7. At Section 901.4.6, change last paragraph to read: “Fire pump and automatic sprinkler system riser\nrooms shall be provided with an exterior door(s) …”",
-        "page": 15
-      },
-      {
-        "number": "8",
-        "section": "1011.7.3",
-        "text": "8. At Section 1011.7.3, exception, change the reference of 1/2- inch gypsum board to 5/8 -inch Type X\ngypsum board. \n9. Specifically adopt Appendices B, D, E, F and G.",
-        "page": 15
-      },
-      {
-        "number": "1",
-        "section": "C101.1",
-        "text": "1. At Section C101.1, insert “Cochise County”.",
-        "page": 16
-      },
-      {
-        "number": "1",
-        "section": "101.1",
-        "text": "1. At Section 101.1, insert “Cochise County”.",
-        "page": 17
-      },
-      {
-        "number": "2",
-        "section": "103.1",
-        "text": "2. At Section 103.1, Change it to read: Enforcement agency. There exists a Building Safety Division\nunder the Development Services Department. The code official in charge thereof shall be known as \nthe Building Official.",
-        "page": 17
-      },
-      {
-        "number": "3",
-        "section": "103.2",
-        "text": "3. At Section 103.2, delete the entire section.",
-        "page": 17
-      },
-      {
-        "number": "4",
-        "section": "103.3",
-        "text": "4. At Section 103.3, delete the entire section.",
-        "page": 17
-      },
-      {
-        "number": "5",
-        "section": "106.6.2",
-        "text": "5. At Section 106.6.2, Delete the entire section and insert: The valuation of work for a permit shall be\ndetermined from the County adopted ICC Bi-Yearly Building Valuation Data or the adopted Building \nPermit Fee Rate Schedule.",
-        "page": 17
-      },
-      {
-        "number": "6",
-        "section": "106.6.3",
-        "text": "6. At Section 106.6.3, Delete the entire section and insert in lieu thereof the International Building\nCode, 2015 edition, Section 109.6, as amended.",
-        "page": 17
-      },
-      {
-        "number": "7",
-        "section": "303.7",
-        "text": "7. At Section 303.7, insert subsection 303.7.1 to read: “Liquefied petroleum gas piping shall not\nserve any gas appliance located in a pit or basement where heavier-than-air gas might collect to \nform a flammable mixture.” \n \n8. Specifically adopt Appendices A, B, C, and D.",
-        "page": 17
-      },
-      {
-        "number": "1",
-        "section": "101.1",
-        "text": "1. At Section 101.1, insert “Cochise County”.",
-        "page": 18
-      },
-      {
-        "number": "2",
-        "section": "103.1",
-        "text": "2. At Section 103.1, Change it to read: Enforcement agency. There exists a Building Safety Division\nunder the Development Services Department. The code official in charge thereof shall be known as \nthe Building Official.",
-        "page": 18
-      },
-      {
-        "number": "3",
-        "section": "103.2",
-        "text": "3. At Section 103.2, Delete the entire section.",
-        "page": 18
-      },
-      {
-        "number": "4",
-        "section": "103.3",
-        "text": "4. At Section 103.3, Delete the entire section.",
-        "page": 18
-      },
-      {
-        "number": "5",
-        "section": "105.6.2",
-        "text": "5. At Section 105.6.2, Delete the entire section and insert: The valuation of work for a permit shall be\ndetermined from the County adopted ICC Bi-Yearly Building Valuation Data or the adopted Building \nPermit Fee Rate Schedule.",
-        "page": 18
-      },
-      {
-        "number": "6",
-        "section": "105.6.3",
-        "text": "6. At Section 105.6.3, Delete the entire section.",
-        "page": 18
-      },
-      {
-        "number": "7",
-        "section": "202",
-        "text": "7. At Section 202 amend the definition of \"RESIDENTIAL SWIMMING POOL” (Residential Pool) by\ndeleting the first two sentences, and replacing them with, \"Is any structure, which is accessory to a \nresidential use, intended for swimming or recreational bathing that contains water over 24 inches \n(610 mm) deep. This includes onground storable pools, and permanent inground swimming pools.",
-        "page": 18
-      },
-      {
-        "number": "8",
-        "section": "303.1.3",
-        "text": "8. At Section 303.1.3, add to the end of the first sentence, “and requirements in the Cochise County\nZoning Regulations, section 1816 and 1819.01(A).”",
-        "page": 18
-      },
-      {
-        "number": "9",
-        "section": "305.2.1",
-        "text": "9. At Section 305.2.1 (1), Change to read, “The top of the barrier shall be not less than 60 inches…”",
-        "page": 18
-      },
-      {
-        "number": "10",
-        "section": "305.5",
-        "text": "10. At Section 305.5 (1), Change to read, “…, the top of the wall is not less than 60 inches…”",
-        "page": 18
-      },
-      {
-        "number": "11",
-        "section": "305.5",
-        "text": "11. At Section 305.5 (2), Change to read, “…, the top of the barrier is not less than 60 inches…”",
-        "page": 18
-      },
-      {
-        "number": "1",
-        "section": "101.1",
-        "text": "1. At Section 101.1, replace second sentence with: Tiny houses shall comply with the 2015 IRC code\nexcept as otherwise stated in this appendix.",
-        "page": 19
-      },
-      {
-        "number": "2",
-        "section": "102.1",
-        "text": "2. At Section 102.1, delete the second sentence.",
-        "page": 19
-      },
-      {
-        "number": "3",
-        "section": "About",
-        "text": "3. At About this appendix, replace first sentence to read, “…between 296 and 400 square feet in area.”",
-        "page": 19
       }
     ]
-  },
-  "IMC": {
-    "name": "International Mechanical Code",
-    "amendments": []
   },
   "NEC": {
     "name": "National Electrical Code",
@@ -636,26 +361,308 @@
   },
   "IEBC": {
     "name": "International Existing Building Code",
-    "amendments": []
+    "amendments": [
+      {
+        "number": "1",
+        "section": "101.1",
+        "text": "1. At Section 101.1, insert “Cochise County”.",
+        "page": 14
+      },
+      {
+        "number": "2",
+        "section": "101.4.2",
+        "text": "2. At Section 101.4.2, delete reference to International Property Maintenance Code.",
+        "page": 14
+      },
+      {
+        "number": "3",
+        "section": "103.1",
+        "text": "3. At Section 103.1, Change it to read: Enforcement agency. There exists a Building Safety Division\nunder the Development Services Department. The code official in charge thereof shall be known as \nthe Building Official.",
+        "page": 14
+      },
+      {
+        "number": "4",
+        "section": "103.2",
+        "text": "4. At Section 103.2, delete the entire section.",
+        "page": 14
+      },
+      {
+        "number": "5",
+        "section": "103.3",
+        "text": "5. At Section 103.3, delete the entire section.",
+        "page": 14
+      },
+      {
+        "number": "6",
+        "section": "302.2",
+        "text": "6. At Section 302.2, delete reference to International Property Maintenance Code and International\nPrivate Sewage Disposal Code.",
+        "page": 14
+      },
+      {
+        "number": "7",
+        "section": "609.2",
+        "text": "7. At Section 609.2, delete the exception.",
+        "page": 14
+      },
+      {
+        "number": "8",
+        "section": "1301.2",
+        "text": "8. At Section 1301.2, delete reference to International Property Maintenance Code.",
+        "page": 14
+      },
+      {
+        "number": "9",
+        "section": "1401.3.2",
+        "text": "9. At Section 1401.3.2, delete reference to International Property Maintenance Code.\n10. Specifically adopt Appendices A and B.",
+        "page": 14
+      }
+    ]
   },
   "IFC": {
     "name": "International Fire Code",
-    "amendments": []
+    "amendments": [
+      {
+        "number": "1",
+        "section": "101.1",
+        "text": "1. At Section 101.1, insert “Cochise County”.",
+        "page": 15
+      },
+      {
+        "number": "2",
+        "section": "103.1",
+        "text": "2. At Section 103.1, Change it to read: Enforcement agency. There exists a Building Safety Division\nunder the Development Services Department. The code official in charge thereof shall be known as \nthe Building Official. Any code reference to fire code official shall be replaced by Building Official.",
+        "page": 15
+      },
+      {
+        "number": "3",
+        "section": "103.2",
+        "text": "3. At Section 103.2, delete the entire section.",
+        "page": 15
+      },
+      {
+        "number": "4",
+        "section": "103.3",
+        "text": "4. At Section 103.3, delete the entire section.",
+        "page": 15
+      },
+      {
+        "number": "5",
+        "section": "105.4.1",
+        "text": "5. At Section 105.4.1, change the second sentence to read: The construction documents shall be\nprepared by a registered design professional.",
+        "page": 15
+      },
+      {
+        "number": "6",
+        "section": "503.3",
+        "text": "6. At Section 503.3, change to read: “Fire lanes shall be marked with free standing signs or marked\ncurbs, sidewalks, or other traffic surfaces that have the words NO PARKING-FIRE LANE painted in \ncontrasting colors at a size and spacing approved by the Building Official.”",
+        "page": 15
+      },
+      {
+        "number": "7",
+        "section": "901.4.6",
+        "text": "7. At Section 901.4.6, change last paragraph to read: “Fire pump and automatic sprinkler system riser\nrooms shall be provided with an exterior door(s) …”",
+        "page": 15
+      },
+      {
+        "number": "8",
+        "section": "1011.7.3",
+        "text": "8. At Section 1011.7.3, exception, change the reference of 1/2- inch gypsum board to 5/8 -inch Type X\ngypsum board. \n9. Specifically adopt Appendices B, D, E, F and G.",
+        "page": 15
+      }
+    ]
   },
   "IECC": {
     "name": "International Energy Conservation Code",
-    "amendments": []
+    "amendments": [
+      {
+        "number": "1",
+        "section": "C101.1",
+        "text": "1. At Section C101.1, insert “Cochise County”.",
+        "page": 16
+      },
+      {
+        "number": "2",
+        "section": "R401.3",
+        "text": "2. At Section R401.3, Delete the entire section.",
+        "page": 16
+      },
+      {
+        "number": "3",
+        "section": "R402.1.1",
+        "text": "3. At Table R402.1.1, For Climate Zone 3, replace wood frame wall R-value with “19” and basement wall\nR-value with “0”.",
+        "page": 16
+      },
+      {
+        "number": "4",
+        "section": "R402.2.4",
+        "text": "4. At Section R402.2.4, Delete the entire section.",
+        "page": 16
+      },
+      {
+        "number": "5",
+        "section": "R402.4.1.1",
+        "text": "5. At Table R402.4.1.1, Delete the second sentence under Fireplace criteria.",
+        "page": 16
+      },
+      {
+        "number": "6",
+        "section": "R402.4.1.2",
+        "text": "6. At Section R402.4.1.2, Delete the entire section.",
+        "page": 16
+      },
+      {
+        "number": "7",
+        "section": "R405.4.2",
+        "text": "7. At Section R405.4.2, Change to read: Compliance software tools or other comparable tools that\ngenerate a report that documents….",
+        "page": 16
+      },
+      {
+        "number": "8",
+        "section": "R405.4.3",
+        "text": "8. At Section R405.4.3, Change to read: The code official may require the following documents:",
+        "page": 16
+      }
+    ]
   },
   "IFGC": {
     "name": "International Fuel Gas Code",
-    "amendments": []
+    "amendments": [
+      {
+        "number": "1",
+        "section": "101.1",
+        "text": "1. At Section 101.1, insert “Cochise County”.",
+        "page": 17
+      },
+      {
+        "number": "2",
+        "section": "103.1",
+        "text": "2. At Section 103.1, Change it to read: Enforcement agency. There exists a Building Safety Division\nunder the Development Services Department. The code official in charge thereof shall be known as \nthe Building Official.",
+        "page": 17
+      },
+      {
+        "number": "3",
+        "section": "103.2",
+        "text": "3. At Section 103.2, delete the entire section.",
+        "page": 17
+      },
+      {
+        "number": "4",
+        "section": "103.3",
+        "text": "4. At Section 103.3, delete the entire section.",
+        "page": 17
+      },
+      {
+        "number": "5",
+        "section": "106.6.2",
+        "text": "5. At Section 106.6.2, Delete the entire section and insert: The valuation of work for a permit shall be\ndetermined from the County adopted ICC Bi-Yearly Building Valuation Data or the adopted Building \nPermit Fee Rate Schedule.",
+        "page": 17
+      },
+      {
+        "number": "6",
+        "section": "106.6.3",
+        "text": "6. At Section 106.6.3, Delete the entire section and insert in lieu thereof the International Building\nCode, 2015 edition, Section 109.6, as amended.",
+        "page": 17
+      },
+      {
+        "number": "7",
+        "section": "303.7",
+        "text": "7. At Section 303.7, insert subsection 303.7.1 to read: “Liquefied petroleum gas piping shall not\nserve any gas appliance located in a pit or basement where heavier-than-air gas might collect to \nform a flammable mixture.” \n \n8. Specifically adopt Appendices A, B, C, and D.",
+        "page": 17
+      }
+    ]
   },
   "ISPSC": {
     "name": "International Swimming Pool and Spa Code",
-    "amendments": []
+    "amendments": [
+      {
+        "number": "1",
+        "section": "101.1",
+        "text": "1. At Section 101.1, insert “Cochise County”.",
+        "page": 18
+      },
+      {
+        "number": "2",
+        "section": "103.1",
+        "text": "2. At Section 103.1, Change it to read: Enforcement agency. There exists a Building Safety Division\nunder the Development Services Department. The code official in charge thereof shall be known as \nthe Building Official.",
+        "page": 18
+      },
+      {
+        "number": "3",
+        "section": "103.2",
+        "text": "3. At Section 103.2, Delete the entire section.",
+        "page": 18
+      },
+      {
+        "number": "4",
+        "section": "103.3",
+        "text": "4. At Section 103.3, Delete the entire section.",
+        "page": 18
+      },
+      {
+        "number": "5",
+        "section": "105.6.2",
+        "text": "5. At Section 105.6.2, Delete the entire section and insert: The valuation of work for a permit shall be\ndetermined from the County adopted ICC Bi-Yearly Building Valuation Data or the adopted Building \nPermit Fee Rate Schedule.",
+        "page": 18
+      },
+      {
+        "number": "6",
+        "section": "105.6.3",
+        "text": "6. At Section 105.6.3, Delete the entire section.",
+        "page": 18
+      },
+      {
+        "number": "7",
+        "section": "202",
+        "text": "7. At Section 202 amend the definition of \"RESIDENTIAL SWIMMING POOL” (Residential Pool) by\ndeleting the first two sentences, and replacing them with, \"Is any structure, which is accessory to a \nresidential use, intended for swimming or recreational bathing that contains water over 24 inches \n(610 mm) deep. This includes onground storable pools, and permanent inground swimming pools.",
+        "page": 18
+      },
+      {
+        "number": "8",
+        "section": "303.1.3",
+        "text": "8. At Section 303.1.3, add to the end of the first sentence, “and requirements in the Cochise County\nZoning Regulations, section 1816 and 1819.01(A).”",
+        "page": 18
+      },
+      {
+        "number": "9",
+        "section": "305.2.1",
+        "text": "9. At Section 305.2.1 (1), Change to read, “The top of the barrier shall be not less than 60 inches…”",
+        "page": 18
+      },
+      {
+        "number": "10",
+        "section": "305.5",
+        "text": "10. At Section 305.5 (1), Change to read, “…, the top of the wall is not less than 60 inches…”",
+        "page": 18
+      },
+      {
+        "number": "11",
+        "section": "305.5",
+        "text": "11. At Section 305.5 (2), Change to read, “…, the top of the barrier is not less than 60 inches…”",
+        "page": 18
+      }
+    ]
   },
   "TINY": {
     "name": "Appendix Q Tiny Houses",
-    "amendments": []
+    "amendments": [
+      {
+        "number": "1",
+        "section": "101.1",
+        "text": "1. At Section 101.1, replace second sentence with: Tiny houses shall comply with the 2015 IRC code\nexcept as otherwise stated in this appendix.",
+        "page": 19
+      },
+      {
+        "number": "2",
+        "section": "102.1",
+        "text": "2. At Section 102.1, delete the second sentence.",
+        "page": 19
+      },
+      {
+        "number": "3",
+        "section": "About",
+        "text": "3. At About this appendix, replace first sentence to read, “…between 296 and 400 square feet in area.”",
+        "page": 19
+      }
+    ]
   }
 }

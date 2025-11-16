@@ -31,6 +31,7 @@ def parse_amendments(text_file):
 
     lines = content.split('\n')
     i = 0
+    char_pos = 0  # Track character position in content
 
     while i < len(lines):
         line = lines[i].strip()
@@ -41,28 +42,29 @@ def parse_amendments(text_file):
             if page_match:
                 current_page = int(page_match.group(1))
 
-        # Detect code sections
-        if 'INTERNATIONAL BUILDING CODE' in line and '2015' in content[i:i+500]:
+        # Detect code sections (use char_pos for lookahead, not line index)
+        lookahead = content[char_pos:char_pos+500]
+        if 'INTERNATIONAL BUILDING CODE' in line and '2015' in lookahead:
             current_code = 'IBC'
-        elif 'INTERNATIONAL RESIDENTIAL CODE' in line and '2015' in content[i:i+500]:
+        elif 'INTERNATIONAL RESIDENTIAL CODE' in line and '2015' in lookahead:
             current_code = 'IRC'
-        elif 'INTERNATIONAL PLUMBING CODE' in line and '2015' in content[i:i+500]:
+        elif 'INTERNATIONAL PLUMBING CODE' in line and '2015' in lookahead:
             current_code = 'IPC'
-        elif 'INTERNATIONAL MECHANICAL CODE' in line and '2015' in content[i:i+500]:
+        elif 'INTERNATIONAL MECHANICAL CODE' in line and '2015' in lookahead:
             current_code = 'IMC'
-        elif 'NATIONAL ELECTRICAL CODE' in line and '2014' in content[i:i+500]:
+        elif 'NATIONAL ELECTRICAL CODE' in line and '2014' in lookahead:
             current_code = 'NEC'
-        elif 'INTERNATIONAL EXISTING BUILDING CODE' in line and '2015' in content[i:i+500]:
+        elif 'INTERNATIONAL EXISTING BUILDING CODE' in line and '2015' in lookahead:
             current_code = 'IEBC'
-        elif 'INTERNATIONAL FIRE CODE' in line and '2015' in content[i:i+500]:
+        elif 'INTERNATIONAL FIRE CODE' in line and '2015' in lookahead:
             current_code = 'IFC'
-        elif 'INTERNATIONAL ENERGY CONSERVATION CODE' in line and '2012' in content[i:i+500]:
+        elif 'INTERNATIONAL ENERGY CONSERVATION CODE' in line and '2012' in lookahead:
             current_code = 'IECC'
-        elif 'INTERNATIONAL FUEL GAS CODE' in line and '2015' in content[i:i+500]:
+        elif 'INTERNATIONAL FUEL GAS CODE' in line and '2015' in lookahead:
             current_code = 'IFGC'
-        elif 'INTERNATIONAL SWIMMING POOL AND SPA CODE' in line and '2015' in content[i:i+500]:
+        elif 'INTERNATIONAL SWIMMING POOL AND SPA CODE' in line and '2015' in lookahead:
             current_code = 'ISPSC'
-        elif 'APPENDIX Q TINY HOUSES' in line and '2018' in content[i:i+500]:
+        elif 'APPENDIX Q TINY HOUSES' in line and '2018' in lookahead:
             current_code = 'TINY'
 
         # Parse individual amendments (numbered items)
@@ -82,16 +84,12 @@ def parse_amendments(text_file):
             section_match = re.search(r'At\s+(?:Section\s+|Article\s+|Table\s+)?([\w.()]+)', amendment_text)
             section_ref = section_match.group(1) if section_match else 'Unknown'
 
-            # Detect code type from amendment text (override current_code if needed)
+            # Use current_code from header detection (most reliable)
+            # Only override for NEC which uses "Article" instead of "Section"
             target_code = current_code
             if 'At Article ' in amendment_text or 'At Article\n' in amendment_text:
                 # NEC uses "Article", not "Section"
                 target_code = 'NEC'
-            elif 'At Section R' in amendment_text or 'Section E36' in amendment_text:
-                # IRC sections start with R or E (electrical chapter)
-                target_code = 'IRC'
-            elif section_ref.startswith('R') or section_ref.startswith('E36'):
-                target_code = 'IRC'
 
             codes[target_code]['amendments'].append({
                 'number': amendment_num,
@@ -100,8 +98,15 @@ def parse_amendments(text_file):
                 'page': current_page
             })
 
-            i = j - 1
+            # Update char_pos for all lines we consumed (i through j-1)
+            for k in range(i, j):
+                char_pos += len(lines[k]) + 1
 
+            i = j  # Skip to line after amendment
+            continue  # Don't update char_pos again at bottom of loop
+
+        # Update character position for next iteration
+        char_pos += len(lines[i]) + 1  # +1 for newline
         i += 1
 
     return codes
