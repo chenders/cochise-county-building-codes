@@ -105,14 +105,24 @@ def find_base_section(section_num, base_sections):
     ]
 
     # Add R-prefix variations (for IRC sections without R)
-    if not section_num.startswith('R') and not section_num.startswith('E'):
+    if not section_num.startswith('R') and not section_num.startswith('E') and not section_num.startswith('C'):
         variations.append(f'R{section_num}')        # Add R: R105.2
         variations.append(f'R{clean_section}')      # Add R without parens: R606.11
+
+    # Add AQ-prefix variations (for TINY/Appendix Q sections)
+    if not section_num.startswith('AQ'):
+        variations.append(f'AQ{section_num}')       # Add AQ: AQ101.1
+        variations.append(f'AQ{clean_section}')     # Add AQ without parens
 
     # Remove R-prefix variations
     if section_num.startswith('R'):
         variations.append(section_num[1:])          # Remove R: 301.2(1)
         variations.append(clean_section[1:] if clean_section.startswith('R') else clean_section)
+
+    # Remove AQ-prefix variations
+    if section_num.startswith('AQ'):
+        variations.append(section_num[2:])          # Remove AQ: 101.1
+        variations.append(clean_section[2:] if clean_section.startswith('AQ') else clean_section)
 
     # Try each variation
     for var in variations:
