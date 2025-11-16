@@ -18,6 +18,9 @@ open output/combined_codes/EXECUTIVE_SUMMARY_Key_Amendments.md
 
 **Key Files:**
 - **EXECUTIVE_SUMMARY_Key_Amendments.md** - Critical requirements at a glance
+- **COMPLETE_REFERENCE_BUNDLE.md** - All-in-one master document (11KB)
+- **CROSS_REFERENCE_Related_Amendments.md** - Related requirements across codes
+- **KEYWORD_INDEX_Searchable.md** - A-Z lookup for 124 amendments
 - **Cochise_County_Building_Codes_Index.md** - Master index of all codes
 - **Cochise_County_[CODE]_[YEAR].md** - Individual code documents with base text + amendments
 
@@ -25,6 +28,12 @@ open output/combined_codes/EXECUTIVE_SUMMARY_Key_Amendments.md
 ```bash
 cd output/combined_codes
 for f in *.md; do pandoc "$f" -o "${f%.md}.html" --standalone --toc; done
+```
+
+**Create distribution ZIP (164KB):**
+```bash
+cd output
+zip -r Cochise_County_Building_Codes.zip combined_codes/*.html combined_codes/*.md
 ```
 
 ### Codes Covered
@@ -141,6 +150,9 @@ building-codes/
 │
 ├── output/combined_codes/      # Combined code reference documents
 │   ├── EXECUTIVE_SUMMARY_Key_Amendments.md  # Critical requirements
+│   ├── COMPLETE_REFERENCE_BUNDLE.md    # All-in-one master document
+│   ├── CROSS_REFERENCE_Related_Amendments.md  # Cross-code references
+│   ├── KEYWORD_INDEX_Searchable.md     # A-Z searchable index
 │   ├── Cochise_County_Building_Codes_Index.md
 │   └── Cochise_County_[CODE]_[YEAR].md (11 files)
 │
