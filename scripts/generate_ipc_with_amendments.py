@@ -203,14 +203,25 @@ def generate_document():
 
     amendments = ipc_data.get('amendments', [])
 
-    # Group amendments by section
+    # Group amendments by section with deduplication
     amendments_by_section = {}
     for amendment in amendments:
         section = amendment.get('target_section', '')
         if section:
             if section not in amendments_by_section:
                 amendments_by_section[section] = []
-            amendments_by_section[section].append(amendment)
+
+            # Check for duplicates (same operation, target, and text)
+            is_duplicate = False
+            for existing in amendments_by_section[section]:
+                if (existing.get('operation') == amendment.get('operation') and
+                    existing.get('new_text') == amendment.get('new_text') and
+                    existing.get('old_text') == amendment.get('old_text')):
+                    is_duplicate = True
+                    break
+
+            if not is_duplicate:
+                amendments_by_section[section].append(amendment)
 
     # Build document
     doc_lines = [

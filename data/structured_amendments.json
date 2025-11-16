@@ -249,22 +249,121 @@
         "notes": [
           "Simple insertion"
         ]
+      },
+      {
+        "code": "IRC",
+        "amendment_number": "2",
+        "operation": "delete",
+        "target_section": "R401.3",
+        "target_title": null,
+        "new_text": null,
+        "old_text": null,
+        "page": 16,
+        "original_instruction": "2. At Section R401.3, Delete the entire section.",
+        "confidence": 0.95,
+        "notes": [
+          "Delete operation: entire"
+        ]
+      },
+      {
+        "code": "IRC",
+        "amendment_number": "3",
+        "operation": "manual_review",
+        "target_section": "R402.1.1",
+        "target_title": null,
+        "new_text": null,
+        "old_text": null,
+        "page": 16,
+        "original_instruction": "3. At Table R402.1.1, For Climate Zone 3, replace wood frame wall R-value with \"19\" and basement wall\nR-value with \"0\".",
+        "confidence": 0.1,
+        "notes": [
+          "Could not determine operation type - manual review required"
+        ]
+      },
+      {
+        "code": "IRC",
+        "amendment_number": "4",
+        "operation": "delete",
+        "target_section": "R402.2.4",
+        "target_title": null,
+        "new_text": null,
+        "old_text": null,
+        "page": 16,
+        "original_instruction": "4. At Section R402.2.4, Delete the entire section.",
+        "confidence": 0.95,
+        "notes": [
+          "Delete operation: entire"
+        ]
+      },
+      {
+        "code": "IRC",
+        "amendment_number": "5",
+        "operation": "delete_word",
+        "target_section": "R402.4.1.1",
+        "target_title": null,
+        "new_text": null,
+        "old_text": null,
+        "page": 16,
+        "original_instruction": "5. At Table R402.4.1.1, Delete the second sentence under Fireplace criteria.",
+        "confidence": 0.0,
+        "notes": []
+      },
+      {
+        "code": "IRC",
+        "amendment_number": "6",
+        "operation": "delete",
+        "target_section": "R402.4.1.2",
+        "target_title": null,
+        "new_text": null,
+        "old_text": null,
+        "page": 16,
+        "original_instruction": "6. At Section R402.4.1.2, Delete the entire section.",
+        "confidence": 0.95,
+        "notes": [
+          "Delete operation: entire"
+        ]
+      },
+      {
+        "code": "IRC",
+        "amendment_number": "7",
+        "operation": "replace",
+        "target_section": "R405.4.2",
+        "target_title": null,
+        "new_text": "Compliance software tools or other comparable tools that\ngenerate a report that documents….",
+        "old_text": null,
+        "page": 16,
+        "original_instruction": "7. At Section R405.4.2, Change to read: Compliance software tools or other comparable tools that\ngenerate a report that documents….",
+        "confidence": 0.9,
+        "notes": []
+      },
+      {
+        "code": "IRC",
+        "amendment_number": "8",
+        "operation": "replace",
+        "target_section": "R405.4.3",
+        "target_title": null,
+        "new_text": "The code official may require the following documents:",
+        "old_text": null,
+        "page": 16,
+        "original_instruction": "8. At Section R405.4.3, Change to read: The code official may require the following documents:",
+        "confidence": 0.9,
+        "notes": []
       }
     ],
     "statistics": {
-      "total": 18,
-      "auto_applicable": 17,
-      "needs_review": 1,
+      "total": 25,
+      "auto_applicable": 22,
+      "needs_review": 3,
       "by_operation": {
-        "replace": 6,
-        "manual_review": 1,
+        "replace": 8,
+        "manual_review": 2,
         "modify_text": 2,
         "insert_subsection": 1,
         "insert_after": 4,
         "retitle": 1,
-        "delete": 1,
+        "delete": 4,
         "append": 1,
-        "delete_word": 1
+        "delete_word": 2
       }
     }
   },
@@ -560,242 +659,6 @@
       {
         "code": "IPC",
         "amendment_number": "1",
-        "operation": "replace",
-        "target_section": "210.8 (A)(5)",
-        "target_title": null,
-        "new_text": "All 125-volt, single phase, 15-and 20-ampere receptacles\ninstalled in ground level rooms and unfinished basements shall have ground-fault circuit- \ninterrupter protection for personnel. For purposes of this section, ground level rooms and \nunfinished basements are defined as areas not intended as habitable rooms and limited to storage \nareas, work areas, and the like. (The exception shall remain unchanged.)",
-        "old_text": null,
-        "page": 12,
-        "original_instruction": "1. At Article 210.8 (A)(5) – Amend to read: All 125-volt, single phase, 15-and 20-ampere receptacles\ninstalled in ground level rooms and unfinished basements shall have ground-fault circuit- \ninterrupter protection for personnel. For purposes of this section, ground level rooms and \nunfinished basements are defined as areas not intended as habitable rooms and limited to storage \nareas, work areas, and the like. (The exception shall remain unchanged.)",
-        "confidence": 0.9,
-        "notes": []
-      },
-      {
-        "code": "IPC",
-        "amendment_number": "2",
-        "operation": "replace",
-        "target_section": "210.8 (B)(3)",
-        "target_title": null,
-        "new_text": "Rooftops. The receptacle(s) shall have the reset\nlocated on the roof.",
-        "old_text": null,
-        "page": 12,
-        "original_instruction": "2. At Article 210.8 (B)(3) – Amend to read: Rooftops. The receptacle(s) shall have the reset\nlocated on the roof.",
-        "confidence": 0.9,
-        "notes": []
-      },
-      {
-        "code": "IPC",
-        "amendment_number": "3",
-        "operation": "append",
-        "target_section": "210.52 (H)",
-        "target_title": null,
-        "new_text": "Hallways\nand foyers 5 feet or greater in width shall have receptacle spacing as required by Article \n210.52 (A).",
-        "old_text": null,
-        "page": 12,
-        "original_instruction": "3. At Article 210.52 (H), amend by adding the following at the end the first sentence: \"Hallways\nand foyers 5 feet or greater in width shall have receptacle spacing as required by Article \n210.52 (A).\"",
-        "confidence": 0.85,
-        "notes": []
-      },
-      {
-        "code": "IPC",
-        "amendment_number": "4",
-        "operation": "append",
-        "target_section": "210",
-        "target_title": null,
-        "new_text": "Article 210.65 Commercial Buildings. 125-volt, single\nphase, 15-or 20-ampere-rated receptacle outlets shall be provided in the locations specified \nbelow. \na. Outdoors, at both the front and rear entrances, accessible at grade level. NEC \nArticle 210.8 (B) shall apply. \nb. In all restrooms, adjacent to and within 3 feet of the outside edge of one basin. \nNEC Article 210.8 (B) shall apply.",
-        "old_text": null,
-        "page": 12,
-        "original_instruction": "4. At Article 210 – Amend by adding – Article 210.65 Commercial Buildings. 125-volt, single\nphase, 15-or 20-ampere-rated receptacle outlets shall be provided in the locations specified \nbelow. \na. Outdoors, at both the front and rear entrances, accessible at grade level. NEC \nArticle 210.8 (B) shall apply. \nb. In all restrooms, adjacent to and within 3 feet of the outside edge of one basin. \nNEC Article 210.8 (B) shall apply.",
-        "confidence": 0.85,
-        "notes": []
-      },
-      {
-        "code": "IPC",
-        "amendment_number": "5",
-        "operation": "append",
-        "target_section": "210.70",
-        "target_title": null,
-        "new_text": "Smoke Alarms. Where required, smoke\nalarms shall not be installed on a dedicated circuit and shall originate from a general-purpose \nbranch circuit.",
-        "old_text": null,
-        "page": 12,
-        "original_instruction": "5. At Article 210.70 – Amend by adding Article 210.71 Smoke Alarms. Where required, smoke\nalarms shall not be installed on a dedicated circuit and shall originate from a general-purpose \nbranch circuit.",
-        "confidence": 0.85,
-        "notes": []
-      },
-      {
-        "code": "IPC",
-        "amendment_number": "6",
-        "operation": "append",
-        "target_section": "215.2 (A)(1)",
-        "target_title": null,
-        "new_text": "Feeder\nconductors shall have an ampacity of the highest rating of the equipment.",
-        "old_text": null,
-        "page": 12,
-        "original_instruction": "6. At Article 215.2 (A)(1) – Amend by adding the following before the first sentence:Feeder\nconductors shall have an ampacity of the highest rating of the equipment.",
-        "confidence": 0.85,
-        "notes": []
-      },
-      {
-        "code": "IPC",
-        "amendment_number": "7",
-        "operation": "append",
-        "target_section": "230.6",
-        "target_title": null,
-        "new_text": "A recessed service entry isnot\npermitted.",
-        "old_text": null,
-        "page": 12,
-        "original_instruction": "7. At Article 230.6 – Amend by adding a second paragraph: A recessed service entry isnot\npermitted.",
-        "confidence": 0.85,
-        "notes": []
-      },
-      {
-        "code": "IPC",
-        "amendment_number": "8",
-        "operation": "append",
-        "target_section": "230.70",
-        "target_title": null,
-        "new_text": "Service\ndisconnecting means and risers shall be surface mounted.",
-        "old_text": null,
-        "page": 12,
-        "original_instruction": "8. At Article 230.70 – Amend by adding the following after the first paragraph: Service\ndisconnecting means and risers shall be surface mounted.",
-        "confidence": 0.85,
-        "notes": []
-      },
-      {
-        "code": "IPC",
-        "amendment_number": "9",
-        "operation": "replace",
-        "target_section": "230.70 (A)(1)",
-        "target_title": null,
-        "new_text": "The service disconnecting means shall be installed at a\nreadily accessible location outside the building or structure. Exception: The service disconnecting \nmeans may be installed inside of the building when a remote means of disconnecting the service \nis provided from outside of the building.",
-        "old_text": null,
-        "page": 13,
-        "original_instruction": "9. At Article 230.70 (A)(1) – Amend to read: The service disconnecting means shall be installed at a\nreadily accessible location outside the building or structure. Exception: The service disconnecting \nmeans may be installed inside of the building when a remote means of disconnecting the service \nis provided from outside of the building.",
-        "confidence": 0.9,
-        "notes": []
-      },
-      {
-        "code": "IPC",
-        "amendment_number": "10",
-        "operation": "append",
-        "target_section": "230.70 (A)(1)",
-        "target_title": null,
-        "new_text": "For one-family dwellings, except\nmobile and manufactured homes, the service disconnecting means shall be permanently installed \non the outside of the structure.",
-        "old_text": null,
-        "page": 13,
-        "original_instruction": "10. At Article 230.70 (A)(1) – Amend by adding a second paragraph: For one-family dwellings, except\nmobile and manufactured homes, the service disconnecting means shall be permanently installed \non the outside of the structure.",
-        "confidence": 0.85,
-        "notes": []
-      },
-      {
-        "code": "IPC",
-        "amendment_number": "11",
-        "operation": "replace",
-        "target_section": "230.79 (C)",
-        "target_title": null,
-        "new_text": "For a one-family dwelling, the service disconnecting means\nshall have a rating of not less than 200 amperes, 3-wire. Exception: Existingstructures.",
-        "old_text": null,
-        "page": 13,
-        "original_instruction": "11. At Article 230.79 (C) – Amend to read: For a one-family dwelling, the service disconnecting means\nshall have a rating of not less than 200 amperes, 3-wire. Exception: Existingstructures.",
-        "confidence": 0.9,
-        "notes": []
-      },
-      {
-        "code": "IPC",
-        "amendment_number": "12",
-        "operation": "append",
-        "target_section": "230.90 (A)",
-        "target_title": null,
-        "new_text": "The\nungrounded service conductors shall have an ampacity of the highest rating(s) of the service \nequipment.",
-        "old_text": null,
-        "page": 13,
-        "original_instruction": "12. At Article 230.90 (A) – Amend by adding the following before the first sentence: The\nungrounded service conductors shall have an ampacity of the highest rating(s) of the service \nequipment.",
-        "confidence": 0.85,
-        "notes": []
-      },
-      {
-        "code": "IPC",
-        "amendment_number": "13",
-        "operation": "append",
-        "target_section": "250.50",
-        "target_title": null,
-        "new_text": "All new accessory structures with a\nconcrete foundation require the installation of a concrete-encased electrode as required by NEC \n250.52 (A)(3) and IRC Section E3508.1.2.",
-        "old_text": null,
-        "page": 13,
-        "original_instruction": "13. At Article 250.50 – Amend by adding a second paragraph: All new accessory structures with a\nconcrete foundation require the installation of a concrete-encased electrode as required by NEC \n250.52 (A)(3) and IRC Section E3508.1.2.",
-        "confidence": 0.85,
-        "notes": []
-      },
-      {
-        "code": "IPC",
-        "amendment_number": "14",
-        "operation": "append",
-        "target_section": "408",
-        "target_title": null,
-        "new_text": "Article 408.31 Panel boards and Low-Voltage Boxes. Panel\nboards and low-voltage boxes shall not be recessed in any firewall, fire barrier, fire partition, or in \nthe garage side of the common wall separating the dwelling from a garage or carport. Panel \nboards and low-voltage boxes may be surface mounted on any of the above-mentioned walls.",
-        "old_text": null,
-        "page": 13,
-        "original_instruction": "14. At Article 408 – Amend by adding – Article 408.31 Panel boards and Low-Voltage Boxes. Panel\nboards and low-voltage boxes shall not be recessed in any firewall, fire barrier, fire partition, or in \nthe garage side of the common wall separating the dwelling from a garage or carport. Panel \nboards and low-voltage boxes may be surface mounted on any of the above-mentioned walls.",
-        "confidence": 0.85,
-        "notes": []
-      },
-      {
-        "code": "IPC",
-        "amendment_number": "15",
-        "operation": "manual_review",
-        "target_section": "410.16",
-        "target_title": null,
-        "new_text": null,
-        "old_text": null,
-        "page": 13,
-        "original_instruction": "15. At Article 410.16 – All references in this article and section to closet or clothes closet shall apply\nto clothes closets, pantries, and storage rooms. Amend the title to read: \"Luminaires in Clothes \nClosets, Pantries, and Storage Rooms\".",
-        "confidence": 0.1,
-        "notes": [
-          "Could not determine operation type - manual review required"
-        ]
-      },
-      {
-        "code": "IPC",
-        "amendment_number": "16",
-        "operation": "replace",
-        "target_section": "410.30 (B)(3)",
-        "target_title": null,
-        "new_text": "All metal poles supporting lighting fixtures shall\nhave a 20-foot coil of #4 copper installed at the base of the footing and extended to a separate \ngrounding termination point on the pole.",
-        "old_text": null,
-        "page": 13,
-        "original_instruction": "16. At Article 410.30 (B)(3) – Amend the first sentence: All metal poles supporting lighting fixtures shall\nhave a 20-foot coil of #4 copper installed at the base of the footing and extended to a separate \ngrounding termination point on the pole.",
-        "confidence": 0.9,
-        "notes": []
-      },
-      {
-        "code": "IPC",
-        "amendment_number": "17",
-        "operation": "append",
-        "target_section": "450.13",
-        "target_title": null,
-        "new_text": "(C): (C) Doorbell transformers shall not be\npermitted in a closet, pantry, or storage room. If a remote receptacle is installed for an alarm \nsystem transformer, it shall be located above the door.",
-        "old_text": null,
-        "page": 13,
-        "original_instruction": "17. At Article 450.13 – Amend by adding paragraph (C): (C) Doorbell transformers shall not be\npermitted in a closet, pantry, or storage room. If a remote receptacle is installed for an alarm \nsystem transformer, it shall be located above the door.",
-        "confidence": 0.85,
-        "notes": []
-      },
-      {
-        "code": "IPC",
-        "amendment_number": "18",
-        "operation": "replace",
-        "target_section": "720.11",
-        "target_title": null,
-        "new_text": "Circuits operating at less than 50 volts shall be installed in a\nneat and workmanlike manner. Cables and all conductors operating at 50 volts or less shall be \nsupported by the building structure, independently of suspended ceiling wires, every 6 feet. Cables \nshall be installed parallel or perpendicular to the building frame.",
-        "old_text": null,
-        "page": 13,
-        "original_instruction": "18. At Article 720.11 – Amend to read: Circuits operating at less than 50 volts shall be installed in a\nneat and workmanlike manner. Cables and all conductors operating at 50 volts or less shall be \nsupported by the building structure, independently of suspended ceiling wires, every 6 feet. Cables \nshall be installed parallel or perpendicular to the building frame.",
-        "confidence": 0.9,
-        "notes": []
-      },
-      {
-        "code": "IPC",
-        "amendment_number": "1",
         "operation": "insert_after",
         "target_section": "101.1",
         "target_title": null,
@@ -1052,105 +915,6 @@
         "notes": [
           "Simple insertion"
         ]
-      },
-      {
-        "code": "IPC",
-        "amendment_number": "2",
-        "operation": "delete",
-        "target_section": "R401.3",
-        "target_title": null,
-        "new_text": null,
-        "old_text": null,
-        "page": 16,
-        "original_instruction": "2. At Section R401.3, Delete the entire section.",
-        "confidence": 0.95,
-        "notes": [
-          "Delete operation: entire"
-        ]
-      },
-      {
-        "code": "IPC",
-        "amendment_number": "3",
-        "operation": "manual_review",
-        "target_section": "R402.1.1",
-        "target_title": null,
-        "new_text": null,
-        "old_text": null,
-        "page": 16,
-        "original_instruction": "3. At Table R402.1.1, For Climate Zone 3, replace wood frame wall R-value with \"19\" and basement wall\nR-value with \"0\".",
-        "confidence": 0.1,
-        "notes": [
-          "Could not determine operation type - manual review required"
-        ]
-      },
-      {
-        "code": "IPC",
-        "amendment_number": "4",
-        "operation": "delete",
-        "target_section": "R402.2.4",
-        "target_title": null,
-        "new_text": null,
-        "old_text": null,
-        "page": 16,
-        "original_instruction": "4. At Section R402.2.4, Delete the entire section.",
-        "confidence": 0.95,
-        "notes": [
-          "Delete operation: entire"
-        ]
-      },
-      {
-        "code": "IPC",
-        "amendment_number": "5",
-        "operation": "delete_word",
-        "target_section": "R402.4.1.1",
-        "target_title": null,
-        "new_text": null,
-        "old_text": null,
-        "page": 16,
-        "original_instruction": "5. At Table R402.4.1.1, Delete the second sentence under Fireplace criteria.",
-        "confidence": 0.0,
-        "notes": []
-      },
-      {
-        "code": "IPC",
-        "amendment_number": "6",
-        "operation": "delete",
-        "target_section": "R402.4.1.2",
-        "target_title": null,
-        "new_text": null,
-        "old_text": null,
-        "page": 16,
-        "original_instruction": "6. At Section R402.4.1.2, Delete the entire section.",
-        "confidence": 0.95,
-        "notes": [
-          "Delete operation: entire"
-        ]
-      },
-      {
-        "code": "IPC",
-        "amendment_number": "7",
-        "operation": "replace",
-        "target_section": "R405.4.2",
-        "target_title": null,
-        "new_text": "Compliance software tools or other comparable tools that\ngenerate a report that documents….",
-        "old_text": null,
-        "page": 16,
-        "original_instruction": "7. At Section R405.4.2, Change to read: Compliance software tools or other comparable tools that\ngenerate a report that documents….",
-        "confidence": 0.9,
-        "notes": []
-      },
-      {
-        "code": "IPC",
-        "amendment_number": "8",
-        "operation": "replace",
-        "target_section": "R405.4.3",
-        "target_title": null,
-        "new_text": "The code official may require the following documents:",
-        "old_text": null,
-        "page": 16,
-        "original_instruction": "8. At Section R405.4.3, Change to read: The code official may require the following documents:",
-        "confidence": 0.9,
-        "notes": []
       },
       {
         "code": "IPC",
@@ -1455,17 +1219,268 @@
       }
     ],
     "statistics": {
-      "total": 84,
-      "auto_applicable": 76,
-      "needs_review": 8,
+      "total": 59,
+      "auto_applicable": 54,
+      "needs_review": 5,
       "by_operation": {
         "insert_after": 10,
-        "manual_review": 7,
-        "replace": 28,
-        "delete": 16,
-        "append": 15,
-        "delete_word": 7,
+        "manual_review": 5,
+        "replace": 20,
+        "delete": 13,
+        "append": 4,
+        "delete_word": 6,
         "adopt": 1
+      }
+    }
+  },
+  "NEC": {
+    "name": "National Electrical Code",
+    "amendments": [
+      {
+        "code": "NEC",
+        "amendment_number": "1",
+        "operation": "replace",
+        "target_section": "210.8 (A)(5)",
+        "target_title": null,
+        "new_text": "All 125-volt, single phase, 15-and 20-ampere receptacles\ninstalled in ground level rooms and unfinished basements shall have ground-fault circuit- \ninterrupter protection for personnel. For purposes of this section, ground level rooms and \nunfinished basements are defined as areas not intended as habitable rooms and limited to storage \nareas, work areas, and the like. (The exception shall remain unchanged.)",
+        "old_text": null,
+        "page": 12,
+        "original_instruction": "1. At Article 210.8 (A)(5) – Amend to read: All 125-volt, single phase, 15-and 20-ampere receptacles\ninstalled in ground level rooms and unfinished basements shall have ground-fault circuit- \ninterrupter protection for personnel. For purposes of this section, ground level rooms and \nunfinished basements are defined as areas not intended as habitable rooms and limited to storage \nareas, work areas, and the like. (The exception shall remain unchanged.)",
+        "confidence": 0.9,
+        "notes": []
+      },
+      {
+        "code": "NEC",
+        "amendment_number": "2",
+        "operation": "replace",
+        "target_section": "210.8 (B)(3)",
+        "target_title": null,
+        "new_text": "Rooftops. The receptacle(s) shall have the reset\nlocated on the roof.",
+        "old_text": null,
+        "page": 12,
+        "original_instruction": "2. At Article 210.8 (B)(3) – Amend to read: Rooftops. The receptacle(s) shall have the reset\nlocated on the roof.",
+        "confidence": 0.9,
+        "notes": []
+      },
+      {
+        "code": "NEC",
+        "amendment_number": "3",
+        "operation": "append",
+        "target_section": "210.52 (H)",
+        "target_title": null,
+        "new_text": "Hallways\nand foyers 5 feet or greater in width shall have receptacle spacing as required by Article \n210.52 (A).",
+        "old_text": null,
+        "page": 12,
+        "original_instruction": "3. At Article 210.52 (H), amend by adding the following at the end the first sentence: \"Hallways\nand foyers 5 feet or greater in width shall have receptacle spacing as required by Article \n210.52 (A).\"",
+        "confidence": 0.85,
+        "notes": []
+      },
+      {
+        "code": "NEC",
+        "amendment_number": "4",
+        "operation": "append",
+        "target_section": "210",
+        "target_title": null,
+        "new_text": "Article 210.65 Commercial Buildings. 125-volt, single\nphase, 15-or 20-ampere-rated receptacle outlets shall be provided in the locations specified \nbelow. \na. Outdoors, at both the front and rear entrances, accessible at grade level. NEC \nArticle 210.8 (B) shall apply. \nb. In all restrooms, adjacent to and within 3 feet of the outside edge of one basin. \nNEC Article 210.8 (B) shall apply.",
+        "old_text": null,
+        "page": 12,
+        "original_instruction": "4. At Article 210 – Amend by adding – Article 210.65 Commercial Buildings. 125-volt, single\nphase, 15-or 20-ampere-rated receptacle outlets shall be provided in the locations specified \nbelow. \na. Outdoors, at both the front and rear entrances, accessible at grade level. NEC \nArticle 210.8 (B) shall apply. \nb. In all restrooms, adjacent to and within 3 feet of the outside edge of one basin. \nNEC Article 210.8 (B) shall apply.",
+        "confidence": 0.85,
+        "notes": []
+      },
+      {
+        "code": "NEC",
+        "amendment_number": "5",
+        "operation": "append",
+        "target_section": "210.70",
+        "target_title": null,
+        "new_text": "Smoke Alarms. Where required, smoke\nalarms shall not be installed on a dedicated circuit and shall originate from a general-purpose \nbranch circuit.",
+        "old_text": null,
+        "page": 12,
+        "original_instruction": "5. At Article 210.70 – Amend by adding Article 210.71 Smoke Alarms. Where required, smoke\nalarms shall not be installed on a dedicated circuit and shall originate from a general-purpose \nbranch circuit.",
+        "confidence": 0.85,
+        "notes": []
+      },
+      {
+        "code": "NEC",
+        "amendment_number": "6",
+        "operation": "append",
+        "target_section": "215.2 (A)(1)",
+        "target_title": null,
+        "new_text": "Feeder\nconductors shall have an ampacity of the highest rating of the equipment.",
+        "old_text": null,
+        "page": 12,
+        "original_instruction": "6. At Article 215.2 (A)(1) – Amend by adding the following before the first sentence:Feeder\nconductors shall have an ampacity of the highest rating of the equipment.",
+        "confidence": 0.85,
+        "notes": []
+      },
+      {
+        "code": "NEC",
+        "amendment_number": "7",
+        "operation": "append",
+        "target_section": "230.6",
+        "target_title": null,
+        "new_text": "A recessed service entry isnot\npermitted.",
+        "old_text": null,
+        "page": 12,
+        "original_instruction": "7. At Article 230.6 – Amend by adding a second paragraph: A recessed service entry isnot\npermitted.",
+        "confidence": 0.85,
+        "notes": []
+      },
+      {
+        "code": "NEC",
+        "amendment_number": "8",
+        "operation": "append",
+        "target_section": "230.70",
+        "target_title": null,
+        "new_text": "Service\ndisconnecting means and risers shall be surface mounted.",
+        "old_text": null,
+        "page": 12,
+        "original_instruction": "8. At Article 230.70 – Amend by adding the following after the first paragraph: Service\ndisconnecting means and risers shall be surface mounted.",
+        "confidence": 0.85,
+        "notes": []
+      },
+      {
+        "code": "NEC",
+        "amendment_number": "9",
+        "operation": "replace",
+        "target_section": "230.70 (A)(1)",
+        "target_title": null,
+        "new_text": "The service disconnecting means shall be installed at a\nreadily accessible location outside the building or structure. Exception: The service disconnecting \nmeans may be installed inside of the building when a remote means of disconnecting the service \nis provided from outside of the building.",
+        "old_text": null,
+        "page": 13,
+        "original_instruction": "9. At Article 230.70 (A)(1) – Amend to read: The service disconnecting means shall be installed at a\nreadily accessible location outside the building or structure. Exception: The service disconnecting \nmeans may be installed inside of the building when a remote means of disconnecting the service \nis provided from outside of the building.",
+        "confidence": 0.9,
+        "notes": []
+      },
+      {
+        "code": "NEC",
+        "amendment_number": "10",
+        "operation": "append",
+        "target_section": "230.70 (A)(1)",
+        "target_title": null,
+        "new_text": "For one-family dwellings, except\nmobile and manufactured homes, the service disconnecting means shall be permanently installed \non the outside of the structure.",
+        "old_text": null,
+        "page": 13,
+        "original_instruction": "10. At Article 230.70 (A)(1) – Amend by adding a second paragraph: For one-family dwellings, except\nmobile and manufactured homes, the service disconnecting means shall be permanently installed \non the outside of the structure.",
+        "confidence": 0.85,
+        "notes": []
+      },
+      {
+        "code": "NEC",
+        "amendment_number": "11",
+        "operation": "replace",
+        "target_section": "230.79 (C)",
+        "target_title": null,
+        "new_text": "For a one-family dwelling, the service disconnecting means\nshall have a rating of not less than 200 amperes, 3-wire. Exception: Existingstructures.",
+        "old_text": null,
+        "page": 13,
+        "original_instruction": "11. At Article 230.79 (C) – Amend to read: For a one-family dwelling, the service disconnecting means\nshall have a rating of not less than 200 amperes, 3-wire. Exception: Existingstructures.",
+        "confidence": 0.9,
+        "notes": []
+      },
+      {
+        "code": "NEC",
+        "amendment_number": "12",
+        "operation": "append",
+        "target_section": "230.90 (A)",
+        "target_title": null,
+        "new_text": "The\nungrounded service conductors shall have an ampacity of the highest rating(s) of the service \nequipment.",
+        "old_text": null,
+        "page": 13,
+        "original_instruction": "12. At Article 230.90 (A) – Amend by adding the following before the first sentence: The\nungrounded service conductors shall have an ampacity of the highest rating(s) of the service \nequipment.",
+        "confidence": 0.85,
+        "notes": []
+      },
+      {
+        "code": "NEC",
+        "amendment_number": "13",
+        "operation": "append",
+        "target_section": "250.50",
+        "target_title": null,
+        "new_text": "All new accessory structures with a\nconcrete foundation require the installation of a concrete-encased electrode as required by NEC \n250.52 (A)(3) and IRC Section E3508.1.2.",
+        "old_text": null,
+        "page": 13,
+        "original_instruction": "13. At Article 250.50 – Amend by adding a second paragraph: All new accessory structures with a\nconcrete foundation require the installation of a concrete-encased electrode as required by NEC \n250.52 (A)(3) and IRC Section E3508.1.2.",
+        "confidence": 0.85,
+        "notes": []
+      },
+      {
+        "code": "NEC",
+        "amendment_number": "14",
+        "operation": "append",
+        "target_section": "408",
+        "target_title": null,
+        "new_text": "Article 408.31 Panel boards and Low-Voltage Boxes. Panel\nboards and low-voltage boxes shall not be recessed in any firewall, fire barrier, fire partition, or in \nthe garage side of the common wall separating the dwelling from a garage or carport. Panel \nboards and low-voltage boxes may be surface mounted on any of the above-mentioned walls.",
+        "old_text": null,
+        "page": 13,
+        "original_instruction": "14. At Article 408 – Amend by adding – Article 408.31 Panel boards and Low-Voltage Boxes. Panel\nboards and low-voltage boxes shall not be recessed in any firewall, fire barrier, fire partition, or in \nthe garage side of the common wall separating the dwelling from a garage or carport. Panel \nboards and low-voltage boxes may be surface mounted on any of the above-mentioned walls.",
+        "confidence": 0.85,
+        "notes": []
+      },
+      {
+        "code": "NEC",
+        "amendment_number": "15",
+        "operation": "manual_review",
+        "target_section": "410.16",
+        "target_title": null,
+        "new_text": null,
+        "old_text": null,
+        "page": 13,
+        "original_instruction": "15. At Article 410.16 – All references in this article and section to closet or clothes closet shall apply\nto clothes closets, pantries, and storage rooms. Amend the title to read: \"Luminaires in Clothes \nClosets, Pantries, and Storage Rooms\".",
+        "confidence": 0.1,
+        "notes": [
+          "Could not determine operation type - manual review required"
+        ]
+      },
+      {
+        "code": "NEC",
+        "amendment_number": "16",
+        "operation": "replace",
+        "target_section": "410.30 (B)(3)",
+        "target_title": null,
+        "new_text": "All metal poles supporting lighting fixtures shall\nhave a 20-foot coil of #4 copper installed at the base of the footing and extended to a separate \ngrounding termination point on the pole.",
+        "old_text": null,
+        "page": 13,
+        "original_instruction": "16. At Article 410.30 (B)(3) – Amend the first sentence: All metal poles supporting lighting fixtures shall\nhave a 20-foot coil of #4 copper installed at the base of the footing and extended to a separate \ngrounding termination point on the pole.",
+        "confidence": 0.9,
+        "notes": []
+      },
+      {
+        "code": "NEC",
+        "amendment_number": "17",
+        "operation": "append",
+        "target_section": "450.13",
+        "target_title": null,
+        "new_text": "(C): (C) Doorbell transformers shall not be\npermitted in a closet, pantry, or storage room. If a remote receptacle is installed for an alarm \nsystem transformer, it shall be located above the door.",
+        "old_text": null,
+        "page": 13,
+        "original_instruction": "17. At Article 450.13 – Amend by adding paragraph (C): (C) Doorbell transformers shall not be\npermitted in a closet, pantry, or storage room. If a remote receptacle is installed for an alarm \nsystem transformer, it shall be located above the door.",
+        "confidence": 0.85,
+        "notes": []
+      },
+      {
+        "code": "NEC",
+        "amendment_number": "18",
+        "operation": "replace",
+        "target_section": "720.11",
+        "target_title": null,
+        "new_text": "Circuits operating at less than 50 volts shall be installed in a\nneat and workmanlike manner. Cables and all conductors operating at 50 volts or less shall be \nsupported by the building structure, independently of suspended ceiling wires, every 6 feet. Cables \nshall be installed parallel or perpendicular to the building frame.",
+        "old_text": null,
+        "page": 13,
+        "original_instruction": "18. At Article 720.11 – Amend to read: Circuits operating at less than 50 volts shall be installed in a\nneat and workmanlike manner. Cables and all conductors operating at 50 volts or less shall be \nsupported by the building structure, independently of suspended ceiling wires, every 6 feet. Cables \nshall be installed parallel or perpendicular to the building frame.",
+        "confidence": 0.9,
+        "notes": []
+      }
+    ],
+    "statistics": {
+      "total": 18,
+      "auto_applicable": 17,
+      "needs_review": 1,
+      "by_operation": {
+        "replace": 6,
+        "append": 11,
+        "manual_review": 1
       }
     }
   }

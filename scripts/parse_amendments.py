@@ -82,7 +82,18 @@ def parse_amendments(text_file):
             section_match = re.search(r'At\s+(?:Section\s+|Article\s+|Table\s+)?([\w.()]+)', amendment_text)
             section_ref = section_match.group(1) if section_match else 'Unknown'
 
-            codes[current_code]['amendments'].append({
+            # Detect code type from amendment text (override current_code if needed)
+            target_code = current_code
+            if 'At Article ' in amendment_text or 'At Article\n' in amendment_text:
+                # NEC uses "Article", not "Section"
+                target_code = 'NEC'
+            elif 'At Section R' in amendment_text or 'Section E36' in amendment_text:
+                # IRC sections start with R or E (electrical chapter)
+                target_code = 'IRC'
+            elif section_ref.startswith('R') or section_ref.startswith('E36'):
+                target_code = 'IRC'
+
+            codes[target_code]['amendments'].append({
                 'number': amendment_num,
                 'section': section_ref,
                 'text': amendment_text.strip(),
