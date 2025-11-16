@@ -93,21 +93,45 @@ def normalize_section(section):
 
 def find_base_section(section_num, base_sections):
     """Find the base code section that matches or contains the amendment section."""
-    # Direct match
-    if section_num in base_sections:
-        return section_num, base_sections[section_num]
+    # Clean up section number - remove parenthetical suffixes like (1), (2)
+    clean_section = section_num
+    if '(' in section_num:
+        clean_section = section_num.split('(')[0]
 
-    # Try without R prefix
-    if section_num.startswith('R') and section_num[1:] in base_sections:
-        return section_num[1:], base_sections[section_num[1:]]
+    # Build list of variations to try
+    variations = [
+        section_num,              # Original: R301.2(1)
+        clean_section,            # Without parens: R301.2
+    ]
 
-    # Try parent section (e.g., 406.3.4.1 -> 406.3.4)
-    parts = section_num.split('.')
-    while len(parts) > 1:
-        parts = parts[:-1]
-        parent = '.'.join(parts)
-        if parent in base_sections:
-            return parent, base_sections[parent]
+    # Add R-prefix variations (for IRC sections without R)
+    if not section_num.startswith('R') and not section_num.startswith('E'):
+        variations.append(f'R{section_num}')        # Add R: R105.2
+        variations.append(f'R{clean_section}')      # Add R without parens: R606.11
+
+    # Remove R-prefix variations
+    if section_num.startswith('R'):
+        variations.append(section_num[1:])          # Remove R: 301.2(1)
+        variations.append(clean_section[1:] if clean_section.startswith('R') else clean_section)
+
+    # Try each variation
+    for var in variations:
+        if var in base_sections:
+            return var, base_sections[var]
+
+    # Try parent section matching (e.g., 406.3.4.1 -> 406.3.4)
+    # Do this for each variation
+    for var in variations:
+        parts = var.split('.')
+        while len(parts) > 1:
+            parts = parts[:-1]
+            parent = '.'.join(parts)
+            if parent in base_sections:
+                return parent, base_sections[parent]
+            # Also try with R prefix added
+            if not parent.startswith('R') and not parent.startswith('E'):
+                if f'R{parent}' in base_sections:
+                    return f'R{parent}', base_sections[f'R{parent}']
 
     return None, None
 
