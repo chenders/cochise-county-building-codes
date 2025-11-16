@@ -47,7 +47,7 @@ DOCKER_COMPOSE := $(shell command -v docker-compose 2> /dev/null)
 
 .PHONY: all check help clean weasyprint xelatex html quick-ref install-help
 .PHONY: docker docker-weasyprint docker-full docker-html docker-build docker-check
-.PHONY: codes-html codes-zip codes-dist
+.PHONY: codes-html codes-pdf codes-zip codes-dist
 
 # Default target - build what we can
 all: check-deps
@@ -298,8 +298,9 @@ help:
 	@echo ""
 	@echo "$(YELLOW)Combined Codes Reference:$(NC)"
 	@echo "  make codes-html   - Generate HTML for all code reference docs"
+	@echo "  make codes-pdf    - Generate PDF for complete reference bundle (~44KB)"
 	@echo "  make codes-zip    - Create distribution ZIP (~164KB)"
-	@echo "  make codes-dist   - Generate HTML + ZIP distribution package"
+	@echo "  make codes-dist   - Generate HTML + PDF + ZIP distribution package"
 	@echo ""
 	@echo "$(YELLOW)Maintenance:$(NC)"
 	@echo "  make clean        - Remove generated PDF and HTML files"
@@ -425,6 +426,17 @@ codes-html: check-deps-html
 	done; \
 	echo "$(GREEN)✓ Generated $$count HTML files$(NC)"
 
+# Generate PDF for the complete reference bundle
+codes-pdf: check-deps-weasyprint
+	@echo "$(BLUE)Generating PDF for complete reference bundle...$(NC)"
+	@pandoc $(CODES_DIR)/COMPLETE_REFERENCE_BUNDLE.md \
+		-o $(CODES_DIR)/COMPLETE_REFERENCE_BUNDLE.pdf \
+		--pdf-engine=weasyprint \
+		--toc \
+		--toc-depth=2 2>&1 | grep -v "^WARNING:" || true
+	@size=$$(ls -lh $(CODES_DIR)/COMPLETE_REFERENCE_BUNDLE.pdf | awk '{print $$5}'); \
+	echo "$(GREEN)✓ Created COMPLETE_REFERENCE_BUNDLE.pdf ($$size)$(NC)"
+
 # Create distribution ZIP with all reference documents
 codes-zip: codes-html
 	@echo "$(BLUE)Creating distribution ZIP...$(NC)"
@@ -432,10 +444,11 @@ codes-zip: codes-html
 	@size=$$(ls -lh $(DIST_ZIP) | awk '{print $$5}'); \
 	echo "$(GREEN)✓ Created $(DIST_ZIP) ($$size)$(NC)"
 
-# Full distribution: regenerate combined docs + HTML + ZIP
-codes-dist: codes-html codes-zip
+# Full distribution: regenerate combined docs + HTML + PDF + ZIP
+codes-dist: codes-html codes-pdf codes-zip
 	@echo "$(GREEN)✓ Distribution package ready!$(NC)"
 	@echo "  ZIP: $(DIST_ZIP)"
+	@echo "  PDF: $(CODES_DIR)/COMPLETE_REFERENCE_BUNDLE.pdf"
 	@echo "  HTML files: $$(ls $(CODES_DIR)/*.html 2>/dev/null | wc -l | tr -d ' ') files"
 	@echo "  Markdown sources: $$(ls $(CODES_DIR)/*.md 2>/dev/null | wc -l | tr -d ' ') files"
 
