@@ -1,4 +1,328 @@
 {
+  "IBC": {
+    "name": "International Building Code",
+    "amendments": [
+      {
+        "code": "IBC",
+        "amendment_number": "1",
+        "operation": "replace",
+        "target_section": "101.1",
+        "target_title": null,
+        "new_text": "These regulations shall be known as the Building Code of the\nCounty of Cochise, hereinafter referred to as 'this code'.",
+        "old_text": null,
+        "page": 1,
+        "original_instruction": "1. At Section 101.1 Title, change to read: \"These regulations shall be known as the Building Code of the\nCounty of Cochise, hereinafter referred to as 'this code'.\"",
+        "confidence": 0.9,
+        "notes": []
+      },
+      {
+        "code": "IBC",
+        "amendment_number": "2",
+        "operation": "delete",
+        "target_section": "101.4.4",
+        "target_title": null,
+        "new_text": null,
+        "old_text": null,
+        "page": 1,
+        "original_instruction": "2. At Section 101.4.4, delete the entire section.",
+        "confidence": 0.95,
+        "notes": [
+          "Delete operation: entire"
+        ]
+      },
+      {
+        "code": "IBC",
+        "amendment_number": "3",
+        "operation": "manual_review",
+        "target_section": "102.6",
+        "target_title": null,
+        "new_text": null,
+        "old_text": null,
+        "page": 1,
+        "original_instruction": "3. At Section 102.6, delete \"International Property Maintenance Code\" from the sentence.",
+        "confidence": 0.1,
+        "notes": [
+          "Could not determine operation type - manual review required"
+        ]
+      },
+      {
+        "code": "IBC",
+        "amendment_number": "4",
+        "operation": "replace",
+        "target_section": "103.1",
+        "target_title": null,
+        "new_text": "There exists a Building Safety Division under the Cochise County\nDevelopment Services Department and the official in charge thereof shall be known as the Building \nOfficial.",
+        "old_text": null,
+        "page": 1,
+        "original_instruction": "4. At Section 103.1, change to read: \"There exists a Building Safety Division under the Cochise County\nDevelopment Services Department and the official in charge thereof shall be known as the Building \nOfficial.\"",
+        "confidence": 0.9,
+        "notes": []
+      },
+      {
+        "code": "IBC",
+        "amendment_number": "5",
+        "operation": "delete",
+        "target_section": "103.3",
+        "target_title": null,
+        "new_text": null,
+        "old_text": null,
+        "page": 1,
+        "original_instruction": "5. At Section 103.3, delete the entire section.",
+        "confidence": 0.95,
+        "notes": [
+          "Delete operation: entire"
+        ]
+      },
+      {
+        "code": "IBC",
+        "amendment_number": "6",
+        "operation": "replace",
+        "target_section": "109.3",
+        "target_title": null,
+        "new_text": "The valuation of work for a permit shall\nbe determined from the County adopted ICC Bi-Yearly Building Valuation Data and/or the adopted \nBuilding Permit Fee Rate Schedule. If a project is covered under an adopted Flat Fee rate the value of \nthe work is still required for reporting purposes. For Remodeling, Tenant improvements and Phased \nProject work the applicant for a permit shall provide an estimated permit value at the time of \napplication.\" (Last two sentences to remain the same.)",
+        "old_text": null,
+        "page": 1,
+        "original_instruction": "6. At Section 109.3 Building permit valuations, change to read: \"The valuation of work for a permit shall\nbe determined from the County adopted ICC Bi-Yearly Building Valuation Data and/or the adopted \nBuilding Permit Fee Rate Schedule. If a project is covered under an adopted Flat Fee rate the value of \nthe work is still required for reporting purposes. For Remodeling, Tenant improvements and Phased \nProject work the applicant for a permit shall provide an estimated permit value at the time of \napplication.\" (Last two sentences to remain the same.)",
+        "confidence": 0.9,
+        "notes": []
+      },
+      {
+        "code": "IBC",
+        "amendment_number": "7",
+        "operation": "manual_review",
+        "target_section": "Section",
+        "target_title": null,
+        "new_text": null,
+        "old_text": null,
+        "page": 1,
+        "original_instruction": "7. At Section, 110.3.7, Delete this section and renumber the remaining sections \"110.3.7-110.3.9.\"",
+        "confidence": 0.1,
+        "notes": [
+          "Could not determine operation type - manual review required"
+        ]
+      },
+      {
+        "code": "IBC",
+        "amendment_number": "8",
+        "operation": "replace",
+        "target_section": "310.5.1",
+        "target_title": null,
+        "new_text": "Care facilities for six (6) or fewer persons receiving care that are\nwithin a single-family dwelling are permitted to comply with the International Residential Code.",
+        "old_text": null,
+        "page": 1,
+        "original_instruction": "8. At Section 310.5.1, Change to read: \"Care facilities for six (6) or fewer persons receiving care that are\nwithin a single-family dwelling are permitted to comply with the International Residential Code.",
+        "confidence": 0.9,
+        "notes": []
+      },
+      {
+        "code": "IBC",
+        "amendment_number": "9",
+        "operation": "manual_review",
+        "target_section": "406.3.4.1",
+        "target_title": null,
+        "new_text": null,
+        "old_text": null,
+        "page": 1,
+        "original_instruction": "9. At Section 406.3.4.1, change all references of 1/2-inch gypsum board to 5/8- inch gypsum board. At\nthe end of this section, insert: \"Doors providing opening protection shall be maintained tight-fitting, \nself-closing, and self-latching. Windows are not permitted in the separation wall. All walls \nsupporting the fire-resistance rated ceiling shall be protected with 5/8-inch gypsum board.",
+        "confidence": 0.1,
+        "notes": [
+          "Could not determine operation type - manual review required"
+        ]
+      },
+      {
+        "code": "IBC",
+        "amendment_number": "10",
+        "operation": "insert_subsection",
+        "target_section": "406.3.4",
+        "target_title": null,
+        "new_text": null,
+        "old_text": null,
+        "page": 1,
+        "original_instruction": "10. At Section 406.3.4 insert new subsection 406.3.4.4: \"Attic access opening\". The attic access opening\nprotection supports shall be of noncombustible material. Where a pull-down ladder in installed, it \nshall be a fire-rated ladder assembly and should match the fire rating and construction of the ceiling \nassembly.",
+        "confidence": 0.3,
+        "notes": [
+          "Could not parse subsection insertion"
+        ]
+      },
+      {
+        "code": "IBC",
+        "amendment_number": "11",
+        "operation": "replace",
+        "target_section": "718.1",
+        "target_title": null,
+        "new_text": "In construction designated as combustible\nconstruction by the design professional, fire blocking and draft stopping shall be installed in \nconcealed locations in accordance with this section.\" (The last two sentences to remain the same.)",
+        "old_text": null,
+        "page": 1,
+        "original_instruction": "11. At Section 718.1, change first sentence to read: \"In construction designated as combustible\nconstruction by the design professional, fire blocking and draft stopping shall be installed in \nconcealed locations in accordance with this section.\" (The last two sentences to remain the same.)",
+        "confidence": 0.9,
+        "notes": []
+      },
+      {
+        "code": "IBC",
+        "amendment_number": "12",
+        "operation": "replace",
+        "target_section": "903.2.4",
+        "target_title": null,
+        "new_text": "A Group F-1 fire area is located more than two stories above\ngrade plane.",
+        "old_text": null,
+        "page": 2,
+        "original_instruction": "12. At Section 903.2.4 (2), change to read: \"A Group F-1 fire area is located more than two stories above\ngrade plane.\"",
+        "confidence": 0.9,
+        "notes": []
+      },
+      {
+        "code": "IBC",
+        "amendment_number": "13",
+        "operation": "replace",
+        "target_section": "903.2.7(2)",
+        "target_title": null,
+        "new_text": "A Group M fire area is located more than two stories above\ngrade plane.",
+        "old_text": null,
+        "page": 2,
+        "original_instruction": "13. At Section 903.2.7(2), change to read: \"A Group M fire area is located more than two stories above\ngrade plane.",
+        "confidence": 0.9,
+        "notes": []
+      },
+      {
+        "code": "IBC",
+        "amendment_number": "14",
+        "operation": "replace",
+        "target_section": "903.2.9(2)",
+        "target_title": null,
+        "new_text": "A Group S-1 fire area is located more than two stories above\ngrade plane.",
+        "old_text": null,
+        "page": 2,
+        "original_instruction": "14. At Section 903.2.9(2), change to read: \"A Group S-1 fire area is located more than two stories above\ngrade plane.",
+        "confidence": 0.9,
+        "notes": []
+      },
+      {
+        "code": "IBC",
+        "amendment_number": "15",
+        "operation": "replace",
+        "target_section": "903.2.11.3",
+        "target_title": null,
+        "new_text": "Buildings more than two stories in height. An automatic\nsprinkler system shall be installed throughout every story of all buildings more than two stories or \nwith a floor level having an occupant load of 30 or more.\" (The exceptions remain unchanged).",
+        "old_text": null,
+        "page": 2,
+        "original_instruction": "15. At Section 903.2.11.3, change to read: \"Buildings more than two stories in height. An automatic\nsprinkler system shall be installed throughout every story of all buildings more than two stories or \nwith a floor level having an occupant load of 30 or more.\" (The exceptions remain unchanged).",
+        "confidence": 0.9,
+        "notes": []
+      },
+      {
+        "code": "IBC",
+        "amendment_number": "16",
+        "operation": "manual_review",
+        "target_section": "1008.3.3",
+        "target_title": null,
+        "new_text": null,
+        "old_text": null,
+        "page": 2,
+        "original_instruction": "16. At Section 1008.3.3, amend number 5 to read: Public restrooms: except single use restrooms.",
+        "confidence": 0.1,
+        "notes": [
+          "Could not determine operation type - manual review required"
+        ]
+      },
+      {
+        "code": "IBC",
+        "amendment_number": "17",
+        "operation": "manual_review",
+        "target_section": "1013.2",
+        "target_title": null,
+        "new_text": null,
+        "old_text": null,
+        "page": 2,
+        "original_instruction": "17. At Section 1013.2, Revise by adding the following sentence to the end of the first paragraph: \"Floor\nlevel exit signs, when exit signs are required, additional approved low-level exit signs which are \ninternally or externally or self-illuminated shall be provided in all interior corridors serving guest \nrooms of hotels in Group R-1 occupancies.\"",
+        "confidence": 0.1,
+        "notes": [
+          "Could not determine operation type - manual review required"
+        ]
+      },
+      {
+        "code": "IBC",
+        "amendment_number": "18",
+        "operation": "replace",
+        "target_section": "1807.1",
+        "target_title": null,
+        "new_text": "as follows: \"The minimum depth of footings\nbelow the undisturbed ground surface shall be 12-inches for 1000 p/sf allowable foundation \npressure and minimum 18-inches for values of Table 1806.2.",
+        "old_text": null,
+        "page": 2,
+        "original_instruction": "18. At Section 1807.1, Change the first sentence to read as follows: \"The minimum depth of footings\nbelow the undisturbed ground surface shall be 12-inches for 1000 p/sf allowable foundation \npressure and minimum 18-inches for values of Table 1806.2.\"",
+        "confidence": 0.9,
+        "notes": []
+      },
+      {
+        "code": "IBC",
+        "amendment_number": "19",
+        "operation": "replace",
+        "target_section": "1809.1",
+        "target_title": null,
+        "new_text": "as follows: \"The minimum depth of footings\nbelow the undisturbed ground surface shall be 12-inches for 1000 p/sf allowable foundation \npressure and minimum 18-inches for values of Table 1806.2.",
+        "old_text": null,
+        "page": 2,
+        "original_instruction": "19. At Section 1809.1, Change the first sentence to read as follows: \"The minimum depth of footings\nbelow the undisturbed ground surface shall be 12-inches for 1000 p/sf allowable foundation \npressure and minimum 18-inches for values of Table 1806.2.\"",
+        "confidence": 0.9,
+        "notes": []
+      },
+      {
+        "code": "IBC",
+        "amendment_number": "20",
+        "operation": "manual_review",
+        "target_section": "2406.3",
+        "target_title": null,
+        "new_text": null,
+        "old_text": null,
+        "page": 2,
+        "original_instruction": "20. At Section 2406.3, delete the last sentence of the first paragraph and the following two exceptions.",
+        "confidence": 0.1,
+        "notes": [
+          "Could not determine operation type - manual review required"
+        ]
+      },
+      {
+        "code": "IBC",
+        "amendment_number": "21",
+        "operation": "manual_review",
+        "target_section": "2902.2",
+        "target_title": null,
+        "new_text": null,
+        "old_text": null,
+        "page": 2,
+        "original_instruction": "21. At Section 2902.2, insert exception 4 to read: \"In existing building occupancies, other than M\noccupancies, one public/employee restroom is permitted where the occupant load does not exceed \n50, provided that the one restroom is code compliant with ICC A117.1 –2009. In M occupancies, \none public/employee restroom is permitted where the occupant load does not exceed 100, \nprovided that the one restroom is code compliant with ICC A117.1 – 2009. Where it is technically \ninfeasible to comply with the new construction standards, the above shall conform to the \nrequirements to the maximum extent technically feasible.",
+        "confidence": 0.1,
+        "notes": [
+          "Could not determine operation type - manual review required"
+        ]
+      },
+      {
+        "code": "IBC",
+        "amendment_number": "22",
+        "operation": "manual_review",
+        "target_section": "3109",
+        "target_title": null,
+        "new_text": null,
+        "old_text": null,
+        "page": 2,
+        "original_instruction": "22. At Section 3109, delete the entire section and insert, in lieu thereof, \"the International Swimming\nPool and Spa Code, 2015 Edition, as amended. \n23. Specifically adopt appendices E, G, I and K.",
+        "confidence": 0.3,
+        "notes": [
+          "Could not parse delete-and-insert"
+        ]
+      }
+    ],
+    "statistics": {
+      "total": 22,
+      "auto_applicable": 13,
+      "needs_review": 9,
+      "by_operation": {
+        "replace": 11,
+        "delete": 2,
+        "manual_review": 8,
+        "insert_subsection": 1
+      }
+    }
+  },
   "IRC": {
     "name": "International Residential Code",
     "amendments": [

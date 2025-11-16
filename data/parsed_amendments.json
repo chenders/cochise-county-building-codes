@@ -1,7 +1,140 @@
 {
   "IBC": {
     "name": "International Building Code",
-    "amendments": []
+    "amendments": [
+      {
+        "number": "1",
+        "section": "101.1",
+        "text": "1. At Section 101.1 Title, change to read: \"These regulations shall be known as the Building Code of the\nCounty of Cochise, hereinafter referred to as 'this code'.\"",
+        "page": 1
+      },
+      {
+        "number": "2",
+        "section": "101.4.4",
+        "text": "2. At Section 101.4.4, delete the entire section.",
+        "page": 1
+      },
+      {
+        "number": "3",
+        "section": "102.6",
+        "text": "3. At Section 102.6, delete “International Property Maintenance Code” from the sentence.",
+        "page": 1
+      },
+      {
+        "number": "4",
+        "section": "103.1",
+        "text": "4. At Section 103.1, change to read: \"There exists a Building Safety Division under the Cochise County\nDevelopment Services Department and the official in charge thereof shall be known as the Building \nOfficial.”",
+        "page": 1
+      },
+      {
+        "number": "5",
+        "section": "103.3",
+        "text": "5. At Section 103.3, delete the entire section.",
+        "page": 1
+      },
+      {
+        "number": "6",
+        "section": "109.3",
+        "text": "6. At Section 109.3 Building permit valuations, change to read: “The valuation of work for a permit shall\nbe determined from the County adopted ICC Bi-Yearly Building Valuation Data and/or the adopted \nBuilding Permit Fee Rate Schedule. If a project is covered under an adopted Flat Fee rate the value of \nthe work is still required for reporting purposes. For Remodeling, Tenant improvements and Phased \nProject work the applicant for a permit shall provide an estimated permit value at the time of \napplication.” (Last two sentences to remain the same.)",
+        "page": 1
+      },
+      {
+        "number": "7",
+        "section": "Section",
+        "text": "7. At Section, 110.3.7, Delete this section and renumber the remaining sections “110.3.7-110.3.9.”",
+        "page": 1
+      },
+      {
+        "number": "8",
+        "section": "310.5.1",
+        "text": "8. At Section 310.5.1, Change to read: \"Care facilities for six (6) or fewer persons receiving care that are\nwithin a single-family dwelling are permitted to comply with the International Residential Code.",
+        "page": 1
+      },
+      {
+        "number": "9",
+        "section": "406.3.4.1",
+        "text": "9. At Section 406.3.4.1, change all references of 1/2-inch gypsum board to 5/8- inch gypsum board. At\nthe end of this section, insert: \"Doors providing opening protection shall be maintained tight-fitting, \nself-closing, and self-latching. Windows are not permitted in the separation wall. All walls \nsupporting the fire-resistance rated ceiling shall be protected with 5/8-inch gypsum board.",
+        "page": 1
+      },
+      {
+        "number": "10",
+        "section": "406.3.4",
+        "text": "10. At Section 406.3.4 insert new subsection 406.3.4.4: \"Attic access opening”. The attic access opening\nprotection supports shall be of noncombustible material. Where a pull-down ladder in installed, it \nshall be a fire-rated ladder assembly and should match the fire rating and construction of the ceiling \nassembly.",
+        "page": 1
+      },
+      {
+        "number": "11",
+        "section": "718.1",
+        "text": "11. At Section 718.1, change first sentence to read: \"In construction designated as combustible\nconstruction by the design professional, fire blocking and draft stopping shall be installed in \nconcealed locations in accordance with this section.” (The last two sentences to remain the same.)",
+        "page": 1
+      },
+      {
+        "number": "12",
+        "section": "903.2.4",
+        "text": "12. At Section 903.2.4 (2), change to read: \"A Group F-1 fire area is located more than two stories above\ngrade plane.\"",
+        "page": 2
+      },
+      {
+        "number": "13",
+        "section": "903.2.7(2)",
+        "text": "13. At Section 903.2.7(2), change to read: \"A Group M fire area is located more than two stories above\ngrade plane.",
+        "page": 2
+      },
+      {
+        "number": "14",
+        "section": "903.2.9(2)",
+        "text": "14. At Section 903.2.9(2), change to read: \"A Group S-1 fire area is located more than two stories above\ngrade plane.",
+        "page": 2
+      },
+      {
+        "number": "15",
+        "section": "903.2.11.3",
+        "text": "15. At Section 903.2.11.3, change to read: \"Buildings more than two stories in height. An automatic\nsprinkler system shall be installed throughout every story of all buildings more than two stories or \nwith a floor level having an occupant load of 30 or more.\" (The exceptions remain unchanged).",
+        "page": 2
+      },
+      {
+        "number": "16",
+        "section": "1008.3.3",
+        "text": "16. At Section 1008.3.3, amend number 5 to read: Public restrooms: except single use restrooms.",
+        "page": 2
+      },
+      {
+        "number": "17",
+        "section": "1013.2",
+        "text": "17. At Section 1013.2, Revise by adding the following sentence to the end of the first paragraph: \"Floor\nlevel exit signs, when exit signs are required, additional approved low-level exit signs which are \ninternally or externally or self-illuminated shall be provided in all interior corridors serving guest \nrooms of hotels in Group R-1 occupancies.\"",
+        "page": 2
+      },
+      {
+        "number": "18",
+        "section": "1807.1",
+        "text": "18. At Section 1807.1, Change the first sentence to read as follows: \"The minimum depth of footings\nbelow the undisturbed ground surface shall be 12-inches for 1000 p/sf allowable foundation \npressure and minimum 18-inches for values of Table 1806.2.\"",
+        "page": 2
+      },
+      {
+        "number": "19",
+        "section": "1809.1",
+        "text": "19. At Section 1809.1, Change the first sentence to read as follows: \"The minimum depth of footings\nbelow the undisturbed ground surface shall be 12-inches for 1000 p/sf allowable foundation \npressure and minimum 18-inches for values of Table 1806.2.\"",
+        "page": 2
+      },
+      {
+        "number": "20",
+        "section": "2406.3",
+        "text": "20. At Section 2406.3, delete the last sentence of the first paragraph and the following two exceptions.",
+        "page": 2
+      },
+      {
+        "number": "21",
+        "section": "2902.2",
+        "text": "21. At Section 2902.2, insert exception 4 to read: “In existing building occupancies, other than M\noccupancies, one public/employee restroom is permitted where the occupant load does not exceed \n50, provided that the one restroom is code compliant with ICC A117.1 –2009. In M occupancies, \none public/employee restroom is permitted where the occupant load does not exceed 100, \nprovided that the one restroom is code compliant with ICC A117.1 – 2009. Where it is technically \ninfeasible to comply with the new construction standards, the above shall conform to the \nrequirements to the maximum extent technically feasible.",
+        "page": 2
+      },
+      {
+        "number": "22",
+        "section": "3109",
+        "text": "22. At Section 3109, delete the entire section and insert, in lieu thereof, \"the International Swimming\nPool and Spa Code, 2015 Edition, as amended. \n23. Specifically adopt appendices E, G, I and K.",
+        "page": 2
+      }
+    ]
   },
   "IRC": {
     "name": "International Residential Code",

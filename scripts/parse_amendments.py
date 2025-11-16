@@ -44,7 +44,8 @@ def parse_amendments(text_file):
 
         # Detect code sections (use char_pos for lookahead, not line index)
         lookahead = content[char_pos:char_pos+500]
-        if 'INTERNATIONAL BUILDING CODE' in line and '2015' in lookahead:
+        # Check both line and lookahead to handle multi-line headers (e.g., "INTERNATIONAL\nBUILDING CODE")
+        if ('BUILDING CODE' in line or 'BUILDING CODE' in lookahead) and 'INTERNATIONAL' in lookahead and '2015' in lookahead and 'RESIDENTIAL' not in lookahead[:100] and 'EXISTING' not in lookahead[:100]:
             current_code = 'IBC'
         elif 'INTERNATIONAL RESIDENTIAL CODE' in line and '2015' in lookahead:
             current_code = 'IRC'
