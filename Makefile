@@ -48,6 +48,8 @@ DOCKER_COMPOSE := $(shell command -v docker-compose 2> /dev/null)
 .PHONY: all check help clean weasyprint xelatex html quick-ref install-help
 .PHONY: docker docker-weasyprint docker-full docker-html docker-build docker-check
 .PHONY: codes-html codes-pdf codes-zip codes-dist
+.PHONY: irc-clean irc-links irc-html irc-pdf irc-all ibc-clean ibc-links ibc-html ibc-pdf ibc-all
+.PHONY: codes-process codes-complete
 
 # Default target - build what we can
 all: check-deps
@@ -296,6 +298,19 @@ help:
 	@echo "  make quick-ref    - Generate Quick Reference Guide only"
 	@echo "  make everything   - Generate all possible formats"
 	@echo ""
+	@echo "$(YELLOW)IRC/IBC Code Processing (with cross-references and TOC):$(NC)"
+	@echo "  make irc-all      - Full IRC pipeline: clean -> links -> HTML -> PDF"
+	@echo "  make ibc-all      - Full IBC pipeline: clean -> links -> HTML -> PDF"
+	@echo "  make codes-process - Process both IRC and IBC documents"
+	@echo "  make codes-complete - Full build with tests"
+	@echo ""
+	@echo "  Individual steps:"
+	@echo "  make irc-clean    - Remove INSIGHTS, breadcrumbs, and other artifacts"
+	@echo "  make irc-links    - Add bold section headers and cross-reference links"
+	@echo "  make irc-html     - Generate HTML with TOC and embedded CSS"
+	@echo "  make irc-pdf      - Generate PDF via WeasyPrint"
+	@echo "  (same targets available for IBC: ibc-clean, ibc-links, ibc-html, ibc-pdf)"
+	@echo ""
 	@echo "$(YELLOW)Combined Codes Reference:$(NC)"
 	@echo "  make codes-html   - Generate HTML for all code reference docs"
 	@echo "  make codes-pdf    - Generate PDF for complete reference bundle (~44KB)"
@@ -312,6 +327,8 @@ help:
 	@echo "  XeLaTeX:     $(MAIN_XELATEX)"
 	@echo "               $(QUICK_XELATEX)"
 	@echo "  HTML:        $(MAIN_HTML)"
+	@echo "  IRC:         $(IRC_HTML), $(IRC_PDF)"
+	@echo "  IBC:         $(IBC_HTML), $(IBC_PDF)"
 	@echo ""
 	@echo "$(YELLOW)Docker (no local installation required):$(NC)"
 	@echo "  make docker           - Build PDFs using Docker (WeasyPrint)"
@@ -453,6 +470,104 @@ codes-dist: codes-html codes-pdf codes-zip
 	@echo "  Markdown sources: $$(ls $(CODES_DIR)/*.md 2>/dev/null | wc -l | tr -d ' ') files"
 
 # ============================================================================
+# IRC/IBC Code Processing Targets
+# ============================================================================
+
+# IRC/IBC source and output files
+IRC_MD := output/Cochise_County_IRC_2015.md
+IBC_MD := output/Cochise_County_IBC_2015.md
+IRC_HTML := output/Cochise_County_IRC_2015.html
+IBC_HTML := output/Cochise_County_IBC_2015.html
+IRC_PDF := output/Cochise_County_IRC_2015.pdf
+IBC_PDF := output/Cochise_County_IBC_2015.pdf
+
+# Clean ICC artifacts from IRC markdown (INSIGHTS, breadcrumbs, etc.)
+irc-clean:
+	@echo "$(BLUE)Cleaning ICC artifacts from IRC document...$(NC)"
+	@python3 scripts/clean_historical_prompts.py $(IRC_MD)
+	@echo "$(GREEN)✓ IRC cleanup complete$(NC)"
+
+# Clean ICC artifacts from IBC markdown
+ibc-clean:
+	@echo "$(BLUE)Cleaning ICC artifacts from IBC document...$(NC)"
+	@python3 scripts/clean_historical_prompts.py $(IBC_MD)
+	@echo "$(GREEN)✓ IBC cleanup complete$(NC)"
+
+# Add cross-reference links to IRC document (requires cleanup first)
+irc-links: irc-clean
+	@echo "$(BLUE)Adding cross-reference links to IRC document...$(NC)"
+	@python3 scripts/add_section_links.py $(IRC_MD)
+	@echo "$(GREEN)✓ IRC cross-references complete$(NC)"
+
+# Add cross-reference links to IBC document (requires cleanup first)
+ibc-links: ibc-clean
+	@echo "$(BLUE)Adding cross-reference links to IBC document...$(NC)"
+	@python3 scripts/add_section_links.py $(IBC_MD)
+	@echo "$(GREEN)✓ IBC cross-references complete$(NC)"
+
+# Generate IRC HTML with TOC and embedded resources
+irc-html: irc-links
+	@echo "$(BLUE)Generating IRC HTML with TOC...$(NC)"
+	@pandoc $(IRC_MD) \
+		-o $(IRC_HTML) \
+		--css=$(WEASYPRINT_CSS) \
+		--embed-resources \
+		--standalone \
+		--toc \
+		--toc-depth=3 \
+		--metadata title="Cochise County IRC 2015"
+	@echo "$(GREEN)✓ IRC HTML created ($(shell ls -lh $(IRC_HTML) | awk '{print $$5}'))$(NC)"
+
+# Generate IBC HTML with TOC and embedded resources
+ibc-html: ibc-links
+	@echo "$(BLUE)Generating IBC HTML with TOC...$(NC)"
+	@pandoc $(IBC_MD) \
+		-o $(IBC_HTML) \
+		--css=$(WEASYPRINT_CSS) \
+		--embed-resources \
+		--standalone \
+		--toc \
+		--toc-depth=3 \
+		--metadata title="Cochise County IBC 2015"
+	@echo "$(GREEN)✓ IBC HTML created ($(shell ls -lh $(IBC_HTML) | awk '{print $$5}'))$(NC)"
+
+# Generate IRC PDF via WeasyPrint (requires HTML first)
+irc-pdf: irc-html
+	@echo "$(BLUE)Generating IRC PDF via WeasyPrint...$(NC)"
+	@weasyprint $(IRC_HTML) $(IRC_PDF) --presentational-hints 2>&1 | head -20 || true
+	@echo "$(GREEN)✓ IRC PDF created ($(shell ls -lh $(IRC_PDF) | awk '{print $$5}'))$(NC)"
+
+# Generate IBC PDF via WeasyPrint (requires HTML first)
+ibc-pdf: ibc-html
+	@echo "$(BLUE)Generating IBC PDF via WeasyPrint...$(NC)"
+	@weasyprint $(IBC_HTML) $(IBC_PDF) --presentational-hints 2>&1 | head -20 || true
+	@echo "$(GREEN)✓ IBC PDF created ($(shell ls -lh $(IBC_PDF) | awk '{print $$5}'))$(NC)"
+
+# Full IRC pipeline: clean -> links -> HTML -> PDF
+irc-all: irc-pdf
+	@echo "$(GREEN)✓ IRC processing complete!$(NC)"
+	@echo "  Markdown: $(IRC_MD)"
+	@echo "  HTML: $(IRC_HTML)"
+	@echo "  PDF: $(IRC_PDF)"
+
+# Full IBC pipeline: clean -> links -> HTML -> PDF
+ibc-all: ibc-pdf
+	@echo "$(GREEN)✓ IBC processing complete!$(NC)"
+	@echo "  Markdown: $(IBC_MD)"
+	@echo "  HTML: $(IBC_HTML)"
+	@echo "  PDF: $(IBC_PDF)"
+
+# Process both IRC and IBC documents (full pipeline)
+codes-process: irc-all ibc-all
+	@echo "$(GREEN)✓ All code documents processed!$(NC)"
+
+# Complete build: both codes + tests
+codes-complete: codes-process
+	@echo "$(BLUE)Running tests...$(NC)"
+	@python3 -m pytest tests/test_section_links.py -v --tb=short
+	@echo "$(GREEN)✓ Complete build successful!$(NC)"
+
+# ============================================================================
 # Maintenance
 # ============================================================================
 
@@ -461,4 +576,5 @@ clean:
 	@echo "$(BLUE)Cleaning generated files...$(NC)"
 	@rm -f $(MAIN_WEASY) $(MAIN_XELATEX) $(MAIN_HTML) $(QUICK_WEASY) $(QUICK_XELATEX)
 	@rm -f $(CODES_DIR)/*.html $(DIST_ZIP)
+	@rm -f $(IRC_HTML) $(IRC_PDF) $(IBC_HTML) $(IBC_PDF)
 	@echo "$(GREEN)✓ Clean complete$(NC)"
