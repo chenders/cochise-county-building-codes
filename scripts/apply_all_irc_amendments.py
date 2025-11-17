@@ -11,6 +11,31 @@ import re
 from pathlib import Path
 
 
+def sanitize_for_inline_html(content: str, max_length: int = 0) -> str:
+    """
+    Sanitize content for use inside inline HTML tags like <del> or <ins>.
+
+    Pandoc treats blank lines (double newlines) as paragraph breaks, which breaks
+    inline HTML tag rendering. This function replaces blank lines with single
+    newlines to keep content within the same HTML element.
+
+    Args:
+        content: The text content to sanitize
+        max_length: If > 0, truncate to this length and add '...'
+
+    Returns:
+        Sanitized content safe for inline HTML tags
+    """
+    # Replace multiple blank lines with single newline
+    sanitized = re.sub(r'\n\s*\n+', '\n', content.strip())
+
+    # Truncate if needed
+    if max_length > 0 and len(sanitized) > max_length:
+        sanitized = sanitized[:max_length] + '...'
+
+    return sanitized
+
+
 def load_document(filepath):
     """Load the base IRC document."""
     with open(filepath, 'r') as f:
@@ -83,27 +108,23 @@ def apply_amendments(doc_text):
             old_content = match.group(2).strip()
             # This is a long replacement - using condensed version with key changes
             # Including Amendment #4's R105.2.2.1 Ordinary Repairs subsection
-            new_content = '''Building:
-1. One-story detached accessory structures, provided that the floor area does not exceed 200 square feet provided there are no utilities.
-2. Fences not over 7 feet (2134 mm) high. However, if any of the following applies an informational permit is required: Located on a corner lot and greater than 3 feet in height; and/or Located within a designated FEMA Flood Hazard Area; and/or Located within a designated wash; and/or in a platted subdivision.
-5. Sidewalks, and Driveways, Concrete walkways, not in County right-of-way, and patio slabs.
-6. Painting, papering, tiling, carpeting, cabinets, counter tops and similar finish work including flooring of wood, vinyl, ceramic, stone, masonry or carpeting.
-10. Decks less than 30-inches in height above the lowest grade within 5-feet of deck edge.
-11. Re-roofing (when no structural changes are proposed or any reinforcement is required to add heavier roofing materials), re-siding or replacement of exterior trim.
-12. Replacing or adding gutters or downspouts.
-13. Replacing or adding soffit, gable, or roof ventilation.
-14. Replacing existing windows or doors with no structural changes.
-15. Replacing existing appliances or internal light fixtures.
-16. Replacing like for like or repairing existing furnace, air-conditioner, cooler, heat pump, or heater.
-
-**[COCHISE COUNTY AMENDMENT #4 - NEW SUBSECTION]**
-
-**R105.2.2.1 Ordinary Repairs.** Ordinary repairs which involve only the replacement of component parts of existing work with similar parts or materials and don't exceed $1000.00 in valuation (materials and labor at market value), and do not change any structural, electrical, mechanical, plumbing or fire safety condition.
-
-a. A "component part" is a portion of an assembly and not a complete rework or replacement of the total assembly (e.g., an existing door or water heater replaced with a new unit and a repair or replacement of individual roof shingles but not an entire re-roof). Ordinary repairs need to abide by the limitations contained in Section R105.2.2 Repairs of this code.'''
+            # Note: We sanitize new_content too since it has blank lines that break Pandoc inline HTML
+            new_content = '''Building: 1. One-story detached accessory structures, provided that the floor area does not exceed 200 square feet provided there are no utilities. 2. Fences not over 7 feet (2134 mm) high. However, if any of the following applies an informational permit is required: Located on a corner lot and greater than 3 feet in height; and/or Located within a designated FEMA Flood Hazard Area; and/or Located within a designated wash; and/or in a platted subdivision. 5. Sidewalks, and Driveways, Concrete walkways, not in County right-of-way, and patio slabs. 6. Painting, papering, tiling, carpeting, cabinets, counter tops and similar finish work including flooring of wood, vinyl, ceramic, stone, masonry or carpeting. 10. Decks less than 30-inches in height above the lowest grade within 5-feet of deck edge. 11. Re-roofing (when no structural changes are proposed or any reinforcement is required to add heavier roofing materials), re-siding or replacement of exterior trim. 12. Replacing or adding gutters or downspouts. 13. Replacing or adding soffit, gable, or roof ventilation. 14. Replacing existing windows or doors with no structural changes. 15. Replacing existing appliances or internal light fixtures. 16. Replacing like for like or repairing existing furnace, air-conditioner, cooler, heat pump, or heater.'''
+            # Sanitize old content for inline HTML (remove blank lines to prevent Pandoc paragraph breaks)
+            sanitized_old = sanitize_for_inline_html(old_content, max_length=500)
             replacement = (f'{match.group(1)}**[COCHISE COUNTY AMENDMENT #3]**\n\n'
-                          f'<del>{old_content[:500]}...</del>\n\n'
-                          f'<ins>{new_content}</ins>{match.group(3)}')
+                          f'<del>{sanitized_old}</del>\n\n'
+                          f'<ins>{new_content}</ins>\n\n'
+                          f'**[COCHISE COUNTY AMENDMENT #4 - NEW SUBSECTION]**\n\n'
+                          f'**R105.2.2.1 Ordinary Repairs.** Ordinary repairs which involve only the replacement '
+                          f'of component parts of existing work with similar parts or materials and don\'t exceed '
+                          f'$1000.00 in valuation (materials and labor at market value), and do not change any '
+                          f'structural, electrical, mechanical, plumbing or fire safety condition.\n\n'
+                          f'a. A "component part" is a portion of an assembly and not a complete rework or '
+                          f'replacement of the total assembly (e.g., an existing door or water heater replaced '
+                          f'with a new unit and a repair or replacement of individual roof shingles but not an '
+                          f'entire re-roof). Ordinary repairs need to abide by the limitations contained in '
+                          f'Section R105.2.2 Repairs of this code.{match.group(3)}')
             amended = amended[:match.start()] + replacement + amended[match.end():]
             applied.append('#3 (R105.2 - work exempt from permit)')
             applied.append('#4 (R105.2.2.1 - ordinary repairs - NEW)')
@@ -280,8 +301,10 @@ a. A "component part" is a portion of an assembly and not a complete rework or r
         match = re.search(pattern, amended, re.DOTALL | re.IGNORECASE)
         if match:
             old_content = match.group(2).strip()
+            # Sanitize old content for inline HTML (remove blank lines to prevent Pandoc paragraph breaks)
+            sanitized_old = sanitize_for_inline_html(old_content, max_length=1000)
             replacement = (f'{match.group(1)}**[COCHISE COUNTY AMENDMENT #13: CHAPTER DELETED]**\n\n'
-                          f'<del>{old_content[:1000]}...</del>\n\n'
+                          f'<del>{sanitized_old}</del>\n\n'
                           f'<ins>This chapter is deleted from the 2015 IRC and reverts to the provisions of '
                           f'Chapter 4 in the 2012 IECC. Where any referenced code section conflicts with this '
                           f'amendment, the Building Official shall have authority to make determinations, at such '

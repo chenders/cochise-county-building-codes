@@ -6,6 +6,9 @@ Removes the web UI artifacts like:
 "You are viewing a Historical version of this title. Do you want to view the most recent version?
 Yes
 No, Dismiss"
+
+Also removes ICC Digital Codes breadcrumb navigation like:
+"Codes / I-Codes / 2015 International Residential Code (IRC)"
 """
 
 import re
@@ -13,15 +16,21 @@ import sys
 from pathlib import Path
 
 
-def clean_historical_prompts(content: str) -> tuple[str, int]:
-    """Remove historical version prompts from content.
+def clean_icc_breadcrumbs(content: str) -> tuple[str, int]:
+    """Remove ICC Digital Codes breadcrumb navigation from content.
+
+    Removes patterns like:
+    - "Codes / I-Codes / 2015 International Residential Code (IRC)"
+    - "Codes / I-Codes / 2015 International Building Code (IBC)"
+    - "Codes / I-Codes / 2015 International Fuel Gas Code (IFGC)"
 
     Returns:
         Tuple of (cleaned_content, count_removed)
     """
-    # Pattern matches the three-line prompt block
-    # Handles optional leading whitespace
-    pattern = r'\s*You are viewing a Historical version of this title\. Do you want to view the most recent version\?\s*\nYes\s*\nNo, Dismiss\s*\n?'
+    # Pattern matches ICC breadcrumb navigation
+    # Format: "Codes / I-Codes / 2015 International [Type] Code ([ABBR])"
+    # [Type] can be one or more words (e.g., "Fuel Gas", "Residential")
+    pattern = r'Codes\s*/\s*I-Codes\s*/\s*\d{4}\s+International\s+[A-Za-z\s]+Code\s*\([A-Z]+\)\s*\n?'
 
     # Count occurrences before removal
     count = len(re.findall(pattern, content))
@@ -30,6 +39,32 @@ def clean_historical_prompts(content: str) -> tuple[str, int]:
     cleaned = re.sub(pattern, '', content)
 
     return cleaned, count
+
+
+def clean_historical_prompts(content: str) -> tuple[str, int]:
+    """Remove historical version prompts and ICC breadcrumbs from content.
+
+    Returns:
+        Tuple of (cleaned_content, total_count_removed)
+    """
+    total_count = 0
+
+    # Pattern matches the three-line prompt block
+    # Handles optional leading whitespace
+    pattern = r'\s*You are viewing a Historical version of this title\. Do you want to view the most recent version\?\s*\nYes\s*\nNo, Dismiss\s*\n?'
+
+    # Count occurrences before removal
+    count = len(re.findall(pattern, content))
+    total_count += count
+
+    # Remove all occurrences
+    cleaned = re.sub(pattern, '', content)
+
+    # Also clean ICC breadcrumbs
+    cleaned, breadcrumb_count = clean_icc_breadcrumbs(cleaned)
+    total_count += breadcrumb_count
+
+    return cleaned, total_count
 
 
 def clean_file(filepath: Path) -> int:
