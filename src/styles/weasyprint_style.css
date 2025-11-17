@@ -108,6 +108,21 @@ p {
   padding-bottom: 5pt;
 }
 
+/* Amendment inline formatting - strikethrough and insertion */
+del {
+  text-decoration: line-through;
+  color: #990000;
+  background-color: #ffe0e0;
+  padding: 0 2pt;
+}
+
+ins {
+  text-decoration: underline;
+  color: #006600;
+  background-color: #e0ffe0;
+  padding: 0 2pt;
+}
+
 /* Base code markers */
 .base-code-marker {
   font-weight: bold;

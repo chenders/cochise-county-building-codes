@@ -73,6 +73,8 @@ def apply_amendments(doc_text):
         errors.append('#2 (R103.1) - not found')
 
     # Amendment #3: R105.2 - Work exempt from permit
+    # Amendment #4: R105.2.2.1 - Ordinary Repairs (NEW SUBSECTION)
+    # Note: Amendment #4 must be integrated into Amendment #3's replacement since #3 replaces the entire section
     old = 'R105.2'
     if old in amended:
         pattern = r'(R105\.2[^\n]*Work\s+[Ee]xempt[^\n]*\n\n)(.+?)(\n\nR105\.3|\n\n### R105\.3)'
@@ -80,6 +82,7 @@ def apply_amendments(doc_text):
         if match:
             old_content = match.group(2).strip()
             # This is a long replacement - using condensed version with key changes
+            # Including Amendment #4's R105.2.2.1 Ordinary Repairs subsection
             new_content = '''Building:
 1. One-story detached accessory structures, provided that the floor area does not exceed 200 square feet provided there are no utilities.
 2. Fences not over 7 feet (2134 mm) high. However, if any of the following applies an informational permit is required: Located on a corner lot and greater than 3 feet in height; and/or Located within a designated FEMA Flood Hazard Area; and/or Located within a designated wash; and/or in a platted subdivision.
@@ -91,40 +94,25 @@ def apply_amendments(doc_text):
 13. Replacing or adding soffit, gable, or roof ventilation.
 14. Replacing existing windows or doors with no structural changes.
 15. Replacing existing appliances or internal light fixtures.
-16. Replacing like for like or repairing existing furnace, air-conditioner, cooler, heat pump, or heater.'''
+16. Replacing like for like or repairing existing furnace, air-conditioner, cooler, heat pump, or heater.
+
+**[COCHISE COUNTY AMENDMENT #4 - NEW SUBSECTION]**
+
+**R105.2.2.1 Ordinary Repairs.** Ordinary repairs which involve only the replacement of component parts of existing work with similar parts or materials and don't exceed $1000.00 in valuation (materials and labor at market value), and do not change any structural, electrical, mechanical, plumbing or fire safety condition.
+
+a. A "component part" is a portion of an assembly and not a complete rework or replacement of the total assembly (e.g., an existing door or water heater replaced with a new unit and a repair or replacement of individual roof shingles but not an entire re-roof). Ordinary repairs need to abide by the limitations contained in Section R105.2.2 Repairs of this code.'''
             replacement = (f'{match.group(1)}**[COCHISE COUNTY AMENDMENT #3]**\n\n'
                           f'<del>{old_content[:500]}...</del>\n\n'
                           f'<ins>{new_content}</ins>{match.group(3)}')
             amended = amended[:match.start()] + replacement + amended[match.end():]
             applied.append('#3 (R105.2 - work exempt from permit)')
-        else:
-            errors.append('#3 (R105.2) - section boundary not found')
-    else:
-        errors.append('#3 (R105.2) - not found')
-
-    # Amendment #4: R105.2.2.1 - Ordinary Repairs (NEW SUBSECTION)
-    old = 'R105.2.2'
-    if old in amended:
-        # Find end of R105.2.2 to insert new subsection
-        pattern = r'(R105\.2\.2[^\n]*\n\n.+?)(\n\nR105\.3|\n\n### R105\.3)'
-        match = re.search(pattern, amended, re.DOTALL)
-        if match:
-            insertion = ('\n\n**[COCHISE COUNTY AMENDMENT #4 - NEW SUBSECTION]**\n\n'
-                        '<ins>**R105.2.2.1 Ordinary Repairs.** Ordinary repairs which involve only the replacement '
-                        'of component parts of existing work with similar parts or materials and don\'t exceed '
-                        '$1000.00 in valuation (materials and labor at market value), and do not change any '
-                        'structural, electrical, mechanical, plumbing or fire safety condition.\n\n'
-                        'a. A "component part" is a portion of an assembly and not a complete rework or replacement '
-                        'of the total assembly (e.g., an existing door or water heater replaced with a new unit '
-                        'and a repair or replacement of individual roof shingles but not an entire re-roof). '
-                        'Ordinary repairs need to abide by the limitations contained in Section R105.2.2 Repairs '
-                        'of this code.</ins>')
-            amended = amended[:match.end(1)] + insertion + amended[match.start(2):]
             applied.append('#4 (R105.2.2.1 - ordinary repairs - NEW)')
         else:
-            errors.append('#4 (R105.2.2.1) - insertion point not found')
+            errors.append('#3 (R105.2) - section boundary not found')
+            errors.append('#4 (R105.2.2.1) - depends on #3')
     else:
-        errors.append('#4 (R105.2.2) - section not found')
+        errors.append('#3 (R105.2) - not found')
+        errors.append('#4 (R105.2.2.1) - depends on #3')
 
     # Amendment #5: R108.3 - Building permit valuations
     old = 'R108.3'

@@ -7,6 +7,10 @@ import sys
 import os
 from playwright.async_api import async_playwright
 
+# Import the cleaning utility
+sys.path.insert(0, os.path.dirname(__file__))
+from clean_historical_prompts import clean_historical_prompts
+
 # All IRC 2015 chapters organized by Parts
 # Part I - Administrative
 # Part II - Definitions
@@ -122,6 +126,11 @@ async def extract_chapter(page, chapter):
 
             return document.body.innerText;
         }''')
+
+        # Clean web UI artifacts (historical version prompts)
+        content, prompts_removed = clean_historical_prompts(content)
+        if prompts_removed > 0:
+            print(f"  Cleaned {prompts_removed} historical version prompts")
 
         # Save chapter to individual file
         chapter_file = f"irc_chapters/chapter_{chapter['num']:02d}.txt"

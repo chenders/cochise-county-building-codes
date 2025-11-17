@@ -366,6 +366,11 @@ def convert_markdown_to_html(markdown_content: str, title: str) -> str:
     Returns:
         Complete HTML document
     """
+    import markdown as md
+
+    # Convert markdown to HTML, preserving raw HTML tags like <del> and <ins>
+    html_body = md.markdown(markdown_content, extensions=['extra', 'sane_lists', 'nl2br'])
+
     return f'''<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -407,6 +412,6 @@ def convert_markdown_to_html(markdown_content: str, title: str) -> str:
     </style>
 </head>
 <body>
-{markdown_content}
+{html_body}
 </body>
 </html>'''
