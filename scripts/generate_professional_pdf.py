@@ -20,9 +20,9 @@ import tempfile
 # Standardized naming: Cochise_County_{CODE}_2015.{ext}
 CODE_CONFIGS = {
     'IBC': {
-        'input_md': 'output/Cochise_County_IBC_2015.md',
-        'output_html': 'output/Cochise_County_IBC_2015.html',
-        'output_pdf': 'output/Cochise_County_IBC_2015.pdf',
+        'input_md': 'output/Cochise_County_IBC_2015_Amended_Complete.md',
+        'output_html': 'output/Cochise_County_IBC_2015_Professional.html',
+        'output_pdf': 'output/Cochise_County_IBC_2015_Professional.pdf',
         'title': 'Cochise County Building Code',
         'subtitle': '2015 International Building Code with Local Amendments',
         'header_left': 'COCHISE COUNTY BUILDING CODE',
@@ -30,9 +30,9 @@ CODE_CONFIGS = {
         'footer_left': '2015 IBC with Local Amendments',
     },
     'IRC': {
-        'input_md': 'output/Cochise_County_IRC_2015.md',
-        'output_html': 'output/Cochise_County_IRC_2015.html',
-        'output_pdf': 'output/Cochise_County_IRC_2015.pdf',
+        'input_md': 'output/Cochise_County_IRC_2015_Amended_Complete.md',
+        'output_html': 'output/Cochise_County_IRC_2015_Professional.html',
+        'output_pdf': 'output/Cochise_County_IRC_2015_Professional.pdf',
         'title': 'Cochise County Residential Code',
         'subtitle': '2015 International Residential Code with Local Amendments',
         'header_left': 'COCHISE COUNTY RESIDENTIAL CODE',
