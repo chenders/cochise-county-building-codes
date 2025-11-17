@@ -1,0 +1,2 @@
+- Use poetry, not pip
+- Use playwright when needed to download content that uses javascript

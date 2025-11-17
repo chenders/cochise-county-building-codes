@@ -367,6 +367,19 @@
       },
       {
         "code": "IRC",
+        "amendment_number": "4",
+        "operation": "insert_subsection",
+        "target_section": "R105.2.2.1",
+        "target_title": "Ordinary Repairs",
+        "new_text": "Ordinary repairs which involve only the replacement of component parts of existing work with similar parts or materials and don't exceed $1000.00 in valuation (materials and labor at market value), and do not change any structural, electrical, mechanical, plumbing or fire safety condition.\na. A \"component part\" is a portion of an assembly and not a complete rework or replacement of the total assembly (e.g., an existing door or water heater replaced with a new unit and a repair or replacement of individual roof shingles but not an entire re-roof). Ordinary repairs need to abide by the limitations contained in Section R105.2.2 Repairs of this code.",
+        "old_text": null,
+        "page": 4,
+        "original_instruction": "4. Add new Section R105.2.2.1, Ordinary Repairs: Ordinary repairs which involve only the replacement of component parts of existing work with similar parts or materials and don't exceed $1000.00 in valuation (materials and labor at market value), and do not change any structural, electrical, mechanical, plumbing or fire safety condition.\na. A \"component part\" is a portion of an assembly and not a complete rework or replacement of the total assembly (e.g., an existing door or water heater replaced with a new unit and a repair or replacement of individual roof shingles but not an entire re-roof). Ordinary repairs need to abide by the limitations contained in Section R105.2.2 Repairs of this code.",
+        "confidence": 0.95,
+        "notes": []
+      },
+      {
+        "code": "IRC",
         "amendment_number": "5",
         "operation": "replace",
         "target_section": "R108.3",
