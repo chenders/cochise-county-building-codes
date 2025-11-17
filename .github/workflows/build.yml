@@ -1,0 +1,192 @@
+name: Build Documents
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/**'
+      - 'data/**'
+      - 'src/**'
+      - 'Makefile'
+  workflow_dispatch:
+    inputs:
+      generate_pdf:
+        description: 'Generate PDF files'
+        required: false
+        default: false
+        type: boolean
+
+jobs:
+  build-html:
+    name: Build HTML Documents
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install Poetry
+        uses: snok/install-poetry@v1
+        with:
+          version: 1.7.1
+          virtualenvs-create: true
+          virtualenvs-in-project: true
+
+      - name: Cache Poetry dependencies
+        uses: actions/cache@v4
+        with:
+          path: .venv
+          key: venv-${{ runner.os }}-${{ hashFiles('**/pyproject.toml') }}
+
+      - name: Install dependencies
+        run: poetry install --no-interaction
+
+      - name: Install Pandoc
+        run: sudo apt-get update && sudo apt-get install -y pandoc
+
+      - name: Create output directory
+        run: mkdir -p output
+
+      - name: Process IRC document
+        run: |
+          if [ -f "output/Cochise_County_IRC_2015_Amended_Complete.md" ]; then
+            echo "Processing IRC markdown..."
+            poetry run python scripts/clean_historical_prompts.py output/Cochise_County_IRC_2015_Amended_Complete.md
+            poetry run python scripts/add_section_links.py output/Cochise_County_IRC_2015_Amended_Complete.md
+            echo "✓ IRC document processed"
+          else
+            echo "⚠ IRC markdown not found, skipping"
+          fi
+
+      - name: Process IBC document
+        run: |
+          if [ -f "output/Cochise_County_IBC_2015_Amended_Complete.md" ]; then
+            echo "Processing IBC markdown..."
+            poetry run python scripts/clean_historical_prompts.py output/Cochise_County_IBC_2015_Amended_Complete.md
+            poetry run python scripts/add_section_links.py output/Cochise_County_IBC_2015_Amended_Complete.md
+            echo "✓ IBC document processed"
+          else
+            echo "⚠ IBC markdown not found, skipping"
+          fi
+
+      - name: Generate HTML (if markdown exists)
+        run: |
+          for md_file in output/*.md; do
+            if [ -f "$md_file" ]; then
+              html_file="${md_file%.md}.html"
+              echo "Converting $md_file to HTML..."
+              pandoc "$md_file" \
+                -o "$html_file" \
+                --standalone \
+                --toc \
+                --toc-depth=3 \
+                --metadata title="Cochise County Building Code"
+              echo "✓ Generated $html_file"
+            fi
+          done
+
+      - name: Upload HTML artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: html-documents
+          path: output/*.html
+          if-no-files-found: warn
+
+  build-pdf:
+    name: Build PDF Documents
+    runs-on: ubuntu-latest
+    if: ${{ github.event.inputs.generate_pdf == 'true' || github.event_name == 'push' }}
+    needs: build-html
+
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install system dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y \
+            pandoc \
+            libpango-1.0-0 \
+            libpangoft2-1.0-0 \
+            libharfbuzz-subset0
+
+      - name: Install Poetry
+        uses: snok/install-poetry@v1
+        with:
+          version: 1.7.1
+          virtualenvs-create: true
+          virtualenvs-in-project: true
+
+      - name: Install dependencies
+        run: |
+          poetry install --no-interaction
+          pip install weasyprint
+
+      - name: Create output directory
+        run: mkdir -p output
+
+      - name: Download HTML artifacts
+        uses: actions/download-artifact@v4
+        with:
+          name: html-documents
+          path: output/
+
+      - name: Generate PDFs from HTML
+        run: |
+          for html_file in output/*.html; do
+            if [ -f "$html_file" ]; then
+              pdf_file="${html_file%.html}.pdf"
+              echo "Converting $html_file to PDF..."
+              weasyprint "$html_file" "$pdf_file" --presentational-hints || echo "⚠ Failed to generate $pdf_file"
+              if [ -f "$pdf_file" ]; then
+                size=$(ls -lh "$pdf_file" | awk '{print $5}')
+                echo "✓ Generated $pdf_file ($size)"
+              fi
+            fi
+          done
+
+      - name: Upload PDF artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: pdf-documents
+          path: output/*.pdf
+          if-no-files-found: warn
+
+  validate-output:
+    name: Validate Generated Files
+    runs-on: ubuntu-latest
+    needs: [build-html]
+
+    steps:
+      - name: Download HTML artifacts
+        uses: actions/download-artifact@v4
+        with:
+          name: html-documents
+          path: output/
+        continue-on-error: true
+
+      - name: Validate HTML files
+        run: |
+          if ls output/*.html 1> /dev/null 2>&1; then
+            for html_file in output/*.html; do
+              size=$(stat -c%s "$html_file" 2>/dev/null || stat -f%z "$html_file")
+              if [ "$size" -gt 1000 ]; then
+                echo "✓ $html_file is valid ($size bytes)"
+              else
+                echo "⚠ $html_file may be too small ($size bytes)"
+              fi
+            done
+          else
+            echo "No HTML files to validate"
+          fi

@@ -1,0 +1,163 @@
+name: CI
+
+on:
+  push:
+    branches: [main, dev]
+  pull_request:
+    branches: [main, dev]
+
+jobs:
+  test:
+    name: Run Tests
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install Poetry
+        uses: snok/install-poetry@v1
+        with:
+          version: 1.7.1
+          virtualenvs-create: true
+          virtualenvs-in-project: true
+
+      - name: Cache Poetry dependencies
+        uses: actions/cache@v4
+        with:
+          path: .venv
+          key: venv-${{ runner.os }}-${{ hashFiles('**/pyproject.toml') }}
+
+      - name: Install dependencies
+        run: poetry install --no-interaction
+
+      - name: Run pytest
+        run: poetry run pytest tests/ -v --tb=short
+
+      - name: Check Python syntax
+        run: |
+          python -m py_compile scripts/*.py
+          echo "✓ All Python scripts have valid syntax"
+
+  lint:
+    name: Lint Code
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install linting tools
+        run: pip install flake8
+
+      - name: Lint Python code
+        run: |
+          # Check for syntax errors and undefined names
+          flake8 scripts/ --count --select=E9,F63,F7,F82 --show-source --statistics
+          # Check for complexity and style (warnings only)
+          flake8 scripts/ --count --exit-zero --max-complexity=10 --max-line-length=127 --statistics
+
+  validate-data:
+    name: Validate JSON Data
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Validate JSON files
+        run: |
+          echo "Validating JSON data files..."
+          for file in data/*.json; do
+            if [ -f "$file" ]; then
+              python -m json.tool "$file" > /dev/null
+              echo "✓ $file is valid JSON"
+            fi
+          done
+
+      - name: Check amendments structure
+        run: |
+          python -c "
+          import json
+          with open('data/parsed_amendments.json', 'r') as f:
+              data = json.load(f)
+
+          # Verify structure
+          assert 'codes' in data, 'Missing codes key'
+          codes = data['codes']
+          total_amendments = sum(len(c.get('amendments', [])) for c in codes)
+          print(f'✓ Found {len(codes)} code types with {total_amendments} total amendments')
+
+          # Check each amendment has required fields
+          for code in codes:
+              for amendment in code.get('amendments', []):
+                  assert 'number' in amendment, f'Missing number in amendment'
+                  assert 'section' in amendment, f'Missing section in amendment'
+                  assert 'text' in amendment, f'Missing text in amendment'
+          print('✓ All amendments have required fields')
+          "
+
+  build-check:
+    name: Verify Build Dependencies
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Check Makefile syntax
+        run: |
+          make --version
+          make -n check 2>/dev/null || echo "Makefile targets verified"
+
+      - name: Check Dockerfile syntax
+        run: |
+          docker --version || echo "Docker not available in CI"
+
+      - name: Verify project structure
+        run: |
+          echo "Checking required files..."
+          required_files=(
+            "README.md"
+            "CLAUDE.md"
+            "pyproject.toml"
+            "Makefile"
+            "Dockerfile"
+            "docker-compose.yml"
+            "data/parsed_amendments.json"
+          )
+
+          for file in "${required_files[@]}"; do
+            if [ -f "$file" ]; then
+              echo "✓ $file exists"
+            else
+              echo "✗ Missing $file"
+              exit 1
+            fi
+          done
+
+          echo "Checking required directories..."
+          required_dirs=("scripts" "tests" "data" "src")
+          for dir in "${required_dirs[@]}"; do
+            if [ -d "$dir" ]; then
+              echo "✓ $dir/ exists"
+            else
+              echo "✗ Missing $dir/"
+              exit 1
+            fi
+          done

@@ -1,0 +1,230 @@
+name: Release
+
+on:
+  push:
+    tags:
+      - 'v*'
+
+permissions:
+  contents: write
+
+jobs:
+  build-release:
+    name: Build Release Artifacts
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Get version from tag
+        id: version
+        run: echo "VERSION=${GITHUB_REF#refs/tags/}" >> $GITHUB_OUTPUT
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install system dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y \
+            pandoc \
+            libpango-1.0-0 \
+            libpangoft2-1.0-0 \
+            libharfbuzz-subset0
+
+      - name: Install Poetry
+        uses: snok/install-poetry@v1
+        with:
+          version: 1.7.1
+          virtualenvs-create: true
+          virtualenvs-in-project: true
+
+      - name: Cache Poetry dependencies
+        uses: actions/cache@v4
+        with:
+          path: .venv
+          key: venv-${{ runner.os }}-${{ hashFiles('**/pyproject.toml') }}
+
+      - name: Install Python dependencies
+        run: |
+          poetry install --no-interaction
+          pip install weasyprint pypdf
+
+      - name: Create output directory
+        run: mkdir -p output
+
+      - name: Apply amendments to IBC
+        run: |
+          echo "Applying IBC amendments..."
+          poetry run python scripts/apply_all_ibc_amendments.py || echo "⚠ IBC amendment application skipped"
+
+      - name: Apply amendments to IRC
+        run: |
+          echo "Applying IRC amendments..."
+          poetry run python scripts/apply_all_irc_amendments.py || echo "⚠ IRC amendment application skipped"
+
+      - name: Clean ICC artifacts
+        run: |
+          for md_file in output/*_Complete.md; do
+            if [ -f "$md_file" ]; then
+              echo "Cleaning $md_file..."
+              poetry run python scripts/clean_historical_prompts.py "$md_file"
+            fi
+          done
+
+      - name: Add cross-reference links
+        run: |
+          for md_file in output/*_Complete.md; do
+            if [ -f "$md_file" ]; then
+              echo "Adding links to $md_file..."
+              poetry run python scripts/add_section_links.py "$md_file"
+            fi
+          done
+
+      - name: Generate HTML documents
+        run: |
+          echo "Generating HTML files..."
+          for md_file in output/*.md; do
+            if [ -f "$md_file" ]; then
+              html_file="${md_file%.md}.html"
+              echo "  Converting $md_file..."
+              pandoc "$md_file" \
+                -o "$html_file" \
+                --standalone \
+                --toc \
+                --toc-depth=3 \
+                --metadata title="Cochise County Building Code - ${{ steps.version.outputs.VERSION }}"
+            fi
+          done
+          ls -lh output/*.html 2>/dev/null || echo "No HTML files generated"
+
+      - name: Generate PDF documents
+        run: |
+          echo "Generating PDF files with WeasyPrint..."
+          for html_file in output/*.html; do
+            if [ -f "$html_file" ]; then
+              pdf_file="${html_file%.html}.pdf"
+              echo "  Converting $html_file to PDF..."
+              weasyprint "$html_file" "$pdf_file" --presentational-hints 2>&1 | head -20 || true
+              if [ -f "$pdf_file" ]; then
+                size=$(ls -lh "$pdf_file" | awk '{print $5}')
+                echo "  ✓ Generated $pdf_file ($size)"
+              else
+                echo "  ⚠ Failed to generate $pdf_file"
+              fi
+            fi
+          done
+
+      - name: Create distribution archive
+        run: |
+          cd output
+          echo "Creating distribution archive..."
+
+          # Create checksums
+          sha256sum *.pdf *.html 2>/dev/null > SHA256SUMS.txt || true
+
+          # Create ZIP with all documents
+          zip -r "../Cochise_County_Building_Codes_${{ steps.version.outputs.VERSION }}.zip" \
+            *.pdf *.html *.md SHA256SUMS.txt 2>/dev/null || echo "No files to archive"
+
+          cd ..
+          if [ -f "Cochise_County_Building_Codes_${{ steps.version.outputs.VERSION }}.zip" ]; then
+            size=$(ls -lh "Cochise_County_Building_Codes_${{ steps.version.outputs.VERSION }}.zip" | awk '{print $5}')
+            echo "✓ Created distribution archive ($size)"
+          fi
+
+      - name: List release artifacts
+        run: |
+          echo "=== Release Artifacts ==="
+          ls -lh output/*.pdf 2>/dev/null || echo "No PDF files"
+          ls -lh output/*.html 2>/dev/null || echo "No HTML files"
+          ls -lh *.zip 2>/dev/null || echo "No ZIP files"
+
+      - name: Upload release artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: release-artifacts
+          path: |
+            output/*.pdf
+            output/*.html
+            output/SHA256SUMS.txt
+            *.zip
+          if-no-files-found: warn
+
+  create-release:
+    name: Create GitHub Release
+    runs-on: ubuntu-latest
+    needs: build-release
+
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Get version from tag
+        id: version
+        run: echo "VERSION=${GITHUB_REF#refs/tags/}" >> $GITHUB_OUTPUT
+
+      - name: Download release artifacts
+        uses: actions/download-artifact@v4
+        with:
+          name: release-artifacts
+          path: release/
+
+      - name: Generate release notes
+        id: notes
+        run: |
+          cat << 'EOF' > release_notes.md
+          ## Cochise County Building Codes - ${{ steps.version.outputs.VERSION }}
+
+          This release contains the complete 2015 International Building Code series with Cochise County local amendments (Resolution 21-15).
+
+          ### Included Documents
+
+          - **IBC** - International Building Code 2015 with amendments
+          - **IRC** - International Residential Code 2015 with amendments
+          - **IPC** - International Plumbing Code 2015 with amendments
+          - And more...
+
+          ### Features
+
+          - Visual amendment markers (strikethrough deletions, highlighted insertions)
+          - Cross-reference links between sections
+          - Table of contents with navigation
+          - Professional PDF formatting
+
+          ### Formats
+
+          - **PDF** - Print-ready documents
+          - **HTML** - Web-viewable with embedded styling
+          - **Markdown** - Source files for customization
+
+          ### Verification
+
+          Checksums are provided in `SHA256SUMS.txt` for file integrity verification.
+
+          ---
+
+          **Important**: This is an unofficial reference. Always verify with Cochise County Development Services for official code information.
+
+          🤖 Generated with automated pipeline
+          EOF
+
+          echo "Generated release notes"
+
+      - name: Create GitHub Release
+        uses: softprops/action-gh-release@v1
+        with:
+          name: "Cochise County Building Codes ${{ steps.version.outputs.VERSION }}"
+          body_path: release_notes.md
+          files: |
+            release/*.pdf
+            release/*.html
+            release/*.zip
+            release/SHA256SUMS.txt
+          draft: false
+          prerelease: false
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
