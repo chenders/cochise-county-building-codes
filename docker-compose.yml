@@ -1,7 +1,7 @@
 version: '3.8'
 
 services:
-  # Lightweight WeasyPrint-only build (recommended, faster)
+  # WeasyPrint build (recommended, fast and lightweight)
   build-weasyprint:
     build:
       context: .
@@ -9,15 +9,6 @@ services:
     volumes:
       - ./:/workspace
     command: make weasyprint
-
-  # Full build with XeLaTeX support (larger image, slower)
-  build-full:
-    build:
-      context: .
-      target: builder-full
-    volumes:
-      - ./:/workspace
-    command: make everything
 
   # Build HTML version
   build-html:
@@ -36,3 +27,12 @@ services:
     volumes:
       - ./:/workspace
     command: make quick-ref
+
+  # Process IRC and IBC codes
+  build-codes:
+    build:
+      context: .
+      target: builder-weasyprint
+    volumes:
+      - ./:/workspace
+    command: make codes-process

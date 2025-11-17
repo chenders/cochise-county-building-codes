@@ -1,7 +1,5 @@
-# Generated outputs (keep output directory structure)
-output/*.pdf
-output/*.html
-output/*.zip
+# Generated outputs (entire directory is generated artifacts)
+output/
 
 # Old location outputs (if any remain)
 *.pdf
