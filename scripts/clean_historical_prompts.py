@@ -41,8 +41,109 @@ def clean_icc_breadcrumbs(content: str) -> tuple[str, int]:
     return cleaned, count
 
 
+def clean_chapter_headers(content: str) -> tuple[str, int]:
+    """Remove redundant chapter header blocks that appear after separator lines.
+
+    After extracting from ICC, we get duplicate info like:
+    ## CHAPTER 1
+    ### SCOPE AND ADMINISTRATION
+    ================================================================================
+    Chapter 2 DefinitionsSECTION R201    <-- REMOVE THIS LINE (concatenated)
+    GENERAL                               <-- REMOVE
+    R201.1 Scope.                         <-- KEEP (actual content starts here)
+
+    This function removes the concatenated chapter header lines.
+
+    Returns:
+        Tuple of (cleaned_content, count_fixed)
+    """
+    count = 0
+
+    # Remove concatenated chapter header lines
+    # Pattern: "Chapter X TitleSECTION XXX\nGENERAL/CRITERIA/etc\n"
+    # Examples:
+    #   "Chapter 2 DefinitionsSECTION R201\nGENERAL\n\n"
+    #   "Chapter 24 Fuel GasSECTION G2401 (101)\n"
+    #   "Chapter 25 Plumbing AdministrationSECTION P2501\n"
+    pattern = (
+        r'^Chapter\s+\d+\s+.+?SECTION\s+[GREMPT]?\d+(?:\s*\(\d+\))?\s*\n'  # Concatenated line (non-greedy to stop at SECTION)
+        r'(?:[A-Z][A-Z\s\-]+\n)?'  # Optional category line (GENERAL, DESIGN CRITERIA, etc.)
+        r'(?:ES\s*\n)?'  # Optional "ES" line (appears in some chapters)
+        r'\n?'  # Optional blank line
+    )
+
+    matches = re.findall(pattern, content, re.MULTILINE)
+    count += len(matches)
+
+    # Remove the redundant lines entirely
+    content = re.sub(pattern, '', content, flags=re.MULTILINE)
+
+    return content, count
+
+
+def clean_insights_blocks(content: str) -> tuple[str, int]:
+    """Remove ICC Digital Codes 'INSIGHTS' advertisement lines.
+
+    These are promotional links to paid features like 'Code Change Details'.
+    Examples: "INSIGHTS" or "INSIGHTS (1)" appearing on their own lines.
+    Note: Lines may have leading whitespace like " INSIGHTS (1)".
+
+    Returns:
+        Tuple of (cleaned_content, count_removed)
+    """
+    # Pattern matches "INSIGHTS" with optional space and "(N)" on its own line
+    # The actual format is " INSIGHTS (1)" with leading space and space before parenthesis
+    # Also removes surrounding blank lines to avoid double spacing
+    pattern = r'\n+^\s*INSIGHTS\s*(?:\(\d+\))?\s*$\n+'
+
+    count = len(re.findall(pattern, content, re.MULTILINE))
+    cleaned = re.sub(pattern, '\n\n', content, flags=re.MULTILINE)
+
+    return cleaned, count
+
+
+def clean_concatenated_section_headers(content: str) -> tuple[str, int]:
+    """Remove concatenated section headers like 'SECTIONR102 APPLICABILITY R102.1 General.'
+
+    These appear when section labels are merged with subsection content.
+    We want to keep only the subsection part (e.g., 'R102.1 General.').
+
+    Returns:
+        Tuple of (cleaned_content, count_removed)
+    """
+    # Pattern: SECTIONRXXX TITLE RXXX.X Content
+    # This matches lines like "SECTIONR102 APPLICABILITY R102.1 General."
+    # and extracts just "R102.1 General."
+    pattern = r'^SECTION[REM]?\d+\s+[A-Z][A-Z\s]+\s+([REM]\d+\.\d+)'
+
+    count = len(re.findall(pattern, content, re.MULTILINE))
+
+    # Replace with just the section number part
+    cleaned = re.sub(pattern, r'\1', content, flags=re.MULTILINE)
+
+    return cleaned, count
+
+
+def clean_es_markers(content: str) -> tuple[str, int]:
+    """Remove 'ES' markers from ICC Digital Codes interface.
+
+    These appear to be navigation/edit markers from the web interface.
+    They appear as standalone "ES" on their own line.
+
+    Returns:
+        Tuple of (cleaned_content, count_removed)
+    """
+    # Pattern matches "ES" on its own line, with surrounding blank lines
+    pattern = r'\n^ES\s*$\n'
+
+    count = len(re.findall(pattern, content, re.MULTILINE))
+    cleaned = re.sub(pattern, '\n', content, flags=re.MULTILINE)
+
+    return cleaned, count
+
+
 def clean_historical_prompts(content: str) -> tuple[str, int]:
-    """Remove historical version prompts and ICC breadcrumbs from content.
+    """Remove historical version prompts, ICC breadcrumbs, and other artifacts from content.
 
     Returns:
         Tuple of (cleaned_content, total_count_removed)
@@ -63,6 +164,22 @@ def clean_historical_prompts(content: str) -> tuple[str, int]:
     # Also clean ICC breadcrumbs
     cleaned, breadcrumb_count = clean_icc_breadcrumbs(cleaned)
     total_count += breadcrumb_count
+
+    # Clean redundant chapter headers (concatenated lines)
+    cleaned, chapter_count = clean_chapter_headers(cleaned)
+    total_count += chapter_count
+
+    # Clean INSIGHTS advertisement blocks
+    cleaned, insights_count = clean_insights_blocks(cleaned)
+    total_count += insights_count
+
+    # Clean concatenated section headers
+    cleaned, section_count = clean_concatenated_section_headers(cleaned)
+    total_count += section_count
+
+    # Clean ES markers (navigation artifacts)
+    cleaned, es_count = clean_es_markers(cleaned)
+    total_count += es_count
 
     return cleaned, total_count
 

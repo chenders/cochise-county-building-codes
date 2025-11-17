@@ -54,7 +54,7 @@ amendments using professional formatting standards:
 
 ## Reading Markers
 
-- **[BASE CODE]** = Text from 2015 IBC
+- = Text from 2015 IBC
 - **Shaded boxes** = Cochise County local amendments
 - **Margin lines** = Quick visual indication of amendments
 
@@ -68,7 +68,7 @@ When amendments conflict with base code, **the amendment prevails**.
 
 | Symbol | Meaning |
 |--------|---------|
-| **[BASE CODE]** | Text from 2015 International Building Code |
+| | Text from 2015 International Building Code |
 | **Shaded Box** | Cochise County local amendment |
 | **Margin Line** | Amendment indicator |
 | **[A]** | Administrative provision |
@@ -89,188 +89,7 @@ Amendments are clearly marked with:
 3. Bold headers indicating amendment source
 4. Section references showing what is modified
 
-# COCHISE COUNTY, ARIZONA
-
-**
-[COCHISE COUNTY AMENDMENT]**
-
-## 2015 International Building Code (IBC)
-## with Cochise County Local Amendments
-
 ---
-
-**Effective Date:** August 26, 2021 (Resolution 21-15)
-
-**Jurisdiction:** Unincorporated areas of Cochise County, Arizona
-
-**Document Created:** November 14, 2025
-
-**Created For:** Personal reference use only
-
----
-
-##  IMPORTANT DISCLAIMERS
-
-### Official Authority
-
-**This is an UNOFFICIAL reference document created for personal use only.**
-
-In case of any discrepancy between this document and official hard copies maintained by
-Cochise County Development Services, the official hard copies shall govern.
-
-### Copyright Notice
-
-- **Base Code:** The 2015 International Building Code is © International Code Council, Inc.
-  Content extracted from ICC Digital Codes free viewer for personal reference only.
-
-- **Local Amendments:** Cochise County amendments are public domain as government documents.
-
-- **Fair Use:** This compilation is created under fair use for personal, non-commercial reference.
-
-### Verification Required
-
-Always verify current code adoptions before beginning any project:
-
-**Cochise County Development Services**
-- Address: 1415 Melody Lane, Building F, Bisbee, AZ 85603
-- Phone: (520) 432-9300
-- Email: developmentservices@cochise.az.gov
-- Website: www.cochise.az.gov/211/Building-Safety
-
-### Professional Advice
-
-For complex projects, engage licensed professionals (architects, engineers, contractors)
-to ensure code compliance. Building Officials serve as final authority on code interpretation.
-
-### Updates
-
-Building codes are updated periodically. This document reflects codes as adopted in
-August 2021. County officials have indicated discussions about updating to 2024 standards.
-
----
-
-## HOW TO USE THIS DOCUMENT
-
-### Document Organization
-
-This document combines the 2015 International Building Code with Cochise County local
-amendments using inline integration:
-
-1. **Base code chapters** appear first with their original text
-2. **County amendments** appear at the end of each relevant chapter
-3. **Cross-references** help locate related provisions
-
-### Reading Markers
-
-- **[BASE CODE]** = Text from 2015 IBC
-- **
-[COCHISE COUNTY AMENDMENT]** = Local modifications
-
-### Precedence Rules
-
-When amendments conflict with base code, **the amendment prevails**.
-
----
-
-## TABLE OF CONTENTS
-
-1. Cover Page and Disclaimers
-2. Cochise County Code Summary
-3. Climatic and Geographic Design Criteria
-4. 2015 IBC Chapters 1-35 with Amendments
-5. Cross-Reference Index (following main content)
-
----
-
-## 2015 International Building Code (IBC)
-## with Cochise County Local Amendments
-
----
-
-**Effective Date:** August 26, 2021 (Resolution 21-15)
-
-**Jurisdiction:** Unincorporated areas of Cochise County, Arizona
-
-**Document Created:** November 14, 2025
-
-**Created For:** Personal reference use only
-
----
-
-##  IMPORTANT DISCLAIMERS
-
-### Official Authority
-
-**This is an UNOFFICIAL reference document created for personal use only.**
-
-In case of any discrepancy between this document and official hard copies maintained by
-Cochise County Development Services, the official hard copies shall govern.
-
-### Copyright Notice
-
-- **Base Code:** The 2015 International Building Code is © International Code Council, Inc.
-  Content extracted from ICC Digital Codes free viewer for personal reference only.
-
-- **Local Amendments:** Cochise County amendments are public domain as government documents.
-
-- **Fair Use:** This compilation is created under fair use for personal, non-commercial reference.
-
-### Verification Required
-
-Always verify current code adoptions before beginning any project:
-
-**Cochise County Development Services**
-- Address: 1415 Melody Lane, Building F, Bisbee, AZ 85603
-- Phone: (520) 432-9300
-- Email: developmentservices@cochise.az.gov
-- Website: www.cochise.az.gov/211/Building-Safety
-
-### Professional Advice
-
-For complex projects, engage licensed professionals (architects, engineers, contractors)
-to ensure code compliance. Building Officials serve as final authority on code interpretation.
-
-### Updates
-
-Building codes are updated periodically. This document reflects codes as adopted in
-August 2021. County officials have indicated discussions about updating to 2024 standards.
-
----
-
-## HOW TO USE THIS DOCUMENT
-
-### Document Organization
-
-This document combines the 2015 International Building Code with Cochise County local
-amendments using inline integration:
-
-1. **Base code chapters** appear first with their original text
-2. **County amendments** appear at the end of each relevant chapter
-3. **Cross-references** help locate related provisions
-
-### Reading Markers
-
-- **[BASE CODE]** = Text from 2015 IBC
-- **
-[COCHISE COUNTY AMENDMENT]** = Local modifications
-
-### Precedence Rules
-
-When amendments conflict with base code, **the amendment prevails**.
-
----
-
-## TABLE OF CONTENTS
-
-1. Cover Page and Disclaimers
-2. Cochise County Code Summary
-3. Climatic and Geographic Design Criteria
-4. 2015 IBC Chapters 1-35 with Amendments
-5. Cross-Reference Index (following main content)
-
----
-
-```
 
 # COCHISE COUNTY CODE SUMMARY
 
@@ -410,9 +229,7 @@ local amendments covering all adopted codes.
 
 ---
 
-# [BASE CODE]
-
-CHAPTER 1
+# CHAPTER 1
 SCOPE AND ADMINISTRATION
 ================================================================================
 
@@ -1138,9 +955,7 @@ Where the structure or equipment determined to be unsafe by the building officia
 
  INSIGHTS (1)
 
-# [BASE CODE]
-
-CHAPTER 2
+# CHAPTER 2
 DEFINITIONS
 ================================================================================
 
@@ -2869,9 +2684,7 @@ YARD. An open space, other than a court, unobstructed from the ground to the sky
 
  INSIGHTS (3)
 
-# [BASE CODE]
-
-CHAPTER 3
+# CHAPTER 3
 USE AND OCCUPANCY CLASSIFICATION
 ================================================================================
 
@@ -4515,9 +4328,7 @@ Towers
 
  INSIGHTS (1)
 
-# [BASE CODE]
-
-CHAPTER 4
+# CHAPTER 4
 SPECIAL DETAILED REQUIREMENTS BASED ON USE AND OCCUPANCY
 ================================================================================
 
@@ -8349,9 +8160,7 @@ Exception: Buffing operations are not required to be separated where all of the 
 
 3.	The collecting system shall discharge the rubber particles to an approved outdoor noncombustible or fire-resistant container, which is emptied at frequent intervals to prevent overflow.
 
-# [BASE CODE]
-
-CHAPTER 5
+# CHAPTER 5
 GENERAL BUILDING HEIGHTS AND AREAS
 ================================================================================
 
@@ -9462,9 +9271,7 @@ Exception: The building below the horizontal assembly shall be permitted to be o
 
 Where two or more buildings are provided above the horizontal assembly separating a Group S-2 parking garage or building below from the buildings above in accordance with the special provisions in Section 510.2, 510.3 or 510.8, the buildings above the horizontal assembly shall be regarded as separate and distinct buildings from each other and shall comply with all other provisions of this code as applicable to each separate and distinct building.
 
-# [BASE CODE]
-
-CHAPTER 6
+# CHAPTER 6
 TYPES OF CONSTRUCTION
 ================================================================================
 
@@ -9841,9 +9648,7 @@ The use of combustible piping materials shall be permitted where installed in ac
 
 The use of electrical wiring methods with combustible insulation, tubing, raceways and related components shall be permitted where installed in accordance with the limitations of this code.
 
-# [BASE CODE]
-
-CHAPTER 7
+# CHAPTER 7
 FIRE AND SMOKE PROTECTION FEATURES
 ================================================================================
 
@@ -16476,9 +16281,7 @@ Table 722.6.2(5) indicates the time increments to be added to the fire resistanc
 
 Fastening of wood frame assemblies and the fastening of membranes to the wood framing members shall be done in accordance with Chapter 23.
 
-# [BASE CODE]
-
-CHAPTER 8
+# CHAPTER 8
 INTERIOR FINISHES
 ================================================================================
 
@@ -16921,9 +16724,7 @@ Suspended acoustical ceiling systems shall be installed in accordance with the p
 
 Acoustical ceiling systems that are part of fire-resistance-rated construction shall be installed in the same manner used in the assembly tested and shall comply with the provisions of Chapter 7.
 
-# [BASE CODE]
-
-CHAPTER 9
+# CHAPTER 9
 FIRE PROTECTION SYSTEMS
 ================================================================================
 
@@ -20469,9 +20270,7 @@ EMERGENCY RESPONDER RADIO COVERAGE
 
 Emergency responder radio coverage shall be provided in all new buildings in accordance with Section 510 of the International Fire Code.
 
-# [BASE CODE]
-
-CHAPTER 10
+# CHAPTER 10
 MEANS OF EGRESS
 ================================================================================
 
@@ -24189,9 +23988,7 @@ The minimum horizontal area of the window well shall be 9 square feet (0.84 m2),
 
 Window wells with a vertical depth of more than 44 inches (1118 mm) shall be equipped with an approved permanently affixed ladder or steps. Ladders or rungs shall have an inside width of at least 12 inches (305 mm), shall project at least 3 inches (76 mm) from the wall and shall be spaced not more than 18 inches (457 mm) on center (o.c.) vertically for the full height of the window well. The ladder or steps shall not encroach into the required dimensions of the window well by more than 6 inches (152 mm). The ladder or steps shall not be obstructed by the emergency escape and rescue opening. Ladders or steps required by this section are exempt from the stairway requirements of Section 1011.
 
-# [BASE CODE]
-
-CHAPTER 11
+# CHAPTER 11
 ACCESSIBILITY
 ================================================================================
 
@@ -25714,9 +25511,7 @@ Where provided in buildings that are designated as emergency shelters, variable 
 
 Exception: Where equivalent information is provided in an audible manner, variable message signs are not required to comply with ICC A117.1.
 
-# [BASE CODE]
-
-CHAPTER 12
+# CHAPTER 12
 INTERIOR ENVIRONMENT
 ================================================================================
 
@@ -26146,9 +25941,7 @@ Exceptions:
 
 2.	Toilet rooms located in child day care facilities and containing two or more urinals shall be permitted to have one urinal without partitions.
 
-# [BASE CODE]
-
-CHAPTER 13
+# CHAPTER 13
 ENERGY EFFICIENCY
 ================================================================================
 
@@ -26166,9 +25959,7 @@ This chapter governs the design and construction of buildings for energy efficie
 
 Buildings shall be designed and constructed in accordance with the International Energy Conservation Code.
 
-# [BASE CODE]
-
-CHAPTER 14
+# CHAPTER 14
 EXTERIOR WALLS
 ================================================================================
 
@@ -27306,9 +27097,7 @@ INSIGHTS
 
 Exterior deck boards, stair treads, handrails and guard systems constructed of plastic composites, including plastic lumber, shall comply with Section 2612.
 
-# [BASE CODE]
-
-CHAPTER 15
+# CHAPTER 15
 ROOF ASSEMBLIES AND ROOFTOP STRUCTURES
 ================================================================================
 
@@ -29051,9 +28840,7 @@ ES
 
 Photovoltaic panels and modules installed upon a roof or as an integral part of a roof assembly shall comply with the requirements of this code and the International Fire Code.
 
-# [BASE CODE]
-
-CHAPTER 16
+# CHAPTER 16
 STRUCTURAL DESIGN
 ================================================================================
 
@@ -31454,9 +31241,7 @@ w = As defined in Section 1615.4.2.1.
 
 Vertical ties shall consist of continuous or spliced reinforcing, continuous or spliced members, wall sheathing or other engineered systems. Vertical tension ties shall be provided in bearing walls and shall be continuous over the height of the building. The minimum nominal tensile strength for vertical ties within a bearing wall shall be equal to the weight of the wall within that story plus the weight of the diaphragm tributary to the wall in the story below. No fewer than two ties shall be provided for each wall. The strength of each tie need not exceed 3,000 pounds per foot (450 kN/m) of wall tributary to the tie for walls of masonry construction or 750 pounds per foot (140 kN/m) of wall tributary to the tie for walls of cold-formed steel light-frame construction.
 
-# [BASE CODE]
-
-CHAPTER 17
+# CHAPTER 17
 SPECIAL INSPECTIONS AND TESTS
 ================================================================================
 
@@ -32635,9 +32420,7 @@ Skylights and sloped glazing shall comply with the requirements of Chapter 24.
 
 Test specimens and construction shall be representative of the materials, workmanship and details normally used in practice. The properties of the materials used to construct the test assembly shall be determined on the basis of tests on samples taken from the load assembly or on representative samples of the materials used to construct the load test assembly. Required tests shall be conducted or witnessed by an approved agency.
 
-# [BASE CODE]
-
-CHAPTER 18
+# CHAPTER 18
 SOILS AND FOUNDATIONS
 ================================================================================
 
@@ -35141,9 +34924,7 @@ Helical piles shall be installed to specified embedment depth and torsional resi
 
 Special inspections in accordance with Sections 1705.7 and 1705.8 shall be provided for driven and cast-in-place deep foundation elements, respectively. Special inspections in accordance with Section 1705.9 shall be provided for helical piles.
 
-# [BASE CODE]
-
-CHAPTER 19
+# CHAPTER 19
 CONCRETE
 ================================================================================
 
@@ -35582,9 +35363,7 @@ When the maximum-size aggregate is larger than 3/8 inch (9.5 mm), the test panel
 
 The average compressive strength of three cores from the in-place work or a single test panel shall equal or exceed 0.85 f ′c with no single core less than 0.75 f ′c. The average compressive strength of three cubes taken from the in-place work or a single test panel shall equal or exceed f ′c with no individual cube less than 0.88 f ′c. To check accuracy, locations represented by erratic core or cube strengths shall be retested.
 
-# [BASE CODE]
-
-CHAPTER 20
+# CHAPTER 20
 ALUMINUM
 ================================================================================
 
@@ -35608,9 +35387,7 @@ MATERIALS
 
 Aluminum used for structural purposes in buildings and structures shall comply with AA ASM 35 and AA ADM 1. The nominal loads shall be the minimum design loads required by Chapter 16.
 
-# [BASE CODE]
-
-CHAPTER 21
+# CHAPTER 21
 MASONRY
 ================================================================================
 
@@ -36729,9 +36506,7 @@ ILLUSTRATION OF EXCEPTION THREE CHIMNEY CLEARANCE PROVISION
 
 All spaces between chimneys and floors and ceilings through which chimneys pass shall be fireblocked with noncombustible material securely fastened in place. The fireblocking of spaces between wood joists, beams or headers shall be self-supporting or be placed on strips of metal or metal lath laid across the spaces between combustible material and the chimney.
 
-# [BASE CODE]
-
-CHAPTER 22
+# CHAPTER 22
 STEEL
 ================================================================================
 
@@ -37123,9 +36898,7 @@ Light-frame shear walls, diagonal strap bracing that is part of a structural wal
 
 Detached one- and two-family dwellings and townhouses, less than or equal to three stories above grade plane, shall be permitted to be constructed in accordance with AISI S230 subject to the limitations therein.
 
-# [BASE CODE]
-
-CHAPTER 23
+# CHAPTER 23
 WOOD
 ================================================================================
 
@@ -41254,9 +41027,7 @@ INSIGHTS
 
 Structural design in accordance with the AWC WFCM shall be permitted for buildings assigned to Risk Category I or II subject to the limitations of Section 1.1.3 of the AWC WFCM and the load assumptions contained therein. Structural elements beyond these limitations shall be designed in accordance with accepted engineering practice.
 
-# [BASE CODE]
-
-CHAPTER 24
+# CHAPTER 24
 GLASS AND GLAZING
 ================================================================================
 
@@ -41884,9 +41655,7 @@ Exception: Tempered glass shall be permitted to be used for lining walls and cei
 
 The glass in glass elevator car doors shall be not less than 60 percent of the total visible door panel surface area as seen from the car side of the doors.
 
-# [BASE CODE]
-
-CHAPTER 25
+# CHAPTER 25
 GYPSUM BOARD, GYPSUM PANEL PRODUCTS AND PLASTER
 ================================================================================
 
@@ -42475,9 +42244,7 @@ The minimum thickness of reinforced gypsum concrete shall be 2 inches (51 mm) ex
 
 4.	The design live load does not exceed 40 pounds per square foot (psf) (1915 Pa).
 
-# [BASE CODE]
-
-CHAPTER 26
+# CHAPTER 26
 PLASTIC
 ================================================================================
 
@@ -43417,9 +43184,7 @@ Reflective plastic core insulation shall have a flame spread index of not more t
 
 Reflective plastic core insulation shall comply with the acceptance criteria of Section 803.1.2.1 when tested in accordance with NFPA 286 or UL 1715 in the manner intended for use and at the maximum thickness intended for use.
 
-# [BASE CODE]
-
-CHAPTER 27
+# CHAPTER 27
 ELECTRICAL
 ================================================================================
 
@@ -43609,9 +43374,7 @@ Cables used for survivability of required critical circuits shall be listed in a
 
 Emergency and standby power systems shall be maintained and tested in accordance with the International Fire Code.
 
-# [BASE CODE]
-
-CHAPTER 28
+# CHAPTER 28
 MECHANICAL SYSTEMS
 ================================================================================
 
@@ -43628,9 +43391,7 @@ ES
 
 Mechanical appliances, equipment and systems shall be constructed, installed and maintained in accordance with the International Mechanical Code and the International Fuel Gas Code. Masonry chimneys, fireplaces and barbecues shall comply with the International Mechanical Code and Chapter 21 of this code.
 
-# [BASE CODE]
-
-CHAPTER 29
+# CHAPTER 29
 PLUMBING SYSTEMS
 ================================================================================
 
@@ -43976,9 +43737,7 @@ Drinking fountains shall not be required for an occupant load of 15 or fewer.
 
  INSIGHTS (1)
 
-# [BASE CODE]
-
-CHAPTER 30
+# CHAPTER 30
 ELEVATORS AND CONVEYING SYSTEMS
 ================================================================================
 
@@ -44545,9 +44304,7 @@ Not fewer than one audible and one visible notification appliance shall be insta
 
 No building areas shall contain hazardous materials exceeding the maximum allowable quantities per control area as addressed in Section 414.2.
 
-# [BASE CODE]
-
-CHAPTER 31
+# CHAPTER 31
 SPECIAL CONSTRUCTION
 ================================================================================
 
@@ -44966,9 +44723,7 @@ Photovoltaic panels and modules installed on a roof or as an integral part of a 
 
  INSIGHTS (1)
 
-# [BASE CODE]
-
-CHAPTER 32
+# CHAPTER 32
 ENCROACHMENTS INTO THE PUBLIC RIGHT-OF-WAY
 ================================================================================
 
@@ -45053,9 +44808,7 @@ The installation of a pedestrian walkway over a public right-of-way shall be sub
 
 Where allowed by the applicable governing authority, vestibules and storm enclosures shall not be erected for a period of time exceeding seven months in any one year and shall not encroach more than 3 feet (914 mm) nor more than one-fourth of the width of the sidewalk beyond the street lot line. Temporary entrance awnings shall be erected with a clearance of not less than 7 feet (2134 mm) to the lowest portion of the hood or awning where supported on removable steel or other approved noncombustible support.
 
-# [BASE CODE]
-
-CHAPTER 33
+# CHAPTER 33
 SAFEGUARDS DURING CONSTRUCTION
 ================================================================================
 
@@ -45335,9 +45088,7 @@ WATER SUPPLY FOR FIRE PROTECTION
 
 An approved water supply for fire protection, either temporary or permanent, shall be made available as soon as combustible material arrives on the site.
 
-# [BASE CODE]
-
-CHAPTER 34
+# CHAPTER 34
 RESERVED
 ================================================================================
 
@@ -45348,9 +45099,7 @@ Accept
 Codes / I-Codes / 2015 International Building Code (IBC) 
 Chapter 34 Reserved
 
-# [BASE CODE]
-
-CHAPTER 35
+# CHAPTER 35
 REFERENCED STANDARDS
 ================================================================================
 
