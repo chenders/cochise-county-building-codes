@@ -1,0 +1,354 @@
+[
+  {
+    "chapter": 1,
+    "title": "Scope and Administration",
+    "url": "https://codes.iccsafe.org/content/IRC2015/chapter-1-scope-and-administration",
+    "length": 46003,
+    "file": "irc_chapters/chapter_01.txt",
+    "success": true
+  },
+  {
+    "chapter": 2,
+    "title": "Definitions",
+    "url": "https://codes.iccsafe.org/content/IRC2015/chapter-2-definitions",
+    "length": 82402,
+    "file": "irc_chapters/chapter_02.txt",
+    "success": true
+  },
+  {
+    "chapter": 3,
+    "title": "Building Planning",
+    "url": "https://codes.iccsafe.org/content/IRC2015/chapter-3-building-planning",
+    "length": 184903,
+    "file": "irc_chapters/chapter_03.txt",
+    "success": true
+  },
+  {
+    "chapter": 4,
+    "title": "Foundations",
+    "url": "https://codes.iccsafe.org/content/IRC2015/chapter-4-foundations",
+    "length": 134710,
+    "file": "irc_chapters/chapter_04.txt",
+    "success": true
+  },
+  {
+    "chapter": 5,
+    "title": "Floors",
+    "url": "https://codes.iccsafe.org/content/IRC2015/chapter-5-floors",
+    "length": 75722,
+    "file": "irc_chapters/chapter_05.txt",
+    "success": true
+  },
+  {
+    "chapter": 6,
+    "title": "Wall Construction",
+    "url": "https://codes.iccsafe.org/content/IRC2015/chapter-6-wall-construction",
+    "length": 400206,
+    "file": "irc_chapters/chapter_06.txt",
+    "success": true
+  },
+  {
+    "chapter": 7,
+    "title": "Wall Covering",
+    "url": "https://codes.iccsafe.org/content/IRC2015/chapter-7-wall-covering",
+    "length": 88465,
+    "file": "irc_chapters/chapter_07.txt",
+    "success": true
+  },
+  {
+    "chapter": 8,
+    "title": "Roof-Ceiling Construction",
+    "url": "https://codes.iccsafe.org/content/IRC2015/chapter-8-roof-ceiling-construction",
+    "length": 119410,
+    "file": "irc_chapters/chapter_08.txt",
+    "success": true
+  },
+  {
+    "chapter": 9,
+    "title": "Roof Assemblies",
+    "url": "https://codes.iccsafe.org/content/IRC2015/chapter-9-roof-assemblies",
+    "length": 58437,
+    "file": "irc_chapters/chapter_09.txt",
+    "success": true
+  },
+  {
+    "chapter": 10,
+    "title": "Chimneys and Fireplaces",
+    "url": "https://codes.iccsafe.org/content/IRC2015/chapter-10-chimneys-and-fireplaces",
+    "length": 37708,
+    "file": "irc_chapters/chapter_10.txt",
+    "success": true
+  },
+  {
+    "chapter": 11,
+    "title": "Energy Efficiency",
+    "url": "https://codes.iccsafe.org/content/IRC2015/chapter-11-energy-efficiency",
+    "length": 2005,
+    "file": "irc_chapters/chapter_11.txt",
+    "success": true
+  },
+  {
+    "chapter": 12,
+    "title": "Mechanical Administration",
+    "url": "https://codes.iccsafe.org/content/IRC2015/chapter-12-mechanical-administration",
+    "length": 2198,
+    "file": "irc_chapters/chapter_12.txt",
+    "success": true
+  },
+  {
+    "chapter": 13,
+    "title": "General Mechanical System Requirements",
+    "url": "https://codes.iccsafe.org/content/IRC2015/chapter-13-general-mechanical-system-requirements",
+    "length": 23448,
+    "file": "irc_chapters/chapter_13.txt",
+    "success": true
+  },
+  {
+    "chapter": 14,
+    "title": "Heating and Cooling Equipment",
+    "url": "https://codes.iccsafe.org/content/IRC2015/chapter-14-heating-and-cooling-equipment-and-appliances",
+    "length": 20756,
+    "file": "irc_chapters/chapter_14.txt",
+    "success": true
+  },
+  {
+    "chapter": 15,
+    "title": "Exhaust Systems",
+    "url": "https://codes.iccsafe.org/content/IRC2015/chapter-15-exhaust-systems",
+    "length": 14702,
+    "file": "irc_chapters/chapter_15.txt",
+    "success": true
+  },
+  {
+    "chapter": 16,
+    "title": "Duct Systems",
+    "url": "https://codes.iccsafe.org/content/IRC2015/chapter-16-duct-systems",
+    "length": 15873,
+    "file": "irc_chapters/chapter_16.txt",
+    "success": true
+  },
+  {
+    "chapter": 17,
+    "title": "Combustion Air",
+    "url": "https://codes.iccsafe.org/content/IRC2015/chapter-17-combustion-air",
+    "length": 682,
+    "file": "irc_chapters/chapter_17.txt",
+    "success": true
+  },
+  {
+    "chapter": 18,
+    "title": "Chimneys and Vents",
+    "url": "https://codes.iccsafe.org/content/IRC2015/chapter-18-chimneys-and-vents",
+    "length": 16182,
+    "file": "irc_chapters/chapter_18.txt",
+    "success": true
+  },
+  {
+    "chapter": 19,
+    "title": "Special Fuel-Burning Equipment",
+    "url": "https://codes.iccsafe.org/content/IRC2015/chapter-19-special-fuel-burning-equipment",
+    "length": 2005,
+    "file": "irc_chapters/chapter_19.txt",
+    "success": true
+  },
+  {
+    "chapter": 20,
+    "title": "Boilers and Water Heaters",
+    "url": "https://codes.iccsafe.org/content/IRC2015/chapter-20-boilers-and-water-heaters",
+    "length": 7479,
+    "file": "irc_chapters/chapter_20.txt",
+    "success": true
+  },
+  {
+    "chapter": 21,
+    "title": "Hydronic Piping",
+    "url": "https://codes.iccsafe.org/content/IRC2015/chapter-21-hydronic-piping",
+    "length": 24275,
+    "file": "irc_chapters/chapter_21.txt",
+    "success": true
+  },
+  {
+    "chapter": 22,
+    "title": "Special Piping and Storage Systems",
+    "url": "https://codes.iccsafe.org/content/IRC2015/chapter-22-special-piping-and-storage-systems",
+    "length": 6394,
+    "file": "irc_chapters/chapter_22.txt",
+    "success": true
+  },
+  {
+    "chapter": 23,
+    "title": "Solar Thermal Energy Systems",
+    "url": "https://codes.iccsafe.org/content/IRC2015/chapter-23-solar-thermal-energy-systems",
+    "length": 8329,
+    "file": "irc_chapters/chapter_23.txt",
+    "success": true
+  },
+  {
+    "chapter": 24,
+    "title": "Fuel Gas",
+    "url": "https://codes.iccsafe.org/content/IRC2015/chapter-24-fuel-gas",
+    "length": 306378,
+    "file": "irc_chapters/chapter_24.txt",
+    "success": true
+  },
+  {
+    "chapter": 25,
+    "title": "Plumbing Administration",
+    "url": "https://codes.iccsafe.org/content/IRC2015/chapter-25-plumbing-administration",
+    "length": 7165,
+    "file": "irc_chapters/chapter_25.txt",
+    "success": true
+  },
+  {
+    "chapter": 26,
+    "title": "General Plumbing Requirements",
+    "url": "https://codes.iccsafe.org/content/IRC2015/chapter-26-general-plumbing-requirements",
+    "length": 13039,
+    "file": "irc_chapters/chapter_26.txt",
+    "success": true
+  },
+  {
+    "chapter": 27,
+    "title": "Plumbing Fixtures",
+    "url": "https://codes.iccsafe.org/content/IRC2015/chapter-27-plumbing-fixtures",
+    "length": 25386,
+    "file": "irc_chapters/chapter_27.txt",
+    "success": true
+  },
+  {
+    "chapter": 28,
+    "title": "Water Heaters",
+    "url": "https://codes.iccsafe.org/content/IRC2015/chapter-28-water-heaters",
+    "length": 8258,
+    "file": "irc_chapters/chapter_28.txt",
+    "success": true
+  },
+  {
+    "chapter": 29,
+    "title": "Water Supply and Distribution",
+    "url": "https://codes.iccsafe.org/content/IRC2015/chapter-29-water-supply-and-distribution",
+    "length": 117480,
+    "file": "irc_chapters/chapter_29.txt",
+    "success": true
+  },
+  {
+    "chapter": 30,
+    "title": "Sanitary Drainage",
+    "url": "https://codes.iccsafe.org/content/IRC2015/chapter-30-sanitary-drainage",
+    "length": 55062,
+    "file": "irc_chapters/chapter_30.txt",
+    "success": true
+  },
+  {
+    "chapter": 31,
+    "title": "Vents",
+    "url": "https://codes.iccsafe.org/content/IRC2015/chapter-31-vents",
+    "length": 22346,
+    "file": "irc_chapters/chapter_31.txt",
+    "success": true
+  },
+  {
+    "chapter": 32,
+    "title": "Traps",
+    "url": "https://codes.iccsafe.org/content/IRC2015/chapter-32-traps",
+    "length": 5154,
+    "file": "irc_chapters/chapter_32.txt",
+    "success": true
+  },
+  {
+    "chapter": 33,
+    "title": "Storm Drainage",
+    "url": "https://codes.iccsafe.org/content/IRC2015/chapter-33-storm-drainage",
+    "length": 2351,
+    "file": "irc_chapters/chapter_33.txt",
+    "success": true
+  },
+  {
+    "chapter": 34,
+    "title": "General Requirements",
+    "url": "https://codes.iccsafe.org/content/IRC2015/chapter-34-general-requirements",
+    "length": 27908,
+    "file": "irc_chapters/chapter_34.txt",
+    "success": true
+  },
+  {
+    "chapter": 35,
+    "title": "Electrical Definitions",
+    "url": "https://codes.iccsafe.org/content/IRC2015/chapter-35-electrical-definitions",
+    "length": 21343,
+    "file": "irc_chapters/chapter_35.txt",
+    "success": true
+  },
+  {
+    "chapter": 36,
+    "title": "Services",
+    "url": "https://codes.iccsafe.org/content/IRC2015/chapter-36-services",
+    "length": 47199,
+    "file": "irc_chapters/chapter_36.txt",
+    "success": true
+  },
+  {
+    "chapter": 37,
+    "title": "Branch Circuit and Feeder Requirements",
+    "url": "https://codes.iccsafe.org/content/IRC2015/chapter-37-branch-circuit-and-feeder-requirements",
+    "length": 33493,
+    "file": "irc_chapters/chapter_37.txt",
+    "success": true
+  },
+  {
+    "chapter": 38,
+    "title": "Wiring Methods",
+    "url": "https://codes.iccsafe.org/content/IRC2015/chapter-38-wiring-methods",
+    "length": 18801,
+    "file": "irc_chapters/chapter_38.txt",
+    "success": true
+  },
+  {
+    "chapter": 39,
+    "title": "Power and Lighting Distribution",
+    "url": "https://codes.iccsafe.org/content/IRC2015/chapter-39-power-and-lighting-distribution",
+    "length": 92872,
+    "file": "irc_chapters/chapter_39.txt",
+    "success": true
+  },
+  {
+    "chapter": 40,
+    "title": "Devices and Luminaires",
+    "url": "https://codes.iccsafe.org/content/IRC2015/chapter-40-devices-and-luminaires",
+    "length": 28755,
+    "file": "irc_chapters/chapter_40.txt",
+    "success": true
+  },
+  {
+    "chapter": 41,
+    "title": "Appliance Installation",
+    "url": "https://codes.iccsafe.org/content/IRC2015/chapter-41-appliance-installation",
+    "length": 10331,
+    "file": "irc_chapters/chapter_41.txt",
+    "success": true
+  },
+  {
+    "chapter": 42,
+    "title": "Swimming Pools",
+    "url": "https://codes.iccsafe.org/content/IRC2015/chapter-42-swimming-pools",
+    "length": 59903,
+    "file": "irc_chapters/chapter_42.txt",
+    "success": true
+  },
+  {
+    "chapter": 43,
+    "title": "Class 2 Remote-Control, Signaling and Power-Limited Circuits",
+    "url": "https://codes.iccsafe.org/content/IRC2015/chapter-43-class-2-remote-control-signaling-and-power-limited-circuits",
+    "length": 9666,
+    "file": "irc_chapters/chapter_43.txt",
+    "success": true
+  },
+  {
+    "chapter": 44,
+    "title": "Referenced Standards",
+    "url": "https://codes.iccsafe.org/content/IRC2015/chapter-44-referenced-standards",
+    "length": 89428,
+    "file": "irc_chapters/chapter_44.txt",
+    "success": true
+  }
+]

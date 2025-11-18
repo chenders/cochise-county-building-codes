@@ -8,11 +8,64 @@ Automated extraction and processing of 2015 International Building Codes with Co
 
 ## Features
 
-- **11 Building Codes** - IBC, IRC, IPC, IMC, IFC, IEBC, IFGC, NEC, IECC, ISPSC, TINY
-- **124 Local Amendments** - Parsed and cross-referenced
-- **Visual Formatting** - Strikethrough deletions, highlighted insertions
-- **Cross-Reference Links** - Clickable section references
+- **Complete Code Coverage** - Full extraction of IBC and IRC with all chapters and sections
+- **Professional PDFs** - Print-ready documents with headers, footers, and table of contents
+- **100% Amendment Application** - All Cochise County amendments successfully applied
+- **Visual Amendment Markers** - Red strikethrough deletions, green highlighted insertions
+- **Cross-Reference Links** - Clickable section references throughout documents
 - **Docker Support** - Reproducible builds without local setup
+
+## Current Status
+
+**Completed:**
+- ✅ **IBC (International Building Code)** - Full code + 21 local amendments
+- ✅ **IRC (International Residential Code)** - Full code + 20 local amendments
+- ✅ Professional PDF generation with complete styling
+- ✅ 118 automated tests passing
+
+**Planned (Adopted Codes):**
+- ⏳ IPC (International Plumbing Code)
+- Local Amendments: Yes (water conservation requirements)
+- Source: https://codes.iccsafe.org
+- Publisher: ICC
+
+⏳ IMC (International Mechanical Code)
+- Local Amendments: Yes (HVAC system requirements)
+- Source: https://codes.iccsafe.org
+- Publisher: ICC
+
+⏳ IFC (International Fire Code)
+- Local Amendments: Yes (fire pump rooms, fire lanes)
+- Source: https://codes.iccsafe.org
+- Publisher: ICC
+
+⏳ IFGC (International Fuel Gas Code)
+- Source: https://codes.iccsafe.org
+- Publisher: ICC
+
+⏳ IEBC (International Existing Building Code)
+- Note: For renovation/alteration projects
+- Source: https://codes.iccsafe.org
+- Publisher: ICC
+
+⏳ NEC (National Electrical Code - 2014)
+- Status: County deliberately adopted 2014 instead of 2015 version
+- Source: https://nfpa.org/codes-and-standards/free-access
+- Note: Different publisher than ICC codes, requires (free?) NFPA account
+- Publisher: NFPA (National Fire Protection Association)
+
+⏳ IECC (International Energy Conservation Code - 2012)
+- Status: Adopted (older version than 2015)
+- Source: https://codes.iccsafe.org
+- Note: County deliberately chose 2012 over 2015 for cost/practicality
+- Publisher: ICC
+
+⏳ ISPSC (International Swimming Pool and Spa Code)
+- Local Amendments: Yes (barrier heights, depth thresholds)
+- Note: Replaced swimming pool sections in IRC/IBC
+- Source: https://codes.iccsafe.org
+- Publisher: ICC
+
 
 ## Quick Start
 
@@ -21,15 +74,28 @@ Automated extraction and processing of 2015 International Building Codes with Co
 poetry install
 poetry run playwright install chromium
 
-# Process documents
-make codes-process
+# Generate professional PDFs
+poetry run python scripts/generate_professional_pdf.py IBC
+poetry run python scripts/generate_professional_pdf.py IRC
 
-# Generate PDF (requires weasyprint)
-make weasyprint
-
-# Or use Docker
-make docker
+# Run tests
+poetry run pytest tests/ -v
 ```
+
+## Generated Documents
+
+The project generates professional PDF and HTML documents in the `output/` directory:
+
+- `Cochise_County_IBC_2015_Professional.pdf` (2.9 MB) - Complete IBC with amendments
+- `Cochise_County_IRC_2015_Professional.pdf` (2.6 MB) - Complete IRC with amendments
+- Matching HTML versions with embedded CSS styling
+
+Each document includes:
+- Full base code text from ICC Digital Codes
+- All Cochise County local amendments inline
+- Table of contents with clickable navigation
+- Professional headers/footers with page numbers
+- Visual amendment markers (red strikethrough, green insertions)
 
 ## Example Output
 
@@ -38,6 +104,8 @@ make docker
 
 R311.7.8.2 Treads. The minimum tread depth shall be <del>10 inches</del> <ins>11 inches</ins>.
 ```
+
+PDF rendering shows deletions in red with strikethrough and insertions in green with underline.
 
 ## Documentation
 
