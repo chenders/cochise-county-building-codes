@@ -6,6 +6,8 @@ Automated extraction and processing of 2015 International Building Codes with Co
 [![Poetry](https://img.shields.io/badge/Poetry-Package%20Manager-blue.svg)](https://python-poetry.org/)
 [![WeasyPrint](https://img.shields.io/badge/PDF-WeasyPrint-green.svg)](https://weasyprint.org/)
 
+![Screenshot of IRC PDF](./docs/images/irc_pdf_screenshot.png)
+
 ## Features
 
 - **Complete Code Coverage** - Full extraction of IBC and IRC with all chapters and sections
@@ -24,6 +26,7 @@ Automated extraction and processing of 2015 International Building Codes with Co
 - ✅ 118 automated tests passing
 
 **Planned (Adopted Codes):**
+
 ⏳ IPC (International Plumbing Code)
 - Local Amendments: Yes (water conservation requirements)
 - Source: https://codes.iccsafe.org
