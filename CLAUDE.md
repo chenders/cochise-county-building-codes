@@ -9,7 +9,7 @@ Cochise County Building Codes reference system combining 2015 International Code
 - **Git branches**: `main` (default), `dev` (development)
 - **WeasyPrint only** - No XeLaTeX support (removed for simplicity)
 - **Output directory is gitignored** - All generated files go in `output/`, not tracked
-- **Python 3.10+** required (pyproject.toml specifies 3.14, but 3.10 works)
+- **Python 3.10+** required
 
 ## Project Architecture
 
