@@ -56,21 +56,21 @@ This checks:
 
 ```json
 {
-  "codes": [
-    {
-      "code": "IBC",
-      "title": "International Building Code",
-      "year": "2015",
-      "amendments": [
-        {
-          "number": "1",
-          "section": "101.1",
-          "text": "Amendment text...",
-          "page": 1
-        }
-      ]
-    }
-  ]
+  "IBC": {
+    "name": "International Building Code",
+    "amendments": [
+      {
+        "number": "1",
+        "section": "101.1",
+        "text": "Amendment text...",
+        "page": 1
+      }
+    ]
+  },
+  "IRC": {
+    "name": "International Residential Code",
+    "amendments": [...]
+  }
 }
 ```
 
