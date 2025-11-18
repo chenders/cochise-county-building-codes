@@ -68,10 +68,13 @@ class TestReleaseWorkflow:
                 html_step = step
                 break
 
-        assert html_step is not None
+        assert html_step is not None, \
+            "Generate HTML documents step not found in workflow"
+
         run_script = html_step.get('run', '')
 
-        assert '--toc' in run_script, "HTML generation should include table of contents"
+        assert '--toc' in run_script, \
+            "HTML generation should include table of contents"
 
     def test_pdf_generation_uses_weasyprint(self, release_workflow):
         """PDF generation should use WeasyPrint."""
