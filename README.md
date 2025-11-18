@@ -24,7 +24,7 @@ Automated extraction and processing of 2015 International Building Codes with Co
 - ✅ 118 automated tests passing
 
 **Planned (Adopted Codes):**
-- ⏳ IPC (International Plumbing Code)
+⏳ IPC (International Plumbing Code)
 - Local Amendments: Yes (water conservation requirements)
 - Source: https://codes.iccsafe.org
 - Publisher: ICC
