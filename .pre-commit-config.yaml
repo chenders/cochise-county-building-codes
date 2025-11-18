@@ -1,0 +1,119 @@
+# Pre-commit hooks configuration
+# Ensures all CI/CD checks pass locally before pushing
+# Install: poetry run pre-commit install --hook-type pre-push
+# Run manually: poetry run pre-commit run --hook-stage push --all-files
+
+repos:
+  # Local hooks for project-specific checks
+  - repo: local
+    hooks:
+      # Run all pytest tests (including workflow validation)
+      - id: pytest-all
+        name: Run pytest test suite
+        entry: poetry run pytest tests/ -v --tb=short
+        language: system
+        pass_filenames: false
+        stages: [pre-push]
+        verbose: true
+
+      # Run workflow tests specifically (critical regression prevention)
+      - id: pytest-workflows
+        name: Verify workflow configuration
+        entry: poetry run pytest tests/test_workflows.py -v
+        language: system
+        pass_filenames: false
+        stages: [pre-push]
+        verbose: true
+
+      # Python syntax validation
+      - id: python-syntax
+        name: Check Python syntax
+        entry: python -m py_compile
+        language: system
+        types: [python]
+        files: ^scripts/
+        stages: [pre-push]
+
+      # Flake8 linting - syntax errors and undefined names
+      - id: flake8-errors
+        name: Flake8 - Check for critical errors
+        entry: flake8 scripts/ tests/ --count --select=E9,F63,F7,F82 --show-source --statistics
+        language: system
+        pass_filenames: false
+        stages: [pre-push]
+
+      # Flake8 linting - complexity and style (informational)
+      - id: flake8-style
+        name: Flake8 - Check code style
+        entry: flake8 scripts/ tests/ --count --exit-zero --max-complexity=10 --max-line-length=127 --statistics
+        language: system
+        pass_filenames: false
+        stages: [pre-push]
+
+      # Validate JSON data files
+      - id: validate-json
+        name: Validate JSON data files
+        entry: bash -c 'for file in data/*.json; do python -m json.tool "$file" > /dev/null && echo "✓ $file"; done'
+        language: system
+        pass_filenames: false
+        stages: [pre-push]
+
+      # Validate amendments structure
+      - id: validate-amendments
+        name: Validate amendments JSON structure
+        entry: python -c "import json; data = json.load(open('data/parsed_amendments.json')); print(f'✓ {len(data)} code types with {sum(len(data[c].get(\"amendments\", [])) for c in data)} amendments')"
+        language: system
+        pass_filenames: false
+        stages: [pre-push]
+
+      # Verify required project files exist
+      - id: verify-structure
+        name: Verify project structure
+        entry: bash -c 'for f in README.md CLAUDE.md pyproject.toml Makefile; do [ -f "$f" ] && echo "✓ $f" || (echo "✗ Missing $f" && exit 1); done'
+        language: system
+        pass_filenames: false
+        stages: [pre-push]
+
+  # Standard pre-commit hooks
+  - repo: https://github.com/pre-commit/pre-commit-hooks
+    rev: v5.0.0
+    hooks:
+      # Prevent committing to main/master
+      - id: no-commit-to-branch
+        args: ['--branch', 'main', '--branch', 'master']
+        stages: [pre-commit]
+
+      # Check for files that would conflict in case-insensitive filesystems
+      - id: check-case-conflict
+        stages: [pre-commit]
+
+      # Prevent large files from being committed
+      - id: check-added-large-files
+        args: ['--maxkb=5000']
+        stages: [pre-commit]
+
+      # Check JSON files are valid
+      - id: check-json
+        stages: [pre-commit]
+
+      # Check YAML files are valid
+      - id: check-yaml
+        stages: [pre-commit]
+
+      # Ensure files end with newline
+      - id: end-of-file-fixer
+        stages: [pre-commit]
+        exclude: '\.md$'
+
+      # Trim trailing whitespace
+      - id: trailing-whitespace
+        stages: [pre-commit]
+        exclude: '\.md$'
+
+      # Detect private keys
+      - id: detect-private-key
+        stages: [pre-commit]
+
+# Configuration
+default_stages: [pre-commit]
+fail_fast: false

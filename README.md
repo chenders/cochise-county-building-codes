@@ -77,6 +77,10 @@ Automated extraction and processing of 2015 International Building Codes with Co
 poetry install
 poetry run playwright install chromium
 
+# Install pre-commit hooks (optional but recommended)
+poetry run pre-commit install --hook-type pre-push
+poetry run pre-commit install --hook-type pre-commit
+
 # Generate professional PDFs
 poetry run python scripts/generate_professional_pdf.py IBC
 poetry run python scripts/generate_professional_pdf.py IRC

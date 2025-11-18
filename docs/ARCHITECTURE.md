@@ -152,6 +152,8 @@ beautifulsoup4 >= 4.14.2 # HTML parsing
 markdown >= 3.10        # Markdown processing
 pytest >= 9.0.1         # Testing framework
 pyyaml >= 6.0           # YAML parsing for workflow validation
+pre-commit >= 4.0.0     # Git hooks for local CI/CD checks
+flake8 >= 7.0.0         # Python linting
 ```
 
 **Project Configuration:**
@@ -186,6 +188,39 @@ The `test_workflows.py` module validates that the release workflow correctly inc
 Run tests:
 ```bash
 poetry run pytest tests/ -v
+```
+
+## Pre-commit Hooks
+
+Git hooks ensure all CI/CD checks pass locally before pushing to remote:
+
+**Pre-push hooks** (run before `git push`):
+- Full pytest test suite (137 tests)
+- Workflow configuration validation
+- Python syntax validation
+- Flake8 linting (errors and style)
+- JSON data validation
+- Project structure verification
+
+**Pre-commit hooks** (run before `git commit`):
+- File formatting and cleanup
+- Large file prevention (>5MB)
+- Private key detection
+- Prevent direct commits to main/master
+
+Install hooks:
+```bash
+poetry run pre-commit install --hook-type pre-push
+poetry run pre-commit install --hook-type pre-commit
+```
+
+Run manually:
+```bash
+# Test pre-push hooks
+poetry run pre-commit run --hook-stage pre-push --all-files
+
+# Test pre-commit hooks
+poetry run pre-commit run --all-files
 ```
 
 ## GitHub Actions

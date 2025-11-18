@@ -84,6 +84,40 @@ Test modules cover:
 - PDF styling and CSS generation (`test_styling.py`)
 - GitHub workflow configuration (`test_workflows.py`) - Prevents regression of PDF styling issues
 
+## Pre-commit Hooks
+
+Pre-commit hooks are configured to run CI/CD checks locally before pushing:
+
+**Pre-PUSH Hooks** (run before `git push`):
+- Full pytest suite (137 tests)
+- Workflow validation tests
+- Python syntax checks
+- Flake8 linting (errors and style)
+- JSON validation
+- Project structure verification
+
+**Pre-COMMIT Hooks** (run before `git commit`):
+- File formatting (trailing whitespace, end of file)
+- Large file prevention
+- Private key detection
+- Prevent commits to main/master
+
+**Installation** (already done if you ran `poetry install`):
+```bash
+poetry install
+poetry run pre-commit install --hook-type pre-push
+poetry run pre-commit install --hook-type pre-commit
+```
+
+**Manual execution**:
+```bash
+# Run all pre-push hooks
+poetry run pre-commit run --hook-stage pre-push --all-files
+
+# Run all pre-commit hooks
+poetry run pre-commit run --all-files
+```
+
 ## Amendment Formatting Conventions
 
 ### Markers
@@ -158,6 +192,8 @@ beautifulsoup4 >= 4.14.2
 markdown >= 3.10
 pytest >= 9.0.1
 pyyaml >= 6.0
+pre-commit >= 4.0.0
+flake8 >= 7.0.0
 ```
 
 ### System Tools
