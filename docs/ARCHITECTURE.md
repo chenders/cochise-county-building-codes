@@ -41,7 +41,7 @@ building-codes/
 │   ├── irc_sections.json        # Extracted IRC base code sections
 │   └── ...                      # Other code section files
 │
-├── scripts/                     # Python processing tools (37 scripts)
+├── scripts/                     # Python processing tools (40 scripts)
 │   ├── extract_*.py             # ICC Digital Codes extraction (Playwright)
 │   ├── apply_all_*_amendments.py # Amendment application
 │   ├── clean_historical_prompts.py # ICC artifact removal
@@ -79,7 +79,9 @@ building-codes/
 | Script | Purpose |
 |--------|---------|
 | `extract_ibc_sections.py` | Extract IBC sections from ICC Digital Codes |
+| `extract_ibc_full.py` | Extract complete IBC with all chapters |
 | `extract_irc_full.py` | Extract complete IRC with all chapters |
+| `compile_irc_markdown.py` | Compile IRC chapters into structured markdown |
 | `extract_ipc_sections.py` | Extract IPC plumbing code sections |
 | `extraction_utils.py` | Shared async Playwright utilities |
 
@@ -139,12 +141,20 @@ Rendered as:
 
 ### Python (via Poetry)
 
+**Requirements:** Python 3.10+, Poetry 2.1.3+
+
 ```toml
 playwright >= 1.56.0    # Browser automation for ICC extraction
 requests >= 2.32.5      # HTTP client
-beautifulsoup4 >= 4.14  # HTML parsing
+beautifulsoup4 >= 4.14.2 # HTML parsing
 markdown >= 3.10        # Markdown processing
+pytest >= 9.0.1         # Testing framework
 ```
+
+**Project Configuration:**
+- Package mode: Disabled (scripts-only project)
+- Python version: ^3.10 (3.10 or later required)
+- Poetry version: 2.1.3 (CI/CD environments)
 
 ### System Tools
 
