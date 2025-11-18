@@ -50,10 +50,12 @@ building-codes/
 │   ├── extraction_utils.py      # Shared extraction utilities
 │   └── validate_amendments.py   # Data quality validation
 │
-├── tests/                       # pytest test suite (6 modules)
+├── tests/                       # pytest test suite (7 modules, 137 tests)
 │   ├── test_amendments.py       # Amendment application logic
 │   ├── test_section_links.py    # Cross-reference linking
 │   ├── test_amendment_html_tags.py # HTML tag integrity
+│   ├── test_styling.py          # PDF styling and CSS generation
+│   ├── test_workflows.py        # GitHub workflow configuration validation
 │   └── ...
 │
 ├── src/
@@ -149,6 +151,9 @@ requests >= 2.32.5      # HTTP client
 beautifulsoup4 >= 4.14.2 # HTML parsing
 markdown >= 3.10        # Markdown processing
 pytest >= 9.0.1         # Testing framework
+pyyaml >= 6.0           # YAML parsing for workflow validation
+pre-commit >= 4.0.0     # Git hooks for local CI/CD checks
+flake8 >= 7.0.0         # Python linting
 ```
 
 **Project Configuration:**
@@ -164,16 +169,58 @@ pytest >= 9.0.1         # Testing framework
 
 ## Testing
 
+**Test Coverage: 137 tests across 7 modules**
+
 Test suite covers:
-- Amendment application logic
-- Cross-reference link generation
-- HTML tag integrity (no unclosed tags)
-- ICC artifact cleanup
-- CSS styling validation
+- Amendment application logic (`test_amendments.py`)
+- Cross-reference link generation (`test_section_links.py`)
+- HTML tag integrity - no unclosed tags (`test_amendment_html_tags.py`)
+- ICC artifact cleanup (`test_clean_historical_prompts.py`, `test_breadcrumb_cleanup.py`)
+- CSS styling validation (`test_styling.py`)
+- GitHub workflow configuration (`test_workflows.py`) - **Prevents regression of PDF styling issues**
+
+**Critical Workflow Tests:**
+The `test_workflows.py` module validates that the release workflow correctly includes CSS styling in HTML generation. This prevents PDFs from being generated without professional formatting. The test ensures:
+- HTML generation includes `--css=src/styles/weasyprint_style.css`
+- HTML generation includes `--embed-resources` flag
+- CSS file exists and contains proper @page rules
 
 Run tests:
 ```bash
 poetry run pytest tests/ -v
+```
+
+## Pre-commit Hooks
+
+Git hooks ensure all CI/CD checks pass locally before pushing to remote:
+
+**Pre-push hooks** (run before `git push`):
+- Full pytest test suite (137 tests)
+- Workflow configuration validation
+- Python syntax validation
+- Flake8 linting (errors and style)
+- JSON data validation
+- Project structure verification
+
+**Pre-commit hooks** (run before `git commit`):
+- File formatting and cleanup
+- Large file prevention (>5MB)
+- Private key detection
+- Prevent direct commits to main/master
+
+Install hooks:
+```bash
+poetry run pre-commit install --hook-type pre-push
+poetry run pre-commit install --hook-type pre-commit
+```
+
+Run manually:
+```bash
+# Test pre-push hooks
+poetry run pre-commit run --hook-stage pre-push --all-files
+
+# Test pre-commit hooks
+poetry run pre-commit run --all-files
 ```
 
 ## GitHub Actions
@@ -182,5 +229,13 @@ poetry run pytest tests/ -v
 |----------|---------|---------|
 | `ci.yml` | Push/PR to main/dev | Tests, linting, validation |
 | `build.yml` | Push to main | Generate HTML/PDF documents |
-| `release.yml` | Tag `v*` | Create release with artifacts |
+| `release.yml` | Tag `v*` | Create release with professionally styled PDFs |
 | `docker.yml` | Docker file changes | Validate container configuration |
+
+**Release Workflow Critical Configuration:**
+The `release.yml` workflow MUST include CSS styling when generating HTML:
+```yaml
+--css=src/styles/weasyprint_style.css \
+--embed-resources \
+```
+This ensures PDFs have professional formatting (headers, footers, page numbers, proper typography). The `test_workflows.py` test suite validates this configuration to prevent regression.

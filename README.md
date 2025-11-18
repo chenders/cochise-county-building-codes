@@ -23,7 +23,7 @@ Automated extraction and processing of 2015 International Building Codes with Co
 - ✅ **IBC (International Building Code)** - Full code + 21 local amendments
 - ✅ **IRC (International Residential Code)** - Full code + 20 local amendments
 - ✅ Professional PDF generation with complete styling
-- ✅ 118 automated tests passing
+- ✅ 137 automated tests passing
 
 **Planned (Adopted Codes):**
 
@@ -76,6 +76,10 @@ Automated extraction and processing of 2015 International Building Codes with Co
 # Install dependencies
 poetry install
 poetry run playwright install chromium
+
+# Install pre-commit hooks (optional but recommended)
+poetry run pre-commit install --hook-type pre-push
+poetry run pre-commit install --hook-type pre-commit
 
 # Generate professional PDFs
 poetry run python scripts/generate_professional_pdf.py IBC
