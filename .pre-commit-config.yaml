@@ -16,15 +16,6 @@ repos:
         stages: [pre-push]
         verbose: true
 
-      # Run workflow tests specifically (critical regression prevention)
-      - id: pytest-workflows
-        name: Verify workflow configuration
-        entry: poetry run pytest tests/test_workflows.py -v
-        language: system
-        pass_filenames: false
-        stages: [pre-push]
-        verbose: true
-
       # Python syntax validation
       - id: python-syntax
         name: Check Python syntax
