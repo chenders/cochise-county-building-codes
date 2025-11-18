@@ -151,10 +151,12 @@ class TestReleaseWorkflow:
 class TestBuildWorkflow:
     """Test build.yml workflow configuration."""
 
-    def test_build_workflow_exists(self):
-        """Build workflow file should exist."""
+    def test_build_workflow_structure(self):
+        """Build workflow should have valid structure."""
         workflow_path = Path(__file__).parent.parent / '.github' / 'workflows' / 'build.yml'
-        # This test is optional - build.yml may or may not exist
-        if workflow_path.exists():
-            content = yaml.safe_load(workflow_path.read_text(encoding='utf-8'))
-            assert content is not None
+
+        # Load and validate workflow structure
+        content = yaml.safe_load(workflow_path.read_text(encoding='utf-8'))
+        assert content is not None, "build.yml should contain valid YAML"
+        assert 'jobs' in content, "build.yml should define jobs"
+        assert len(content['jobs']) > 0, "build.yml should have at least one job"
