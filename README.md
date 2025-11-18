@@ -157,7 +157,3 @@ building-codes/
 ## License
 
 See [LICENSE](LICENSE.md) for details.
-
----
-
-**Version 2.0** | November 2025 | [Report Issues](../../issues)
