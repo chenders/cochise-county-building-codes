@@ -19,6 +19,26 @@ class TestReleaseWorkflow:
         workflow_path = Path(__file__).parent.parent / '.github' / 'workflows' / 'release.yml'
         return yaml.safe_load(workflow_path.read_text(encoding='utf-8'))
 
+    def _find_step_by_name(self, workflow, job_name, step_name):
+        """Helper to find a workflow step by name.
+
+        Args:
+            workflow: The parsed workflow YAML
+            job_name: Name of the job (e.g., 'build-release')
+            step_name: Name of the step to find
+
+        Returns:
+            The step dict or None if not found
+        """
+        jobs = workflow.get('jobs', {})
+        job = jobs.get(job_name, {})
+        steps = job.get('steps', [])
+
+        for step in steps:
+            if step.get('name') == step_name:
+                return step
+        return None
+
     def test_workflow_structure(self, release_workflow):
         """Release workflow should have valid structure."""
         assert release_workflow is not None, "Failed to load release.yml workflow"
@@ -32,18 +52,9 @@ class TestReleaseWorkflow:
         This test prevents regression where PDFs lack professional formatting
         because the HTML generation step omits the CSS reference.
         """
-        # Find the build-release job
-        jobs = release_workflow.get('jobs', {})
-        build_job = jobs.get('build-release', {})
-        steps = build_job.get('steps', [])
-
-        # Find the HTML generation step
-        html_step = None
-        for step in steps:
-            if step.get('name') == 'Generate HTML documents':
-                html_step = step
-                break
-
+        html_step = self._find_step_by_name(
+            release_workflow, 'build-release', 'Generate HTML documents'
+        )
         assert html_step is not None, "Generate HTML documents step not found in workflow"
 
         # Get the run script
@@ -62,16 +73,9 @@ class TestReleaseWorkflow:
 
     def test_html_generation_has_toc(self, release_workflow):
         """HTML generation should include table of contents."""
-        jobs = release_workflow.get('jobs', {})
-        build_job = jobs.get('build-release', {})
-        steps = build_job.get('steps', [])
-
-        html_step = None
-        for step in steps:
-            if step.get('name') == 'Generate HTML documents':
-                html_step = step
-                break
-
+        html_step = self._find_step_by_name(
+            release_workflow, 'build-release', 'Generate HTML documents'
+        )
         assert html_step is not None, \
             "Generate HTML documents step not found in workflow"
 
@@ -82,16 +86,9 @@ class TestReleaseWorkflow:
 
     def test_pdf_generation_uses_weasyprint(self, release_workflow):
         """PDF generation should use WeasyPrint."""
-        jobs = release_workflow.get('jobs', {})
-        build_job = jobs.get('build-release', {})
-        steps = build_job.get('steps', [])
-
-        pdf_step = None
-        for step in steps:
-            if step.get('name') == 'Generate PDF documents':
-                pdf_step = step
-                break
-
+        pdf_step = self._find_step_by_name(
+            release_workflow, 'build-release', 'Generate PDF documents'
+        )
         assert pdf_step is not None, "Generate PDF documents step not found in workflow"
         run_script = pdf_step.get('run', '')
 
@@ -104,17 +101,9 @@ class TestReleaseWorkflow:
         Note: WeasyPrint is installed via pip (not Poetry) in the workflow
         because it requires system dependencies that are installed separately.
         """
-        jobs = release_workflow.get('jobs', {})
-        build_job = jobs.get('build-release', {})
-        steps = build_job.get('steps', [])
-
-        # Find the Python dependencies installation step
-        install_step = None
-        for step in steps:
-            if step.get('name') == 'Install Python dependencies':
-                install_step = step
-                break
-
+        install_step = self._find_step_by_name(
+            release_workflow, 'build-release', 'Install Python dependencies'
+        )
         assert install_step is not None, \
             "Install Python dependencies step not found in workflow"
 
@@ -154,10 +143,12 @@ class TestReleaseWorkflow:
 class TestBuildWorkflow:
     """Test build.yml workflow configuration."""
 
-    def test_build_workflow_exists(self):
-        """Build workflow file should exist."""
+    def test_build_workflow_structure(self):
+        """Build workflow should have valid structure."""
         workflow_path = Path(__file__).parent.parent / '.github' / 'workflows' / 'build.yml'
-        # This test is optional - build.yml may or may not exist
-        if workflow_path.exists():
-            content = yaml.safe_load(workflow_path.read_text(encoding='utf-8'))
-            assert content is not None
+
+        # Load and validate workflow structure
+        content = yaml.safe_load(workflow_path.read_text(encoding='utf-8'))
+        assert content is not None, "build.yml should contain valid YAML"
+        assert 'jobs' in content, "build.yml should define jobs"
+        assert len(content['jobs']) > 0, "build.yml should have at least one job"

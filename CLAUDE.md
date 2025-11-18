@@ -27,7 +27,7 @@ Pandoc + WeasyPrint → HTML and PDF documents
 ### Key Directories
 - `data/` - JSON files: extracted code sections, parsed amendments, validation reports
 - `scripts/` - 40+ Python processing scripts
-- `tests/` - pytest test modules (7 modules, ~137 tests)
+- `tests/` - pytest test modules (7 modules, 137 tests)
 - `src/markdown/` - Source markdown documents
 - `src/styles/` - CSS for WeasyPrint PDF generation
 - `output/` - **Generated artifacts (gitignored)** - PDFs, HTML, markdown

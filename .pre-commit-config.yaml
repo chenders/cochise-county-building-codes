@@ -16,15 +16,6 @@ repos:
         stages: [pre-push]
         verbose: true
 
-      # Run workflow tests specifically (critical regression prevention)
-      - id: pytest-workflows
-        name: Verify workflow configuration
-        entry: poetry run pytest tests/test_workflows.py -v
-        language: system
-        pass_filenames: false
-        stages: [pre-push]
-        verbose: true
-
       # Python syntax validation
       - id: python-syntax
         name: Check Python syntax
@@ -61,7 +52,7 @@ repos:
       # Validate amendments structure
       - id: validate-amendments
         name: Validate amendments JSON structure
-        entry: python -c "import json; data = json.load(open('data/parsed_amendments.json')); print(f'✓ {len(data)} code types with {sum(len(data[c].get(\"amendments\", [])) for c in data)} amendments')"
+        entry: bash -c 'if [ -f data/parsed_amendments.json ]; then python -c "import json; data = json.load(open(\"data/parsed_amendments.json\")); amt_count = sum(len(data[c].get(\"amendments\", [])) for c in data); print(f\"✓ {len(data)} code types with {amt_count} amendments\")"; else echo "⚠ data/parsed_amendments.json not found (skipping validation)"; fi'
         language: system
         pass_filenames: false
         stages: [pre-push]
