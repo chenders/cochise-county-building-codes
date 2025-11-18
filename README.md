@@ -134,7 +134,7 @@ pip3 install weasyprint
 
 ```
 building-codes/
-├── scripts/          # 37 Python processing tools
+├── scripts/          # 40 Python processing tools
 ├── data/             # JSON data (amendments, extracted sections)
 ├── tests/            # pytest test suite
 ├── src/              # Source markdown and CSS
