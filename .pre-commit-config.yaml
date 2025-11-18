@@ -37,7 +37,7 @@ repos:
       # Flake8 linting - syntax errors and undefined names
       - id: flake8-errors
         name: Flake8 - Check for critical errors
-        entry: flake8 scripts/ tests/ --count --select=E9,F63,F7,F82 --show-source --statistics
+        entry: poetry run flake8 scripts/ tests/ --count --select=E9,F63,F7,F82 --show-source --statistics
         language: system
         pass_filenames: false
         stages: [pre-push]
@@ -45,7 +45,7 @@ repos:
       # Flake8 linting - complexity and style (informational)
       - id: flake8-style
         name: Flake8 - Check code style
-        entry: flake8 scripts/ tests/ --count --exit-zero --max-complexity=10 --max-line-length=127 --statistics
+        entry: poetry run flake8 scripts/ tests/ --count --exit-zero --max-complexity=10 --max-line-length=127 --statistics
         language: system
         pass_filenames: false
         stages: [pre-push]
