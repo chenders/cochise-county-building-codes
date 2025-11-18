@@ -125,13 +125,16 @@ def convert_to_markdown(text: str, chapter_num: int) -> str:
             i += 1
             continue
 
-        # Detect PART headers
-        if line.startswith('PART') and '—' in line:
-            md_lines.append(f'\n#### {line}\n')
+        # Detect PART headers (handle both "PART 1—..." and "PART1—...")
+        part_match = re.match(r'^PART\s*(\d+)\s*[—\-]\s*(.+)$', line)
+        if part_match:
+            part_num = part_match.group(1)
+            part_title = part_match.group(2)
+            md_lines.append(f'\n#### PART {part_num}—{part_title}\n')
             i += 1
             continue
 
-        # Detect SECTION headers (e.g., "SECTIONR101" or "SECTION R101")
+        # Detect SECTION headers (handle both "SECTION R101" and "SECTIONR101")
         section_match = re.match(r'^SECTION\s*([RE]\d+)$', line)
         if section_match:
             section_num = section_match.group(1)
@@ -148,6 +151,17 @@ def convert_to_markdown(text: str, chapter_num: int) -> str:
 
             # This is a section header - format as ### heading
             if title_part:
+                # Check if title ends with period and text runs together
+                # e.g., "R101.2 Scope.The provisions..." -> "R101.2 Scope.\n\nThe provisions..."
+                if '.' in title_part:
+                    parts = title_part.split('.', 1)
+                    if len(parts) == 2 and parts[1] and parts[1][0].isupper():
+                        # Title has period followed by capital letter (sentence start)
+                        md_lines.append(f'\n### {sec_num} {parts[0]}.\n')
+                        md_lines.append('')
+                        md_lines.append(parts[1])
+                        i += 1
+                        continue
                 md_lines.append(f'\n### {sec_num} {title_part}\n')
             else:
                 # Title might be on next line

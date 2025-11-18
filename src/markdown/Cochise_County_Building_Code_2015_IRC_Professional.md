@@ -23,7 +23,7 @@ Bisbee, AZ 85603
 
 
 
-#### PART1—SCOPE AND APPLICATION
+#### PART 1—SCOPE AND APPLICATION
 
 
 **SECTION R101**
@@ -36,8 +36,10 @@ GENERAL
 These provisions shall be known as the Residential Code for One- and Two-family Dwellings of [NAME OF JURISDICTION], and shall be cited as such and will be referred to herein as “this code.”
 
 
-### R101.2 Scope.The provisions of the International Residential Code for One- and Two-family Dwellings shall apply to the construction, alteration, movement, enlargement, replacement, repair, equipment, use and occupancy, location, removal and demolition of detached one- and two-family dwellings and townhouses not more than three stories above grade plane in height with a separate means of egress and their accessory structures not more than three stories above grade plane in height.
+### R101.2 Scope.
 
+
+The provisions of the International Residential Code for One- and Two-family Dwellings shall apply to the construction, alteration, movement, enlargement, replacement, repair, equipment, use and occupancy, location, removal and demolition of detached one- and two-family dwellings and townhouses not more than three stories above grade plane in height with a separate means of egress and their accessory structures not more than three stories above grade plane in height.
 
 Exceptions:
 
@@ -108,8 +110,10 @@ In the event any part or provision of this code is held to be illegal or void, t
 The legal occupancy of any structure existing on the date of adoption of this code shall be permitted to continue without change, except as is specifically covered in this code, the International Property Maintenance Code or the International Fire Code, or as is deemed necessary by the building official for the general safety and welfare of the occupants and the public.
 
 
-### R102.7.1 Additions, alterations or repairs.Additions, alterations or repairs to any structure shall conform to the requirements for a new structure without requiring the existing structure to comply with the requirements of this code, unless otherwise stated. Additions, alterations, repairs and relocations shall not cause an existing structure to become unsafe or adversely affect the performance of the building.PART2—ADMINISTRATION AND ENFORCEMENT
+### R102.7.1 Additions, alterations or repairs.
 
+
+Additions, alterations or repairs to any structure shall conform to the requirements for a new structure without requiring the existing structure to comply with the requirements of this code, unless otherwise stated. Additions, alterations, repairs and relocations shall not cause an existing structure to become unsafe or adversely affect the performance of the building.PART2—ADMINISTRATION AND ENFORCEMENT
 
 **SECTION R103**
 
@@ -215,8 +219,10 @@ Used materials, equipment and devices shall not be reused unless approved by the
 Where there are practical difficulties involved in carrying out the provisions of this code, the building official shall have the authority to grant modifications for individual cases, provided the building official shall first find that special individual reason makes the strict letter of this code impractical and the modification is in compliance with the intent and purpose of this code and that such modification does not lessen health, life and fire safety or structural requirements. The details of action granting modifications shall be recorded and entered in the files of the department of building safety.
 
 
-### R104.10.1 Flood hazard areas.The building official shall not grant modifications to any provisions required in flood hazard areas as established by Table R301.2(1) unless a determination has been made that:
+### R104.10.1 Flood hazard areas.
 
+
+The building official shall not grant modifications to any provisions required in flood hazard areas as established by Table R301.2(1) unless a determination has been made that:
 
 1.	There is good and sufficient cause showing that the unique characteristics of the size, configuration or topography of the site render the elevation standards of Section R322 inappropriate.
 
@@ -367,8 +373,10 @@ To obtain a permit, the applicant shall first file an application therefor in wr
 The building official shall examine or cause to be examined applications for permits and amendments thereto within a reasonable time after filing. If the application or the construction documents do not conform to the requirements of pertinent laws, the building official shall reject such application in writing stating the reasons therefor. If the building official is satisfied that the proposed work conforms to the requirements of this code and laws and ordinances applicable thereto, the building official shall issue a permit therefor as soon as practicable.
 
 
-### R105.3.1.1 Determination of substantially improved or substantially damaged existing buildings in flood hazard areas.For applications for reconstruction, rehabilitation, addition, alteration, repair or other improvement of existing buildings or structures located in a flood hazard area as established by Table R301.2(1), the building official shall examine or cause to be examined the construction documents and shall make a determination with regard to the value of the proposed work. For buildings that have sustained damage of any origin, the value of the proposed work shall include the cost to repair the building or structure to its predamaged condition. If the building official finds that the value of proposed work equals or exceeds 50 percent of the market value of the building or structure before the damage has occurred or the improvement is started, the proposed work is a substantial improvement or restoration of substantial damage and the building official shall require existing portions of the entire building or structure to meet the requirements of Section R322.
+### R105.3.1.1 Determination of substantially improved or substantially damaged existing buildings in flood hazard areas.
 
+
+For applications for reconstruction, rehabilitation, addition, alteration, repair or other improvement of existing buildings or structures located in a flood hazard area as established by Table R301.2(1), the building official shall examine or cause to be examined the construction documents and shall make a determination with regard to the value of the proposed work. For buildings that have sustained damage of any origin, the value of the proposed work shall include the cost to repair the building or structure to its predamaged condition. If the building official finds that the value of proposed work equals or exceeds 50 percent of the market value of the building or structure before the damage has occurred or the improvement is started, the proposed work is a substantial improvement or restoration of substantial damage and the building official shall require existing portions of the entire building or structure to meet the requirements of Section R322.
 
 For the purpose of this determination, a substantial improvement shall mean any repair, reconstruction, rehabilitation, addition or improvement of a building or structure, the cost of which equals or exceeds 50 percent of the market value of the building or structure before the improvement or repair is started. Where the building or structure has sustained substantial damage, repairs necessary to restore the building or structure to its predamaged condition shall be considered substantial improvements regardless of the actual repair work performed. The term shall not include either of the following:
 
@@ -391,8 +399,10 @@ An application for a permit for any proposed work shall be deemed to have been a
 The issuance or granting of a permit shall not be construed to be a permit for, or an approval of, any violation of any of the provisions of this code or of any other ordinance of the jurisdiction. Permits presuming to give authority to violate or cancel the provisions of this code or other ordinances of the jurisdiction shall not be valid. The issuance of a permit based on construction documents and other data shall not prevent the building official from requiring the correction of errors in the construction documents and other data. The building official is authorized to prevent occupancy or use of a structure where in violation of this code or of any other ordinances of this jurisdiction.
 
 
-### R105.5 Expiration.Every permit issued shall become invalid unless the work authorized by such permit is commenced within 180 days after its issuance, or if the work authorized by such permit is suspended or abandoned for a period of 180 days after the time the work is commenced. The building official is authorized to grant, in writing, one or more extensions of time, for periods not more than 180 days each. The extension shall be requested in writing and justifiable cause demonstrated.R105.6 Suspension or revocation.
+### R105.5 Expiration.
 
+
+Every permit issued shall become invalid unless the work authorized by such permit is commenced within 180 days after its issuance, or if the work authorized by such permit is suspended or abandoned for a period of 180 days after the time the work is commenced. The building official is authorized to grant, in writing, one or more extensions of time, for periods not more than 180 days each. The extension shall be requested in writing and justifiable cause demonstrated.R105.6 Suspension or revocation.
 
 The building official is authorized to suspend or revoke a permit issued under the provisions of this code wherever the permit is issued in error or on the basis of incorrect, inaccurate or incomplete information, or in violation of any ordinance or regulation or any of the provisions of this code.
 
@@ -427,14 +437,18 @@ Submittal documents consisting of construction documents, and other data shall b
 Exception: The building official is authorized to waive the submission of construction documents and other data not required to be prepared by a registered design professional if it is found that the nature of the work applied for is such that reviewing of construction documents is not necessary to obtain compliance with this code.
 
 
-### R106.1.1 Information on construction documents.Construction documents shall be drawn upon suitable material. Electronic media documents are permitted to be submitted where approved by the building official. Construction documents shall be of sufficient clarity to indicate the location, nature and extent of the work proposed and show in detail that it will conform to the provisions of this code and relevant laws, ordinances, rules and regulations, as determined by the building official.R106.1.2 Manufacturer’s installation instructions.
+### R106.1.1 Information on construction documents.
 
+
+Construction documents shall be drawn upon suitable material. Electronic media documents are permitted to be submitted where approved by the building official. Construction documents shall be of sufficient clarity to indicate the location, nature and extent of the work proposed and show in detail that it will conform to the provisions of this code and relevant laws, ordinances, rules and regulations, as determined by the building official.R106.1.2 Manufacturer’s installation instructions.
 
 Manufacturer’s installation instructions, as required by this code, shall be available on the job site at the time of inspection.
 
 
-### R106.1.3 Information on braced wall design.For buildings and structures utilizing braced wall design, and where required by the building official, braced wall lines shall be identified on the construction documents. Pertinent information including, but not limited to, bracing methods, location and length of braced wall panels and foundation requirements of braced wall panels at top and bottom shall be provided.R106.1.4 Information for construction in flood hazard areas.For buildings and structures located in whole or in part in flood hazard areas as established by Table R301.2(1), construction documents shall include:
+### R106.1.3 Information on braced wall design.
 
+
+For buildings and structures utilizing braced wall design, and where required by the building official, braced wall lines shall be identified on the construction documents. Pertinent information including, but not limited to, bracing methods, location and length of braced wall panels and foundation requirements of braced wall panels at top and bottom shall be provided.R106.1.4 Information for construction in flood hazard areas.For buildings and structures located in whole or in part in flood hazard areas as established by Table R301.2(1), construction documents shall include:
 
 1.	Delineation of flood hazard areas, floodway boundaries and flood zones and the design flood elevation, as appropriate.
 
@@ -593,8 +607,10 @@ Inspection of framing and masonry construction shall be made after the roof, mas
 In addition to inspections in Sections R109.1.1 through R109.1.4, the building official shall have the authority to make or require any other inspections to ascertain compliance with this code and other laws enforced by the building official.
 
 
-### R109.1.5.1 Fire-resistance-rated construction inspection.Where fire-resistance-rated construction is required between dwelling units or due to location on property, the building official shall require an inspection of such construction after lathing or gypsum board or gypsum panel products are in place, but before any plaster is applied, or before board or panel joints and fasteners are taped and finished.R109.1.6 Final inspection.
+### R109.1.5.1 Fire-resistance-rated construction inspection.
 
+
+Where fire-resistance-rated construction is required between dwelling units or due to location on property, the building official shall require an inspection of such construction after lathing or gypsum board or gypsum panel products are in place, but before any plaster is applied, or before board or panel joints and fasteners are taped and finished.R109.1.6 Final inspection.
 
 Final inspection shall be made after the permitted work is complete and prior to occupancy.
 
@@ -2038,8 +2054,10 @@ FIGURE R301.2(7)
 COMPONENT AND CLADDING PRESSURE ZONES
 
 
-### R301.2.1 Wind design criteria.Buildings and portions thereof shall be constructed in accordance with the wind provisions of this code using the ultimate design wind speed in Table R301.2(1) as determined from Figure R301.2(4)A. The structural provisions of this code for wind loads are not permitted where wind design is required as specified in Section R301.2.1.1. Where different construction methods and structural materials are used for various portions of a building, the applicable requirements of this section for each portion shall apply. Where not otherwise specified, the wind loads listed in Table R301.2(2) adjusted for height and exposure using Table R301.2(3) shall be used to determine design load performance requirements for wall coverings, curtain walls, roof coverings, exterior windows, skylights, garage doors and exterior doors. Asphalt shingles shall be designed for wind speeds in accordance with Section R905.2.4. A continuous load path shall be provided to transmit the applicable uplift forces in Section R802.11.1 from the roof assembly to the foundation.R301.2.1.1 Wind limitations and wind design required.The wind provisions of this code shall not apply to the design of buildings where wind design is required in accordance with Figure R301.2(4)B.
+### R301.2.1 Wind design criteria.
 
+
+Buildings and portions thereof shall be constructed in accordance with the wind provisions of this code using the ultimate design wind speed in Table R301.2(1) as determined from Figure R301.2(4)A. The structural provisions of this code for wind loads are not permitted where wind design is required as specified in Section R301.2.1.1. Where different construction methods and structural materials are used for various portions of a building, the applicable requirements of this section for each portion shall apply. Where not otherwise specified, the wind loads listed in Table R301.2(2) adjusted for height and exposure using Table R301.2(3) shall be used to determine design load performance requirements for wall coverings, curtain walls, roof coverings, exterior windows, skylights, garage doors and exterior doors. Asphalt shingles shall be designed for wind speeds in accordance with Section R905.2.4. A continuous load path shall be provided to transmit the applicable uplift forces in Section R802.11.1 from the roof assembly to the foundation.R301.2.1.1 Wind limitations and wind design required.The wind provisions of this code shall not apply to the design of buildings where wind design is required in accordance with Figure R301.2(4)B.
 
 Exceptions:
 
@@ -2110,8 +2128,10 @@ c.	Anchors shall penetrate through the exterior wall covering with an embedment 
 d.	Panels attached to masonry or masonry/stucco shall be attached using vibration-resistant anchors having an ultimate withdrawal capacity of not less than 1,500 pounds.
 
 
-### R301.2.1.2.1 Application of ASTM E 1996.The text of Section 2.2 of ASTM E 1996 shall be substituted as follows:
+### R301.2.1.2.1 Application of ASTM E 1996.
 
+
+The text of Section 2.2 of ASTM E 1996 shall be substituted as follows:
 
 2.2 ASCE Standard:
 
@@ -2139,8 +2159,10 @@ For SI: 1 mile per hour = 0.447 m/s.
 a.	Linear interpolation is permitted.
 
 
-### R301.2.1.4 Exposure category.For each wind direction considered, an exposure category that adequately reflects the characteristics of ground surface irregularities shall be determined for the site at which the building or structure is to be constructed. For a site located in the transition zone between categories, the category resulting in the largest wind forces shall apply. Account shall be taken of variations in ground surface roughness that arise from natural topography and vegetation as well as from constructed features. For a site where multiple detached one- and two-family dwellings, townhouses or other structures are to be constructed as part of a subdivision or master-planned community, or are otherwise designated as a developed area by the authority having jurisdiction, the exposure category for an individual structure shall be based upon the site conditions that will exist at the time when all adjacent structures on the site have been constructed, provided that their construction is expected to begin within one year of the start of construction for the structure for which the exposure category is determined. For any given wind direction, the exposure in which a specific building or other structure is sited shall be assessed as being one of the following categories:
+### R301.2.1.4 Exposure category.
 
+
+For each wind direction considered, an exposure category that adequately reflects the characteristics of ground surface irregularities shall be determined for the site at which the building or structure is to be constructed. For a site located in the transition zone between categories, the category resulting in the largest wind forces shall apply. Account shall be taken of variations in ground surface roughness that arise from natural topography and vegetation as well as from constructed features. For a site where multiple detached one- and two-family dwellings, townhouses or other structures are to be constructed as part of a subdivision or master-planned community, or are otherwise designated as a developed area by the authority having jurisdiction, the exposure category for an individual structure shall be based upon the site conditions that will exist at the time when all adjacent structures on the site have been constructed, provided that their construction is expected to begin within one year of the start of construction for the structure for which the exposure category is determined. For any given wind direction, the exposure in which a specific building or other structure is sited shall be assessed as being one of the following categories:
 
 1.	Exposure B. Urban and suburban areas, wooded areas or other terrain with numerous closely spaced obstructions having the size of single-family dwellings or larger. Exposure B shall be assumed unless the site meets the definition of another type exposure.
 
@@ -2161,8 +2183,10 @@ In these designated areas, topographic wind effects shall apply only to building
 4.	The hill, ridge or escarpment protrudes by a factor of two or more above the height of other upwind topographic features located in any quadrant within a radius of 2 miles (3.2 km) measured from its high point.
 
 
-### R301.2.1.5.1 Simplified topographic wind speedup method.As an alternative to the ASCE 7 topographic wind provisions, the provisions of Section R301.2.1.5.1 shall be permitted to be used to design for wind speed-up effects, where required by Section R301.2.1.5.
+### R301.2.1.5.1 Simplified topographic wind speedup method.
 
+
+As an alternative to the ASCE 7 topographic wind provisions, the provisions of Section R301.2.1.5.1 shall be permitted to be used to design for wind speed-up effects, where required by Section R301.2.1.5.
 
 Structures located on the top half of isolated hills, ridges or escarpments meeting the conditions of Section R301.2.1.5 shall be designed for an increased basic wind speed as determined by Table R301.2.1.5.1. On the high side of an escarpment, the increased basic wind speed shall extend horizontally downwind from the edge of the escarpment 1.5 times the horizontal length of the upwind slope (1.5L) or 6 times the height of the escarpment (6H), whichever is greater. See Figure R301.2.1.5.1(2) for where wind speed increase is applied.TABLE R301.2.1.5.1
 
@@ -2259,8 +2283,10 @@ Buildings located in Seismic Design Category E in accordance with Figure R301.2(
 Structures assigned to Seismic Design Category C shall conform to the requirements of this section.
 
 
-### R301.2.2.2.1 Weights of materials.Average dead loads shall not exceed 15 pounds per square foot (720 Pa) for the combined roof and ceiling assemblies (on a horizontal projection) or 10 pounds per square foot (480 Pa) for floor assemblies, except as further limited by Section R301.2.2. Dead loads for walls above grade shall not exceed:
+### R301.2.2.2.1 Weights of materials.
 
+
+Average dead loads shall not exceed 15 pounds per square foot (720 Pa) for the combined roof and ceiling assemblies (on a horizontal projection) or 10 pounds per square foot (480 Pa) for floor assemblies, except as further limited by Section R301.2.2. Dead loads for walls above grade shall not exceed:
 
 1.	Fifteen pounds per square foot (720 Pa) for exterior light-frame wood walls.
 
@@ -2301,8 +2327,10 @@ Masonry construction shall comply with the requirements of Section R606.12.
 Detached one- and two-family dwellings with exterior above-grade concrete walls shall comply with the requirements of Section R608, PCA 100 or shall be designed in accordance with ACI 318. Townhouses with above-grade exterior concrete walls shall comply with the requirements of PCA 100 or shall be designed in accordance with ACI 318.
 
 
-### R301.2.2.2.5 Irregular buildings.The seismic provisions of this code shall not be used for irregular structures located in Seismic Design Categories C, D0, D1 and D2. Irregular portions of structures shall be designed in accordance with accepted engineering practice to the extent the irregular features affect the performance of the remaining structural system. Where the forces associated with the irregularity are resisted by a structural system designed in accordance with accepted engineering practice, design of the remainder of the building shall be permitted using the provisions of this code. A building or portion of a building shall be considered to be irregular where one or more of the following conditions occur:
+### R301.2.2.2.5 Irregular buildings.
 
+
+The seismic provisions of this code shall not be used for irregular structures located in Seismic Design Categories C, D0, D1 and D2. Irregular portions of structures shall be designed in accordance with accepted engineering practice to the extent the irregular features affect the performance of the remaining structural system. Where the forces associated with the irregularity are resisted by a structural system designed in accordance with accepted engineering practice, design of the remainder of the building shall be permitted using the provisions of this code. A building or portion of a building shall be considered to be irregular where one or more of the following conditions occur:
 
 1.	Where exterior shear wall lines or braced wall panels are not in one plane vertically from the foundation to the uppermost story in which they are required.
 
@@ -2355,8 +2383,10 @@ Exception: Fireplaces, chimneys and masonry veneer as permitted by this code.R30
 Structures assigned to Seismic Design Categories D0, D1 and D2 shall conform to the requirements for Seismic Design Category C and the additional requirements of this section.
 
 
-### R301.2.2.3.1 Height limitations.Wood-framed buildings shall be limited to three stories above grade plane or the limits given in Table R602.10.3(3). Cold-formed, steel-framed buildings shall be limited to less than or equal to three stories above grade plane in accordance with AISI S230. Mezzanines as defined in Section R202 that comply with Section R325 shall not be considered as stories. Structural insulated panel buildings shall be limited to two stories above grade plane.R301.2.2.3.2 Stone and masonry veneer.
+### R301.2.2.3.1 Height limitations.
 
+
+Wood-framed buildings shall be limited to three stories above grade plane or the limits given in Table R602.10.3(3). Cold-formed, steel-framed buildings shall be limited to less than or equal to three stories above grade plane in accordance with AISI S230. Mezzanines as defined in Section R202 that comply with Section R325 shall not be considered as stories. Structural insulated panel buildings shall be limited to two stories above grade plane.R301.2.2.3.2 Stone and masonry veneer.
 
 Anchored stone and masonry veneer shall comply with the requirements of Sections R702.1 and R703.
 
@@ -2403,8 +2433,10 @@ Buildings in Seismic Design Category E shall be designed to resist seismic loads
 Wood-framed construction, cold-formed, steel-framed construction and masonry and concrete construction, and structural insulated panel construction in regions with ground snow loads 70 pounds per square foot (3.35 kPa) or less, shall be in accordance with Chapters 5, 6 and 8. Buildings in regions with ground snow loads greater than 70 pounds per square foot (3.35 kPa) shall be designed in accordance with accepted engineering practice.
 
 
-### R301.2.4 Floodplain construction.Buildings and structures constructed in whole or in part in flood hazard areas (including A or V Zones) as established in Table R301.2(1), and substantial improvement and restoration of substantial damage of buildings and structures in flood hazard areas, shall be designed and constructed in accordance with Section R322. Buildings and structures that are located in more than one flood hazard area shall comply with the provisions associated with the most restrictive flood hazard area. Buildings and structures located in whole or in part in identified floodways shall be designed and constructed in accordance with ASCE 24.R301.2.4.1 Alternative provisions.As an alternative to the requirements in Section R322, ASCE 24 is permitted subject to the limitations of this code and the limitations therein.R301.3 Story height.The wind and seismic provisions of this code shall apply to buildings with story heights not exceeding the following:
+### R301.2.4 Floodplain construction.
 
+
+Buildings and structures constructed in whole or in part in flood hazard areas (including A or V Zones) as established in Table R301.2(1), and substantial improvement and restoration of substantial damage of buildings and structures in flood hazard areas, shall be designed and constructed in accordance with Section R322. Buildings and structures that are located in more than one flood hazard area shall comply with the provisions associated with the most restrictive flood hazard area. Buildings and structures located in whole or in part in identified floodways shall be designed and constructed in accordance with ASCE 24.R301.2.4.1 Alternative provisions.As an alternative to the requirements in Section R322, ASCE 24 is permitted subject to the limitations of this code and the limitations therein.R301.3 Story height.The wind and seismic provisions of this code shall apply to buildings with story heights not exceeding the following:
 
 1.For wood wall framing, the story height shall not exceed 11 feet 7 inches (3531 mm) and the laterally unsupported bearing wall stud height permitted by Table R602.3(5).
 
@@ -2500,8 +2532,10 @@ and greater
 For SI: 1 square foot = 0.0929 m2, 1 pound per square foot = 0.0479 kPa, 1 inch per foot = 83.3 mm/m.
 
 
-### R301.7 Deflection.The allowable deflection of any structural member under the live load listed in Sections R301.5 and R301.6 or wind loads determined by Section R301.2.1 shall not exceed the values in Table R301.7.TABLE R301.7
+### R301.7 Deflection.
 
+
+The allowable deflection of any structural member under the live load listed in Sections R301.5 and R301.6 or wind loads determined by Section R301.2.1 shall not exceed the values in Table R301.7.TABLE R301.7
 
 ALLOWABLE DEFLECTION OF STRUCTURAL MEMBERSb, c
 
@@ -2555,8 +2589,10 @@ FIRE-RESISTANT CONSTRUCTION
 ES
 
 
-### R302.1 Exterior walls.Construction, projections, openings and penetrations of exterior walls of dwellings and accessory buildings shall comply with Table R302.1(1); or dwellings equipped throughout with an automatic sprinkler system installed in accordance with Section P2904 shall comply with Table R302.1(2).
+### R302.1 Exterior walls.
 
+
+Construction, projections, openings and penetrations of exterior walls of dwellings and accessory buildings shall comply with Table R302.1(1); or dwellings equipped throughout with an automatic sprinkler system installed in accordance with Section P2904 shall comply with Table R302.1(2).
 
 Exceptions:
 
@@ -2627,8 +2663,10 @@ b.	The roof eave fire-resistance rating shall be permitted to be reduced to 0 ho
 c.	The roof eave fire-resistance rating shall be permitted to be reduced to 0 hours on the underside of the eave provided that gable vent openings are not installed.
 
 
-### R302.2 Townhouses.Common walls separating townhouses shall be assigned a fire-resistance rating in accordance with Section R302.2, Item 1 or 2. The common wall shared by two townhouses shall be constructed without plumbing or mechanical equipment, ducts or vents in the cavity of the common wall. The wall shall be rated for fire exposure from both sides and shall extend to and be tight against exterior walls and the underside of the roof sheathing. Electrical installations shall be in accordance with Chapters 34 through 43. Penetrations of the membrane of common walls for electrical outlet boxes shall be in accordance with Section R302.4.
+### R302.2 Townhouses.
 
+
+Common walls separating townhouses shall be assigned a fire-resistance rating in accordance with Section R302.2, Item 1 or 2. The common wall shared by two townhouses shall be constructed without plumbing or mechanical equipment, ducts or vents in the cavity of the common wall. The wall shall be rated for fire exposure from both sides and shall extend to and be tight against exterior walls and the underside of the roof sheathing. Electrical installations shall be in accordance with Chapters 34 through 43. Penetrations of the membrane of common walls for electrical outlet boxes shall be in accordance with Section R302.4.
 
 1.Where a fire sprinkler system in accordance with Section P2904 is provided, the common wall shall be not less than a 1-hour fire-resistance-rated wall assembly tested in accordance with ASTM E 119 or UL 263.
 
@@ -2637,8 +2675,10 @@ c.	The roof eave fire-resistance rating shall be permitted to be reduced to 0 ho
 The fire-resistance-rated wall or assembly separating townhouses shall be continuous from the foundation to the underside of the roof sheathing, deck or slab. The fire-resistance rating shall extend the full length of the wall or assembly, including wall extensions through and separating attached enclosed accessory structures.
 
 
-### R302.2.2 Parapets for townhouses.Parapets constructed in accordance with Section R302.2.3 shall be constructed for townhouses as an extension of exterior walls or common walls in accordance with the following:
+### R302.2.2 Parapets for townhouses.
 
+
+Parapets constructed in accordance with Section R302.2.3 shall be constructed for townhouses as an extension of exterior walls or common walls in accordance with the following:
 
 1.	Where roof surfaces adjacent to the wall or walls are at the same elevation, the parapet shall extend not less than 30 inches (762 mm) above the roof surfaces.
 
@@ -2651,8 +2691,10 @@ Exception: A parapet is not required in the preceding two cases where the roof c
 Parapets shall have the same fire-resistance rating as that required for the supporting wall or walls. On any side adjacent to a roof surface, the parapet shall have noncombustible faces for the uppermost 18 inches (457 mm), to include counterflashing and coping materials. Where the roof slopes toward a parapet at slopes greater than 2 units vertical in 12 units horizontal (16.7-percent slope), the parapet shall extend to the same height as any portion of the roof within a distance of 3 feet (914 mm), and the height shall be not less than 30 inches (762 mm).
 
 
-### R302.2.4 Structural independence.Each individual townhouse shall be structurally independent.
+### R302.2.4 Structural independence.
 
+
+Each individual townhouse shall be structurally independent.
 
 Exceptions:
 
@@ -2765,8 +2807,10 @@ Ducts in the garage and ducts penetrating the walls or ceilings separating the d
 Penetrations through the separation required in Section R302.6 shall be protected as required by Section R302.11, Item 4.
 
 
-### R302.6 Dwelling-garage fire separation.The garage shall be separated as required by Table R302.6. Openings in garage walls shall comply with Section R302.5. Attachment of gypsum board shall comply with Table R702.3.5. The wall separation provisions of Table R302.6 shall not apply to garage walls that are perpendicular to the adjacent dwelling unit wall.TABLE R302.6
+### R302.6 Dwelling-garage fire separation.
 
+
+The garage shall be separated as required by Table R302.6. Openings in garage walls shall comply with Section R302.5. Attachment of gypsum board shall comply with Table R702.3.5. The wall separation provisions of Table R302.6 shall not apply to garage walls that are perpendicular to the adjacent dwelling unit wall.TABLE R302.6
 
 DWELLING-GARAGE SEPARATION
 
@@ -2894,8 +2938,10 @@ Fireblocking shall be provided in wood-framed construction in the following loca
 6.	Fireblocking of cornices of a two-family dwelling is required at the line of dwelling unit separation.
 
 
-### R302.11.1 Fireblocking materials.Except as provided in Section R302.11, Item 4, fireblocking shall consist of the following materials.
+### R302.11.1 Fireblocking materials.
 
+
+Except as provided in Section R302.11, Item 4, fireblocking shall consist of the following materials.
 
 1.	Two-inch (51 mm) nominal lumber.
 
@@ -2950,8 +2996,10 @@ In combustible construction where there is usable space both above and below the
 Draftstopping materials shall be not less than 1/2-inch (12.7 mm) gypsum board, 3/8-inch (9.5 mm) wood structural panels or other approved materials adequately supported. Draftstopping shall be installed parallel to the floor framing members unless otherwise approved by the building official. The integrity of the draftstops shall be maintained.
 
 
-### R302.13 Fire protection of floors.Floor assemblies that are not required elsewhere in this code to be fire-resistance rated, shall be provided with a 1/2-inch (12.7 mm) gypsum wallboard membrane, 5/8-inch (16 mm) wood structural panel membrane, or equivalent on the underside of the floor framing member. Penetrations or openings for ducts, vents, electrical outlets, lighting, devices, luminaires, wires, speakers, drainage, piping and similar openings or penetrations shall be permitted.
+### R302.13 Fire protection of floors.
 
+
+Floor assemblies that are not required elsewhere in this code to be fire-resistance rated, shall be provided with a 1/2-inch (12.7 mm) gypsum wallboard membrane, 5/8-inch (16 mm) wood structural panel membrane, or equivalent on the underside of the floor framing member. Penetrations or openings for ducts, vents, electrical outlets, lighting, devices, luminaires, wires, speakers, drainage, piping and similar openings or penetrations shall be permitted.
 
 Exceptions:
 
@@ -2981,8 +3029,10 @@ LIGHT, VENTILATION AND HEATING
 ES
 
 
-### R303.1 Habitable rooms.Habitable rooms shall have an aggregate glazing area of not less than 8 percent of the floor area of such rooms. Natural ventilation shall be through windows, skylights, doors, louvers or other approved openings to the outdoor air. Such openings shall be provided with ready access or shall otherwise be readily controllable by the building occupants. The openable area to the outdoors shall be not less than 4 percent of the floor area being ventilated.
+### R303.1 Habitable rooms.
 
+
+Habitable rooms shall have an aggregate glazing area of not less than 8 percent of the floor area of such rooms. Natural ventilation shall be through windows, skylights, doors, louvers or other approved openings to the outdoor air. Such openings shall be provided with ready access or shall otherwise be readily controllable by the building occupants. The openable area to the outdoors shall be not less than 4 percent of the floor area being ventilated.
 
 Exceptions:
 
@@ -3005,14 +3055,18 @@ Bathrooms, water closet compartments and other similar rooms shall be provided w
 Exception: The glazed areas shall not be required where artificial light and a local exhaust system are provided. The minimum local exhaust rates shall be determined in accordance with Section M1507. Exhaust air from the space shall be exhausted directly to the outdoors.
 
 
-### R303.4 Mechanical ventilation.Where the air infiltration rate of a dwelling unit is 5 air changes per hour or less where tested with a blower door at a pressure of 0.2 inch w.c (50 Pa) in accordance with Section N1102.4.1.2, the dwelling unit shall be provided with whole-house mechanical ventilation in accordance with Section M1507.3.R303.5 Opening location.
+### R303.4 Mechanical ventilation.
 
+
+Where the air infiltration rate of a dwelling unit is 5 air changes per hour or less where tested with a blower door at a pressure of 0.2 inch w.c (50 Pa) in accordance with Section N1102.4.1.2, the dwelling unit shall be provided with whole-house mechanical ventilation in accordance with Section M1507.3.R303.5 Opening location.
 
 Outdoor intake and exhaust openings shall be located in accordance with Sections R303.5.1 and R303.5.2.
 
 
-### R303.5.1 Intake openings.Mechanical and gravity outdoor air intake openings shall be located not less than 10 feet (3048 mm) from any hazardous or noxious contaminant, such as vents, chimneys, plumbing vents, streets, alleys, parking lots and loading docks.
+### R303.5.1 Intake openings.
 
+
+Mechanical and gravity outdoor air intake openings shall be located not less than 10 feet (3048 mm) from any hazardous or noxious contaminant, such as vents, chimneys, plumbing vents, streets, alleys, parking lots and loading docks.
 
 For the purpose of this section, the exhaust from dwelling unit toilet rooms, bathrooms and kitchens shall not be considered as hazardous or noxious.
 
@@ -3033,8 +3087,10 @@ Exhaust air shall not be directed onto walkways.
 Air exhaust and intake openings that terminate outdoors shall be protected with corrosion-resistant screens, louvers or grilles having an opening size of not less than 1/4 inch (6 mm) and a maximum opening size of 1/2 inch (13 mm), in any dimension. Openings shall be protected against local weather conditions. Outdoor air exhaust and intake openings shall meet the provisions for exterior wall opening protectives in accordance with this code.
 
 
-### R303.7 Interior stairway illumination.Interior stairways shall be provided with an artificial light source to illuminate the landings and treads. The light source shall be capable of illuminating treads and landings to levels of not less than 1 foot-candle (11 lux) as measured at the center of treads and landings. There shall be a wall switch at each floor level to control the light source where the stairway has six or more risers.
+### R303.7 Interior stairway illumination.
 
+
+Interior stairways shall be provided with an artificial light source to illuminate the landings and treads. The light source shall be capable of illuminating treads and landings to levels of not less than 1 foot-candle (11 lux) as measured at the center of treads and landings. There shall be a wall switch at each floor level to control the light source where the stairway has six or more risers.
 
 Exception: A switch is not required where remote, central or automatic control of lighting is provided.R303.8 Exterior stairway illumination.Exterior stairways shall be provided with an artificial light source located at the top landing of the stairway. Exterior stairways providing access to a basement from the outdoor grade level shall be provided with an artificial light source located at the bottom landing of the stairway.R303.9 Required glazed openings.
 
@@ -3074,8 +3130,10 @@ MINIMUM ROOM AREAS
 ES
 
 
-### R304.1 Minimum area.Habitable rooms shall have a floor area of not less than 70 square feet (6.5 m2).
+### R304.1 Minimum area.
 
+
+Habitable rooms shall have a floor area of not less than 70 square feet (6.5 m2).
 
 Exception: Kitchens.R304.2 Minimum dimensions.Habitable rooms shall be not less than 7 feet (2134 mm) in any horizontal dimension.
 
@@ -3088,8 +3146,10 @@ Portions of a room with a sloping ceiling measuring less than 5 feet (1524 mm) o
 
 CEILING HEIGHT
 
-### R305.1 Minimum height.Habitable space, hallways and portions of basements containing these spaces shall have a ceiling height of not less than 7 feet (2134 mm). Bathrooms, toilet rooms and laundry rooms shall have a ceiling height of not less than 6 feet 8 inches (2032 mm).
+### R305.1 Minimum height.
 
+
+Habitable space, hallways and portions of basements containing these spaces shall have a ceiling height of not less than 7 feet (2134 mm). Bathrooms, toilet rooms and laundry rooms shall have a ceiling height of not less than 6 feet 8 inches (2032 mm).
 
 Exceptions:
 
@@ -3334,8 +3394,10 @@ Exceptions:
 Glazing in guards and railings, including structural baluster panels and nonstructural in-fill panels, regardless of area or height above a walking surface shall be considered to be a hazardous location.
 
 
-### R308.4.5 Glazing and wet surfaces.Glazing in walls, enclosures or fences containing or facing hot tubs, spas, whirlpools, saunas, steam rooms, bathtubs, showers and indoor or outdoor swimming pools where the bottom exposed edge of the glazing is less than 60 inches (1524 mm) measured vertically above any standing or walking surface shall be considered to be a hazardous location. This shall apply to single glazing and each pane in multiple glazing.
+### R308.4.5 Glazing and wet surfaces.
 
+
+Glazing in walls, enclosures or fences containing or facing hot tubs, spas, whirlpools, saunas, steam rooms, bathtubs, showers and indoor or outdoor swimming pools where the bottom exposed edge of the glazing is less than 60 inches (1524 mm) measured vertically above any standing or walking surface shall be considered to be a hazardous location. This shall apply to single glazing and each pane in multiple glazing.
 
 Exception: Glazing that is more than 60 inches (1524 mm), measured horizontally and in a straight line, from the water’s edge of a bathtub, hot tub, spa, whirlpool or swimming pool or from the edge of a shower, sauna or steam room.R308.4.6 Glazing adjacent to stairs and ramps.Glazing where the bottom exposed edge of the glazing is less than 36 inches (914 mm) above the plane of the adjacent walking surface of stairways, landings between flights of stairs and ramps shall be considered to be a hazardous location.
 
@@ -3436,8 +3498,10 @@ Unit skylights installed in a roof with a pitch flatter than three units vertica
 Unit skylights and tubular daylighting devices shall be tested by an approved independent laboratory, and bear a label identifying manufacturer, performance grade rating and approved inspection agency to indicate compliance with the requirements of AAMA/WDMA/CSA 101/I.S.2/A440.
 
 
-### R308.6.9.1 Comparative analysis for glass-glazed unit skylights.Structural wind load design pressures for glass-glazed unit skylights different than the size tested in accordance with Section R308.6.9 shall be permitted to be different than the design value of the tested unit where determined in accordance with one of the following comparative analysis methods:
+### R308.6.9.1 Comparative analysis for glass-glazed unit skylights.
 
+
+Structural wind load design pressures for glass-glazed unit skylights different than the size tested in accordance with Section R308.6.9 shall be permitted to be different than the design value of the tested unit where determined in accordance with one of the following comparative analysis methods:
 
 1.	Structural wind load design pressures for glass-glazed unit skylights smaller than the size tested in accordance with Section R308.6.9 shall be permitted to be higher than the design value of the tested unit provided that such higher pressures are determined by accepted engineering analysis. Components of the smaller unit shall be the same as those of the tested unit. Such calculated design pressures shall be validated by an additional test of the glass-glazed unit skylight having the highest allowable design pressure.
 
@@ -3585,8 +3649,10 @@ Exception: A drainage system for bulkhead enclosures is not required where the f
 Bars, grilles, covers, screens or similar devices are permitted to be placed over emergency escape and rescue openings, bulkhead enclosures, or window wells that serve such openings, provided that the minimum net clear opening size complies with Sections R310.1.1 to R310.2.3, and such devices shall be releasable or removable from the inside without the use of a key, tool, special knowledge or force greater than that required for the normal operation of the escape and rescue opening.
 
 
-### R310.5 Dwelling additions.Where dwelling additions occur that contain sleeping rooms, an emergency escape and rescue opening shall be provided in each new sleeping room. Where dwelling additions occur that have basements, an emergency escape and rescue opening shall be provided in the new basement.
+### R310.5 Dwelling additions.
 
+
+Where dwelling additions occur that contain sleeping rooms, an emergency escape and rescue opening shall be provided in each new sleeping room. Where dwelling additions occur that have basements, an emergency escape and rescue opening shall be provided in the new basement.
 
 Exceptions:
 
@@ -3600,8 +3666,10 @@ MEANS OF EGRESS
 ES
 
 
-### R311.1 Means of egress.Dwellings shall be provided with a means of egress in accordance with this section. The means of egress shall provide a continuous and unobstructed path of vertical and horizontal egress travel from all portions of the dwelling to the required egress door without requiring travel through a garage. The required egress door shall open directly into a public way or to a yard or court that opens to a public way.R311.2 Egress door.
+### R311.1 Means of egress.
 
+
+Dwellings shall be provided with a means of egress in accordance with this section. The means of egress shall provide a continuous and unobstructed path of vertical and horizontal egress travel from all portions of the dwelling to the required egress door without requiring travel through a garage. The required egress door shall open directly into a public way or to a yard or court that opens to a public way.R311.2 Egress door.
 
 Not less than one egress door shall be provided for each dwelling unit. The egress door shall be side-hinged, and shall provide a clear width of not less than 32 inches (813 mm) where measured between the face of the door and the stop, with the door open 90 degrees (1.57 rad). The clear height of the door opening shall be not less than 78 inches (1981 mm) in height measured from the top of the threshold to the bottom of the stop. Other doors shall not be required to comply with these minimum dimensions. Egress doors shall be readily openable from inside the dwelling without the use of a key or special knowledge or effort.
 
@@ -3624,8 +3692,10 @@ Exception: The landing or floor on the exterior side shall be not more than 73/4
 Where exterior landings or floors serving the required egress door are not at grade, they shall be provided with access to grade by means of a ramp in accordance with Section R311.8 or a stairway in accordance with Section R311.7.
 
 
-### R311.3.2 Floor elevations for other exterior doors.Doors other than the required egress door shall be provided with landings or floors not more than 73/4 inches (196 mm) below the top of the threshold.
+### R311.3.2 Floor elevations for other exterior doors.
 
+
+Doors other than the required egress door shall be provided with landings or floors not more than 73/4 inches (196 mm) below the top of the threshold.
 
 Exception: A top landing is not required where a stairway of not more than two risers is located on the exterior side of the door, provided that the door does not swing over the stairway.R311.3.3 Storm and screen doors.
 
@@ -3664,8 +3734,10 @@ Stairways shall be not less than 36 inches (914 mm) in clear width at all points
 Exception: The width of spiral stairways shall be in accordance with Section R311.7.10.1.
 
 
-### R311.7.2 Headroom.The headroom in stairways shall be not less than 6 feet 8 inches (2032 mm) measured vertically from the sloped line adjoining the tread nosing or from the floor surface of the landing or platform on that portion of the stairway.
+### R311.7.2 Headroom.
 
+
+The headroom in stairways shall be not less than 6 feet 8 inches (2032 mm) measured vertically from the sloped line adjoining the tread nosing or from the floor surface of the landing or platform on that portion of the stairway.
 
 Exceptions:
 
@@ -3682,8 +3754,10 @@ The walkline across winder treads shall be concentric to the curved direction of
 Stair treads and risers shall meet the requirements of this section. For the purposes of this section, dimensions and dimensioned surfaces shall be exclusive of carpets, rugs or runners.
 
 
-### R311.7.5.1 Risers.The riser height shall be not more than 73/4 inches (196 mm). The riser shall be measured vertically between leading edges of the adjacent treads. The greatest riser height within any flight of stairs shall not exceed the smallest by more than 3/8 inch (9.5 mm). Risers shall be vertical or sloped from the underside of the nosing of the tread above at an angle not more than 30 degrees (0.51 rad) from the vertical. Open risers are permitted provided that the openings located more than 30 inches (762 mm), as measured vertically, to the floor or grade below do not permit the passage of a 4-inch-diameter (102 mm) sphere.
+### R311.7.5.1 Risers.
 
+
+The riser height shall be not more than 73/4 inches (196 mm). The riser shall be measured vertically between leading edges of the adjacent treads. The greatest riser height within any flight of stairs shall not exceed the smallest by more than 3/8 inch (9.5 mm). Risers shall be vertical or sloped from the underside of the nosing of the tread above at an angle not more than 30 degrees (0.51 rad) from the vertical. Open risers are permitted provided that the openings located more than 30 inches (762 mm), as measured vertically, to the floor or grade below do not permit the passage of a 4-inch-diameter (102 mm) sphere.
 
 Exceptions:
 
@@ -3694,8 +3768,10 @@ Exceptions:
 The tread depth shall be not less than 10 inches (254 mm). The tread depth shall be measured horizontally between the vertical planes of the foremost projection of adjacent treads and at a right angle to the tread’s leading edge. The greatest tread depth within any flight of stairs shall not exceed the smallest by more than 3/8 inch (9.5 mm).
 
 
-### R311.7.5.2.1 Winder treads.Winder treads shall have a tread depth of not less than 10 inches (254 mm) measured between the vertical planes of the foremost projection of adjacent treads at the intersections with the walkline. Winder treads shall have a tread depth of not less than 6 inches (152 mm) at any point within the clear width of the stair. Within any flight of stairs, the largest winder tread depth at the walkline shall not exceed the smallest winder tread by more than 3/8 inch (9.5 mm). Consistently shaped winders at the walkline shall be allowed within the same flight of stairs as rectangular treads and do not have to be within 3/8 inch (9.5 mm) of the rectangular tread depth.
+### R311.7.5.2.1 Winder treads.
 
+
+Winder treads shall have a tread depth of not less than 10 inches (254 mm) measured between the vertical planes of the foremost projection of adjacent treads at the intersections with the walkline. Winder treads shall have a tread depth of not less than 6 inches (152 mm) at any point within the clear width of the stair. Within any flight of stairs, the largest winder tread depth at the walkline shall not exceed the smallest winder tread by more than 3/8 inch (9.5 mm). Consistently shaped winders at the walkline shall be allowed within the same flight of stairs as rectangular treads and do not have to be within 3/8 inch (9.5 mm) of the rectangular tread depth.
 
 Exception: The tread depth at spiral stairways shall be in accordance with Section R311.7.10.1.R311.7.5.3 Nosings.The radius of curvature at the nosing shall be not greater than 9/16 inch (14 mm). A nosing projection not less than 3/4 inch (19 mm) and not more than 11/4 inches (32 mm) shall be provided on stairways with solid risers. The greatest nosing projection shall not exceed the smallest nosing projection by more than 3/8 inch (9.5 mm) between two stories, including the nosing at the level of floors and landings. Beveling of nosings shall not exceed 1/2 inch (12.7 mm).
 
@@ -3718,8 +3794,10 @@ The walking surface of treads and landings of stairways shall be sloped not stee
 Handrails shall be provided on not less than one side of each continuous run of treads or flight with four or more risers.
 
 
-### R311.7.8.1 Height.Handrail height, measured vertically from the sloped plane adjoining the tread nosing, or finish surface of ramp slope, shall be not less than 34 inches (864 mm) and not more than 38 inches (965 mm).
+### R311.7.8.1 Height.
 
+
+Handrail height, measured vertically from the sloped plane adjoining the tread nosing, or finish surface of ramp slope, shall be not less than 34 inches (864 mm) and not more than 38 inches (965 mm).
 
 Exceptions:
 
@@ -3746,20 +3824,26 @@ Required handrails shall be of one of the following types or provide equivalent 
 2.	Type II. Handrails with a perimeter greater than 61/4 inches (160 mm) shall have a graspable finger recess area on both sides of the profile. The finger recess shall begin within a distance of 3/4 inch (19 mm) measured vertically from the tallest portion of the profile and achieve a depth of not less than 5/16 inch (8 mm) within 7/8 inch (22 mm) below the widest portion of the profile. This required depth shall continue for not less than 3/8 inch (10 mm) to a level that is not less than 13/4 inches (45 mm) below the tallest portion of the profile. The width of the handrail above the recess shall be not less than 11/4 inches (32 mm) and not more than 23/4 inches (70 mm). Edges shall have a radius of not less than 0.01 inch (0.25 mm).
 
 
-### R311.7.8.4 Exterior plastic composite handrails.Plastic composite exterior handrails shall comply with the requirements of Section R507.3.R311.7.9 Illumination.Stairways shall be provided with illumination in accordance with Section R303.7.R311.7.10 Special stairways.
+### R311.7.8.4 Exterior plastic composite handrails.
 
+
+Plastic composite exterior handrails shall comply with the requirements of Section R507.3.R311.7.9 Illumination.Stairways shall be provided with illumination in accordance with Section R303.7.R311.7.10 Special stairways.
 
 Spiral stairways and bulkhead enclosure stairways shall comply with the requirements of Section R311.7 except as specified in Sections R311.7.10.1 and R311.7.10.2.
 
 
-### R311.7.10.1 Spiral stairways.Spiral stairways are permitted, provided that the clear width at and below the handrail is not less than 26 inches (660 mm) and the walkline radius is not greater than 241/2 inches (622 mm). Each tread shall have a depth of not less than 63/4 inches (171 mm) at the walkline. All treads shall be identical, and the rise shall be not more than 91/2 inches (241 mm). Headroom shall be not less than 6 feet 6 inches (1982 mm).R311.7.10.2 Bulkhead enclosure stairways.
+### R311.7.10.1 Spiral stairways.
 
+
+Spiral stairways are permitted, provided that the clear width at and below the handrail is not less than 26 inches (660 mm) and the walkline radius is not greater than 241/2 inches (622 mm). Each tread shall have a depth of not less than 63/4 inches (171 mm) at the walkline. All treads shall be identical, and the rise shall be not more than 91/2 inches (241 mm). Headroom shall be not less than 6 feet 6 inches (1982 mm).R311.7.10.2 Bulkhead enclosure stairways.
 
 Stairways serving bulkhead enclosures, not part of the required building egress, providing access from the outside grade level to the basement shall be exempt from the requirements of Sections R311.3 and R311.7 where the height from the basement finished floor level to grade adjacent to the stairway is not more than 8 feet (2438 mm) and the grade level opening to the stairway is covered by a bulkhead enclosure with hinged doors or other approved means.
 
 
-### R311.7.11 Alternating tread devices.Alternating tread devices shall not be used as an element of a means of egress. Alternating tread devices shall be permitted provided that the required means of egress stairway or ramp serves the same space at each adjoining level or where a means of egress is not required. The clear width at and below the handrails shall be not less than 20 inches (508 mm).R311.7.11.1 Treads of alternating tread devices.
+### R311.7.11 Alternating tread devices.
 
+
+Alternating tread devices shall not be used as an element of a means of egress. Alternating tread devices shall be permitted provided that the required means of egress stairway or ramp serves the same space at each adjoining level or where a means of egress is not required. The clear width at and below the handrails shall be not less than 20 inches (508 mm).R311.7.11.1 Treads of alternating tread devices.
 
 Alternating tread devices shall have a tread depth of not less than 5 inches (127 mm), a projected tread depth of not less than 81/2 inches (216 mm), a tread width of not less than 7 inches (178 mm) and a riser height of not more than 91/2 inches (241 mm). The tread depth shall be measured horizontally between the vertical planes of the foremost projections of adjacent treads. The riser height shall be measured vertically between the leading edges of adjacent treads. The riser height and tread depth provided shall result in an angle of ascent from the horizontal of between 50 and 70 degrees (0.87 and 1.22 rad). The initial tread of the device shall begin at the same elevation as the platform, landing or floor surface.
 
@@ -3791,8 +3875,10 @@ Handrails shall be provided on both sides of ships ladders and shall comply with
 ### R311.8 Ramps.
 
 
-### R311.8.1 Maximum slope.Ramps serving the egress door required by Section R311.2 shall have a slope of not more than 1 unit vertical in 12 units horizontal (8.3-percent slope). All other ramps shall have a maximum slope of 1 unit vertical in 8 units horizontal (12.5 percent).
+### R311.8.1 Maximum slope.
 
+
+Ramps serving the egress door required by Section R311.2 shall have a slope of not more than 1 unit vertical in 12 units horizontal (8.3-percent slope). All other ramps shall have a maximum slope of 1 unit vertical in 8 units horizontal (12.5 percent).
 
 Exception: Where it is technically infeasible to comply because of site constraints, ramps shall have a slope of not more than 1 unit vertical in 8 units horizontal (12.5 percent).R311.8.2 Landings required.There shall be a floor or landing at the top and bottom of each ramp, where doors open onto ramps, and where ramps change directions. The width of the landing perpendicular to the ramp slope shall be not less than 36 inches (914 mm).R311.8.3 Handrails required.
 
@@ -3836,8 +3922,10 @@ Guards shall be provided in accordance with Sections R312.1.1 through R312.1.4.
 Guards shall be located along open-sided walking surfaces, including stairs, ramps and landings, that are located more than 30 inches (762 mm) measured vertically to the floor or grade below at any point within 36 inches (914 mm) horizontally to the edge of the open side. Insect screening shall not be considered as a guard.
 
 
-### R312.1.2 Height.Required guards at open-sided walking surfaces, including stairs, porches, balconies or landings, shall be not less than 36 inches (914 mm) in height as measured vertically above the adjacent walking surface or the line connecting the leading edges of the treads.
+### R312.1.2 Height.
 
+
+Required guards at open-sided walking surfaces, including stairs, porches, balconies or landings, shall be not less than 36 inches (914 mm) in height as measured vertically above the adjacent walking surface or the line connecting the leading edges of the treads.
 
 Exceptions:
 
@@ -3854,14 +3942,18 @@ Exceptions:
 2.	Guards on the open side of stairs shall not have openings that allow passage of a sphere 43/8 inches (111 mm) in diameter.
 
 
-### R312.1.4 Exterior plastic composite guards.Plastic composite exterior guards shall comply with the requirements of Section R317.4.R312.2 Window fall protection.
+### R312.1.4 Exterior plastic composite guards.
 
+
+Plastic composite exterior guards shall comply with the requirements of Section R317.4.R312.2 Window fall protection.
 
 Window fall protection shall be provided in accordance with Sections R312.2.1 and R312.2.2.
 
 
-### R312.2.1 Window sills.In dwelling units, where the top of the sill of an operable window opening is located less than 24 inches (610 mm) above the finished floor and greater than 72 inches (1829 mm) above the finished grade or other surface below on the exterior of the building, the operable window shall comply with one of the following:
+### R312.2.1 Window sills.
 
+
+In dwelling units, where the top of the sill of an operable window opening is located less than 24 inches (610 mm) above the finished floor and greater than 72 inches (1829 mm) above the finished grade or other surface below on the exterior of the building, the operable window shall comply with one of the following:
 
 1.Operable windows with openings that will not allow a 4-inch-diameter (102 mm) sphere to pass through the opening where the opening is in its largest opened position.
 
@@ -3878,8 +3970,10 @@ An automatic residential fire sprinkler system shall be installed in townhouses.
 Exception: An automatic residential fire sprinkler system shall not be required where additions or alterations are made to existing townhouses that do not have an automatic residential fire sprinkler system installed.
 
 
-### R313.1.1 Design and installation.Automatic residential fire sprinkler systems for townhouses shall be designed and installed in accordance with Section P2904 or NFPA 13D.R313.2 One- and two-family dwellings automatic fire systems.
+### R313.1.1 Design and installation.
 
+
+Automatic residential fire sprinkler systems for townhouses shall be designed and installed in accordance with Section P2904 or NFPA 13D.R313.2 One- and two-family dwellings automatic fire systems.
 
 An automatic residential fire sprinkler system shall be installed in one- and two-family dwellings.
 
@@ -3943,8 +4037,10 @@ Smoke alarms shall be installed in the following locations:
 4.	Smoke alarms shall be installed not less than 3 feet (914 mm) horizontally from the door or opening of a bathroom that contains a bathtub or shower unless this would prevent placement of a smoke alarm required by Section R314.3.
 
 
-### R314.3.1 Installation near cooking appliances.Smoke alarms shall not be installed in the following locations unless this would prevent placement of a smoke alarm in a location required by Section R314.3.
+### R314.3.1 Installation near cooking appliances.
 
+
+Smoke alarms shall not be installed in the following locations unless this would prevent placement of a smoke alarm in a location required by Section R314.3.
 
 1.	Ionization smoke alarms shall not be installed less than 20 feet (6096 mm) horizontally from a permanently installed cooking appliance.
 
@@ -4070,8 +4166,10 @@ Exceptions:
 2.	Carbon monoxide alarms installed in accordance with Section R315.2.2 shall be permitted to be battery powered.
 
 
-### R315.6 Carbon monoxide detection systems.Carbon monoxide detection systems shall be permitted to be used in lieu of carbon monoxide alarms and shall comply with Sections R315.6.1 through R315.6.4.R315.6.1 General.
+### R315.6 Carbon monoxide detection systems.
 
+
+Carbon monoxide detection systems shall be permitted to be used in lieu of carbon monoxide alarms and shall comply with Sections R315.6.1 through R315.6.4.R315.6.1 General.
 
 Household carbon monoxide detection systems shall comply with NFPA 720. Carbon monoxide detectors shall be listed in accordance with UL 2075.
 
@@ -4135,8 +4233,10 @@ The thermal barrier specified in Section R316.4 is not required in a masonry or 
 The thermal barrier specified in Section R316.4 is not required where the foam plastic in a roof assembly or under a roof covering is installed in accordance with the code and the manufacturer’s instructions and is separated from the interior of the building by tongue-and-groove wood planks or wood structural panel sheathing, in accordance with Section R803, that is not less than 15/32 inch (11.9 mm) thick bonded with exterior glue, identified as Exposure 1 and with edges supported by blocking or tongue-and-groove joints or an equivalent material. The smoke-developed index for roof applications shall not be limited.
 
 
-### R316.5.3 Attics.The thermal barrier specified in Section R316.4 is not required where all of the following apply:
+### R316.5.3 Attics.
 
+
+The thermal barrier specified in Section R316.4 is not required where all of the following apply:
 
 1.	Attic access is required by Section R807.1.
 
@@ -4229,8 +4329,10 @@ The thermal barrier specified in Section R316.4 is not required for exposed foam
 Foam plastics shall be permitted as interior finish where approved in accordance with Section R316.6. Foam plastics that are used as an interior finish shall meet the flame spread index and smoke-developed index requirements of Sections R302.9.1 and R302.9.2.
 
 
-### R316.5.11 Sill plates and headers.Foam plastic shall be permitted to be spray applied to sill plates and headers or installed in the perimeter joist space without the thermal barrier specified in Section R316.4 subject to all of the following:
+### R316.5.11 Sill plates and headers.
 
+
+Foam plastic shall be permitted to be spray applied to sill plates and headers or installed in the perimeter joist space without the thermal barrier specified in Section R316.4 subject to all of the following:
 
 1.	The thickness of the foam plastic shall be not more than 31/4 inches (83 mm).
 
@@ -4241,14 +4343,18 @@ Foam plastics shall be permitted as interior finish where approved in accordance
 The thermal barrier specified in Section R316.4 is not required to be installed on the walking surface of a structural floor system that contains foam plastic insulation when the foam plastic is covered by not more than a nominal 1/2-inch-thick (12.7 mm) wood structural panel or equivalent. The thermal barrier specified in Section R316.4 is required on the underside of the structural floor system that contains foam plastic insulation when the underside of the structural floor system is exposed to the interior of the building.
 
 
-### R316.6 Specific approval.Foam plastic not meeting the requirements of Sections R316.3 through R316.5 shall be specifically approved on the basis of one of the following approved tests: NFPA 286 with the acceptance criteria of Section R302.9.4, FM 4880, UL 1040 or UL 1715, or fire tests related to actual end-use configurations. Approval shall be based on the actual end-use configuration and shall be performed on the finished foam plastic assembly in the maximum thickness intended for use. Assemblies tested shall include seams, joints and other typical details used in the installation of the assembly and shall be tested in the manner intended for use.R316.7 Termite damage.
+### R316.6 Specific approval.
 
+
+Foam plastic not meeting the requirements of Sections R316.3 through R316.5 shall be specifically approved on the basis of one of the following approved tests: NFPA 286 with the acceptance criteria of Section R302.9.4, FM 4880, UL 1040 or UL 1715, or fire tests related to actual end-use configurations. Approval shall be based on the actual end-use configuration and shall be performed on the finished foam plastic assembly in the maximum thickness intended for use. Assemblies tested shall include seams, joints and other typical details used in the installation of the assembly and shall be tested in the manner intended for use.R316.7 Termite damage.
 
 The use of foam plastics in areas of “very heavy” termite infestation probability shall be in accordance with Section R318.4.
 
 
-### R316.8 Wind resistance.Foam plastic insulation complying with ASTM C 578 and ASTM C 1289 and used as exterior wall sheathing on framed wall assemblies shall comply with SBCA FS 100 for wind pressure resistance unless installed directly over a sheathing material that is separately capable of resisting the wind load or otherwise exempted from the scope of SBCA FS 100.SECTION R317
+### R316.8 Wind resistance.
 
+
+Foam plastic insulation complying with ASTM C 578 and ASTM C 1289 and used as exterior wall sheathing on framed wall assemblies shall comply with SBCA FS 100 for wind pressure resistance unless installed directly over a sheathing material that is separately capable of resisting the wind load or otherwise exempted from the scope of SBCA FS 100.SECTION R317
 PROTECTION OF WOOD AND WOOD-BASED
 PRODUCTS AGAINST DECAY
 
@@ -4347,8 +4453,10 @@ The required quality mark on each piece of pressure-preservative-treated lumber 
 Exception: Quality marks on lumber less than 1 inch (25 mm) nominal thickness, or lumber less than nominal 1 inch by 5 inches (25 mm by 127 mm) or 2 inches by 4 inches (51 mm by 102 mm) or lumber 36 inches (914 mm) or less in length shall be applied by stamping the faces of exterior pieces or by end labeling not less than 25 percent of the pieces of a bundled unit.
 
 
-### R317.3 Fasteners and connectors in contact with preservative-treated and fire-retardant-treated wood.Fasteners, including nuts and washers, and connectors in contact with preservative-treated wood and fire-retardant-treated wood shall be in accordance with this section. The coating weights for zinc-coated fasteners shall be in accordance with ASTM A 153. Stainless steel driven fasteners shall be in accordance with the material requirements of ASTM F 1667.R317.3.1 Fasteners for preservative-treated wood.
+### R317.3 Fasteners and connectors in contact with preservative-treated and fire-retardant-treated wood.
 
+
+Fasteners, including nuts and washers, and connectors in contact with preservative-treated wood and fire-retardant-treated wood shall be in accordance with this section. The coating weights for zinc-coated fasteners shall be in accordance with ASTM A 153. Stainless steel driven fasteners shall be in accordance with the material requirements of ASTM F 1667.R317.3.1 Fasteners for preservative-treated wood.
 
 Fasteners, including nuts and washers, for preservative-treated wood shall be of hot-dipped, zinc-coated galvanized steel, stainless steel, silicon bronze or copper. Coating types and weights for connectors in contact with preservative-treated wood shall be in accordance with the connector manufacturer’s recommendations. In the absence of manufacturer’s recommendations, a minimum of ASTM A 653 type G185 zinc-coated galvanized steel, or equivalent, shall be used.
 
@@ -4379,8 +4487,10 @@ Fasteners, including nuts and washers, for fire-retardant-treated wood used in e
 Fasteners, including nuts and washers, for fire-retardant-treated wood used in interior locations shall be in accordance with the manufacturer’s recommendations. In the absence of the manufacturer’s recommendations, Section R317.3.3 shall apply.
 
 
-### R317.4 Plastic composites.Plastic composite exterior deck boards, stair treads, guards and handrails containing wood, cellulosic or other biodegradable materials shall comply with the requirements of Section R507.3.
+### R317.4 Plastic composites.
 
+
+Plastic composite exterior deck boards, stair treads, guards and handrails containing wood, cellulosic or other biodegradable materials shall comply with the requirements of Section R507.3.
 
 ➡SECTION R318
 PROTECTION AGAINST SUBTERRANEAN TERMITES
@@ -4388,8 +4498,10 @@ PROTECTION AGAINST SUBTERRANEAN TERMITES
 ES
 
 
-### R318.1 Subterranean termite control methods.In areas subject to damage from termites as indicated by Table R301.2(1), methods of protection shall be one, or a combination, of the following methods:
+### R318.1 Subterranean termite control methods.
 
+
+In areas subject to damage from termites as indicated by Table R301.2(1), methods of protection shall be one, or a combination, of the following methods:
 
 1.Chemical termiticide treatment in accordance with Section R318.2.
 
@@ -4442,12 +4554,16 @@ Exceptions:
 
 SITE ADDRESS
 
-### R319.1 Address identification.Buildings shall be provided with approved address identification. The address identification shall be legible and placed in a position that is visible from the street or road fronting the property. Address identification characters shall contrast with their background. Address numbers shall be Arabic numbers or alphabetical letters. Numbers shall not be spelled out. Each character shall be not less than 4 inches (102 mm) in height with a stroke width of not less than 0.5 inch (12.7 mm). Where required by the fire code official, address identification shall be provided in additional approved locations to facilitate emergency response. Where access is by means of a private road and the building address cannot be viewed from the public way, a monument, pole or other sign or means shall be used to identify the structure. Address identification shall be maintained.SECTION R320
+### R319.1 Address identification.
 
+
+Buildings shall be provided with approved address identification. The address identification shall be legible and placed in a position that is visible from the street or road fronting the property. Address identification characters shall contrast with their background. Address numbers shall be Arabic numbers or alphabetical letters. Numbers shall not be spelled out. Each character shall be not less than 4 inches (102 mm) in height with a stroke width of not less than 0.5 inch (12.7 mm). Where required by the fire code official, address identification shall be provided in additional approved locations to facilitate emergency response. Where access is by means of a private road and the building address cannot be viewed from the public way, a monument, pole or other sign or means shall be used to identify the structure. Address identification shall be maintained.SECTION R320
 ACCESSIBILITY
 
-### R320.1 Scope.Where there are four or more dwelling units or sleeping units in a single structure, the provisions of Chapter 11 of the International Building Code for Group R-3 shall apply.R320.1.1 Guestrooms.A dwelling with guestrooms shall comply with the provisions of Chapter 11 of the International Building Code for Group R-3. For the purpose of applying the requirements of Chapter 11 of the International Building Code, guestrooms shall be considered to be sleeping units.
+### R320.1 Scope.
 
+
+Where there are four or more dwelling units or sleeping units in a single structure, the provisions of Chapter 11 of the International Building Code for Group R-3 shall apply.R320.1.1 Guestrooms.A dwelling with guestrooms shall comply with the provisions of Chapter 11 of the International Building Code for Group R-3. For the purpose of applying the requirements of Chapter 11 of the International Building Code, guestrooms shall be considered to be sleeping units.
 
 Exception: Owner-occupied lodging houses with five or fewer guestrooms constructed in accordance with the International Residential Code are not required to be accessible.SECTION R321
 ELEVATORS AND PLATFORM LIFTS
@@ -4477,8 +4593,10 @@ FLOOD-RESISTANT CONSTRUCTION
 ES
 
 
-### R322.1 General.Buildings and structures constructed in whole or in part in flood hazard areas, including A or V Zones and Coastal A Zones, as established in Table R301.2(1), and substantial improvement and restoration of substantial damage of buildings and structures in flood hazard areas, shall be designed and constructed in accordance with the provisions contained in this section. Buildings and structures that are located in more than one flood hazard area shall comply with the provisions associated with the most restrictive flood hazard area. Buildings and structures located in whole or in part in identified floodways shall be designed and constructed in accordance with ASCE 24.R322.1.1 Alternative provisions.As an alternative to the requirements in Section R322, ASCE 24 is permitted subject to the limitations of this code and the limitations therein.R322.1.2 Structural systems.
+### R322.1 General.
 
+
+Buildings and structures constructed in whole or in part in flood hazard areas, including A or V Zones and Coastal A Zones, as established in Table R301.2(1), and substantial improvement and restoration of substantial damage of buildings and structures in flood hazard areas, shall be designed and constructed in accordance with the provisions contained in this section. Buildings and structures that are located in more than one flood hazard area shall comply with the provisions associated with the most restrictive flood hazard area. Buildings and structures located in whole or in part in identified floodways shall be designed and constructed in accordance with ASCE 24.R322.1.1 Alternative provisions.As an alternative to the requirements in Section R322, ASCE 24 is permitted subject to the limitations of this code and the limitations therein.R322.1.2 Structural systems.
 
 Structural systems of buildings and structures shall be designed, connected and anchored to resist flotation, collapse or permanent lateral movement due to structural loads and stresses from flooding equal to the design flood elevation.
 
@@ -4515,16 +4633,20 @@ If design flood elevations are not specified, the building official is authorize
 In riverine flood hazard areas where design flood elevations are specified but floodways have not been designated, the applicant shall demonstrate that the effect of the proposed buildings and structures on design flood elevations, including fill, when combined with other existing and anticipated flood hazard area encroachments, will not increase the design flood elevation more than 1 foot (305 mm) at any point within the jurisdiction.
 
 
-### R322.1.5 Lowest floor.The lowest floor shall be the lowest floor of the lowest enclosed area, including basement, and excluding any unfinished flood-resistant enclosure that is useable solely for vehicle parking, building access or limited storage provided that such enclosure is not built so as to render the building or structure in violation of this section.R322.1.6 Protection of mechanical, plumbing and electrical systems.Electrical systems, equipment and components; heating, ventilating, air conditioning; plumbing appliances and plumbing fixtures; duct systems; and other service equipment shall be located at or above the elevation required in Section R322.2 or R322.3. If replaced as part of a substantial improvement, electrical systems, equipment and components; heating, ventilating, air conditioning and plumbing appliances and plumbing fixtures; duct systems; and other service equipment shall meet the requirements of this section. Systems, fixtures, and equipment and components shall not be mounted on or penetrate through walls intended to break away under flood loads.
+### R322.1.5 Lowest floor.
 
+
+The lowest floor shall be the lowest floor of the lowest enclosed area, including basement, and excluding any unfinished flood-resistant enclosure that is useable solely for vehicle parking, building access or limited storage provided that such enclosure is not built so as to render the building or structure in violation of this section.R322.1.6 Protection of mechanical, plumbing and electrical systems.Electrical systems, equipment and components; heating, ventilating, air conditioning; plumbing appliances and plumbing fixtures; duct systems; and other service equipment shall be located at or above the elevation required in Section R322.2 or R322.3. If replaced as part of a substantial improvement, electrical systems, equipment and components; heating, ventilating, air conditioning and plumbing appliances and plumbing fixtures; duct systems; and other service equipment shall meet the requirements of this section. Systems, fixtures, and equipment and components shall not be mounted on or penetrate through walls intended to break away under flood loads.
 
 Exception: Locating electrical systems, equipment and components; heating, ventilating, air conditioning; plumbing appliances and plumbing fixtures; duct systems; and other service equipment is permitted below the elevation required in Section R322.2 or R322.3 provided that they are designed and installed to prevent water from entering or accumulating within the components and to resist hydrostatic and hydrodynamic loads and stresses, including the effects of buoyancy, during the occurrence of flooding to the design flood elevation in accordance with ASCE 24. Electrical wiring systems are permitted to be located below the required elevation provided that they conform to the provisions of the electrical part of this code for wet locations.R322.1.7 Protection of water supply and sanitary sewage systems.
 
 New and replacement water supply systems shall be designed to minimize or eliminate infiltration of flood waters into the systems in accordance with the plumbing provisions of this code. New and replacement sanitary sewage systems shall be designed to minimize or eliminate infiltration of floodwaters into systems and discharges from systems into floodwaters in accordance with the plumbing provisions of this code and Chapter 3 of the International Private Sewage Disposal Code.
 
 
-### R322.1.8 Flood-resistant materials.Building materials and installation methods used for flooring and interior and exterior walls and wall coverings below the elevation required in Section R322.2 or R322.3 shall be flood damage-resistant materials that conform to the provisions of FEMA TB-2.
+### R322.1.8 Flood-resistant materials.
 
+
+Building materials and installation methods used for flooring and interior and exterior walls and wall coverings below the elevation required in Section R322.2 or R322.3 shall be flood damage-resistant materials that conform to the provisions of FEMA TB-2.
 
 ➡R322.1.9 Manufactured homes.The bottom of the frame of new and replacement manufactured homes on foundations that conform to the requirements of Section R322.2 or R322.3, as applicable, shall be elevated to or above the elevations specified in Section R322.2 (flood hazard areas including A Zones) or R322.3 in coastal high-hazard areas (V Zones and Coastal A Zones). The anchor and tie-down requirements of the applicable state or federal requirements shall apply. The foundation and anchorage of manufactured homes to be located in identified floodways shall be designed and constructed in accordance with ASCE 24.R322.1.10 As-built elevation documentation.
 
@@ -4583,8 +4705,10 @@ Exception: Unless designed in accordance with Section R404:
 For the purpose of this exception, unsupported height is the distance from the finished grade of the under-floor space to the top of the wall.
 
 
-### R322.2.4 Tanks.Underground tanks shall be anchored to prevent flotation, collapse and lateral movement under conditions of the base flood. Above-ground tanks shall be installed at or above the elevation required in Section R322.2.1 or shall be anchored to prevent flotation, collapse and lateral movement under conditions of the base flood.R322.3 Coastal high-hazard areas (including V Zones and Coastal A Zones, where designated).Areas that have been determined to be subject to wave heights in excess of 3 feet (914 mm) or subject to high-velocity wave action or wave-induced erosion shall be designated as coastal high-hazard areas. Flood hazard areas that have been designated as subject to wave heights between 11/2 feet (457 mm) and 3 feet (914 mm) or otherwise designated by the jurisdiction shall be designated as Coastal A Zones. Buildings and structures constructed in whole or in part in coastal high-hazard areas and coastal A Zones, where designated, shall be designed and constructed in accordance with Sections R322.3.1 through R322.3.7.R322.3.1 Location and site preparation.
+### R322.2.4 Tanks.
 
+
+Underground tanks shall be anchored to prevent flotation, collapse and lateral movement under conditions of the base flood. Above-ground tanks shall be installed at or above the elevation required in Section R322.2.1 or shall be anchored to prevent flotation, collapse and lateral movement under conditions of the base flood.R322.3 Coastal high-hazard areas (including V Zones and Coastal A Zones, where designated).Areas that have been determined to be subject to wave heights in excess of 3 feet (914 mm) or subject to high-velocity wave action or wave-induced erosion shall be designated as coastal high-hazard areas. Flood hazard areas that have been designated as subject to wave heights between 11/2 feet (457 mm) and 3 feet (914 mm) or otherwise designated by the jurisdiction shall be designated as Coastal A Zones. Buildings and structures constructed in whole or in part in coastal high-hazard areas and coastal A Zones, where designated, shall be designed and constructed in accordance with Sections R322.3.1 through R322.3.7.R322.3.1 Location and site preparation.
 
 1.	New buildings and buildings that are determined to be substantially improved pursuant to Section R105.3.1.1 shall be located landward of the reach of mean high tide.
 
@@ -4627,14 +4751,18 @@ EWalls and partitions are permitted below the elevated floor, provided that such
 Enclosed areas below the design flood elevation shall be used solely for parking of vehicles, building access or storage.
 
 
-### R322.3.5.1 Protection of building envelope.An exterior door that meets the requirements of Section R609 shall be installed at the top of stairs that provide access to the building and that are enclosed with walls designed to break away in accordance with Section R322.3.4.R322.3.6 Construction documents.
+### R322.3.5.1 Protection of building envelope.
 
+
+An exterior door that meets the requirements of Section R609 shall be installed at the top of stairs that provide access to the building and that are enclosed with walls designed to break away in accordance with Section R322.3.4.R322.3.6 Construction documents.
 
 The construction documents shall include documentation that is prepared and sealed by a registered design professional that the design and methods of construction to be used meet the applicable criteria of this section.
 
 
-### R322.3.7 Tanks.Underground tanks shall be anchored to prevent flotation, collapse and lateral movement under conditions of the base flood. Above-ground tanks shall be installed at or above the elevation required in Section R322.3.2. Where elevated on platforms, the platforms shall be cantilevered from or knee braced to the building or shall be supported on foundations that conform to the requirements of Section R322.3.SECTION R323
+### R322.3.7 Tanks.
 
+
+Underground tanks shall be anchored to prevent flotation, collapse and lateral movement under conditions of the base flood. Above-ground tanks shall be installed at or above the elevation required in Section R322.3.2. Where elevated on platforms, the platforms shall be cantilevered from or knee braced to the building or shall be supported on foundations that conform to the requirements of Section R322.3.SECTION R323
 STORM SHELTERS
 
 ### R323.1 General.
@@ -4896,8 +5024,10 @@ e.	See Section R402.2 for maximum cementitious materials content.
 f.	For garage floors with a steel-troweled finish, reduction of the total air content (percent by volume of concrete) to not less than 3 percent is permitted if the specified compressive strength of the concrete is increased to not less than 4,000 psi.
 
 
-### R402.2.1 Materials for concrete.Materials for concrete shall comply with the requirements of Section R608.5.1.R402.3 Precast concrete.
+### R402.2.1 Materials for concrete.
 
+
+Materials for concrete shall comply with the requirements of Section R608.5.1.R402.3 Precast concrete.
 
 Precast concrete foundations shall be designed in accordance with Section R404.5 and shall be installed in accordance with the provisions of this code and the manufacturer’s instructions.
 
@@ -4918,8 +5048,10 @@ Materials used to produce precast concrete foundations shall meet the following 
 5.	Grout used for bedding precast foundations placed upon concrete footings shall meet ASTM C 1107.
 
 
-### R402.4 Masonry.Masonry systems shall be designed and installed in accordance with this chapter and shall have a minimum specified compressive strength of 1,500 psi (10.3 MPa).SECTION R403
+### R402.4 Masonry.
 
+
+Masonry systems shall be designed and installed in accordance with this chapter and shall have a minimum specified compressive strength of 1,500 psi (10.3 MPa).SECTION R403
 FOOTINGS
 
 ES
@@ -5128,8 +5260,10 @@ FIGURE R403.1(3)
 PERMANENT WOOD FOUNDATION CRAWL SPACE SECTION
 
 
-### R403.1.1 Minimum size.The minimum width, W, and thickness, T, for concrete footings shall be in accordance with Tables R403.1(1) through R403.1(3) and Figure R403.1(1) or R403.1.3, as applicable. The footing width shall be based on the load-bearing value of the soil in accordance with Table R401.4.1. Footing projections, P, shall be not less than 2 inches (51 mm) and shall not exceed the thickness of the footing. Footing thickness and projection for fireplaces shall be in accordance with Section R1001.2. The size of footings supporting piers and columns shall be based on the tributary load and allowable soil pressure in accordance with Table R401.4.1. Footings for wood foundations shall be in accordance with the details set forth in Section R403.2, and Figures R403.1(2) and R403.1(3).
+### R403.1.1 Minimum size.
 
+
+The minimum width, W, and thickness, T, for concrete footings shall be in accordance with Tables R403.1(1) through R403.1(3) and Figure R403.1(1) or R403.1.3, as applicable. The footing width shall be based on the load-bearing value of the soil in accordance with Table R401.4.1. Footing projections, P, shall be not less than 2 inches (51 mm) and shall not exceed the thickness of the footing. Footing thickness and projection for fireplaces shall be in accordance with Section R1001.2. The size of footings supporting piers and columns shall be based on the tributary load and allowable soil pressure in accordance with Table R401.4.1. Footings for wood foundations shall be in accordance with the details set forth in Section R403.2, and Figures R403.1(2) and R403.1(3).
 
 ➡R403.1.2 Continuous footing in Seismic Design Categories D0, D1 and D2.Exterior walls of buildings located in Seismic Design Categories D0, D1 and D2 shall be supported by continuous solid or fully grouted masonry or concrete footings. Other footing materials or systems shall be designed in accordance with accepted engineering practice. All required interior braced wall panels in buildings located in Seismic Design Categories D0, D1 and D2 with plan dimensions greater than 50 feet (15 240 mm) shall be supported by continuous solid or fully grouted masonry or concrete footings in accordance with Section R403.1.3.4, except for two-story buildings in Seismic Design Category D2, in which all braced wall panels, interior and exterior, shall be supported on continuous foundations.
 
@@ -5164,8 +5298,10 @@ FIGURE R403.1.3
 REINFORCED CONCRETE FOOTINGS AND MASONRY AND CONCRETE STEM WALLS IN SDC D0, D1 AND D2a, b, c, d, e, f,
 
 
-### R403.1.3.1 Concrete stem walls with concrete footings.In Seismic Design Categories D0, D1 and D2 where a construction joint is created between a concrete footing and a concrete stem wall, a minimum of one No. 4 vertical bar shall be installed at not more than 4 feet (1219 mm) on center. The vertical bar shall have a standard hook and extend to the bottom of the footing and shall have support and cover as specified in Section R403.1.3.5.3 and extend a minimum of 14 inches (357 mm) into the stem wall. Standard hooks shall comply with Section R608.5.4.5. A minimum of one No. 4 horizontal bar shall be installed within 12 inches (305 mm) of the top of the stem wall and one No. 4 horizontal bar shall be located 3 to 4 inches (76 mm to 102 mm) from the bottom of the footing.R403.1.3.2 Masonry stem walls with concrete footings.In Seismic Design Categories D0, D1 and D2 where a masonry stem wall is supported on a concrete footing, a minimum of one No. 4 vertical bar shall be installed at not more than 4 feet (1219 mm) on center. The vertical bar shall have a standard hook and extend to the bottom of the footing and shall have support and cover as specified in Section R403.1.3.5.3 and extend a minimum of 14 inches (357 mm) into the stem wall. Standard hooks shall comply with Section R608.5.4.5. A minimum of one No. 4 horizontal bar shall be installed within 12 inches (305 mm) of the top of the wall and one No. 4 horizontal bar shall be located 3 to 4 inches (76 mm to 102 mm) from the bottom of the footing. Masonry stem walls shall be solid grouted.R403.1.3.3 Slabs-on-ground with turned-down footings.In Seismic Design Categories D0, D1 and D2, slabs on ground cast monolithically with turned-down footings shall have a minimum of one No. 4 bar at the top and the bottom of the footing or one No. 5 bar or two No. 4 bars in the middle third of the footing depth.
+### R403.1.3.1 Concrete stem walls with concrete footings.
 
+
+In Seismic Design Categories D0, D1 and D2 where a construction joint is created between a concrete footing and a concrete stem wall, a minimum of one No. 4 vertical bar shall be installed at not more than 4 feet (1219 mm) on center. The vertical bar shall have a standard hook and extend to the bottom of the footing and shall have support and cover as specified in Section R403.1.3.5.3 and extend a minimum of 14 inches (357 mm) into the stem wall. Standard hooks shall comply with Section R608.5.4.5. A minimum of one No. 4 horizontal bar shall be installed within 12 inches (305 mm) of the top of the stem wall and one No. 4 horizontal bar shall be located 3 to 4 inches (76 mm to 102 mm) from the bottom of the footing.R403.1.3.2 Masonry stem walls with concrete footings.In Seismic Design Categories D0, D1 and D2 where a masonry stem wall is supported on a concrete footing, a minimum of one No. 4 vertical bar shall be installed at not more than 4 feet (1219 mm) on center. The vertical bar shall have a standard hook and extend to the bottom of the footing and shall have support and cover as specified in Section R403.1.3.5.3 and extend a minimum of 14 inches (357 mm) into the stem wall. Standard hooks shall comply with Section R608.5.4.5. A minimum of one No. 4 horizontal bar shall be installed within 12 inches (305 mm) of the top of the wall and one No. 4 horizontal bar shall be located 3 to 4 inches (76 mm to 102 mm) from the bottom of the footing. Masonry stem walls shall be solid grouted.R403.1.3.3 Slabs-on-ground with turned-down footings.In Seismic Design Categories D0, D1 and D2, slabs on ground cast monolithically with turned-down footings shall have a minimum of one No. 4 bar at the top and the bottom of the footing or one No. 5 bar or two No. 4 bars in the middle third of the footing depth.
 
 Where the slab is not cast monolithically with the footing, No. 3 or larger vertical dowels with standard hooks on each end shall be installed at not more than 4 feet (1219 mm) on center in accordance with Figure R403.1.3, Detail 2. Standard hooks shall comply with Section R608.5.4.5.R403.1.3.4 Interior bearing and braced wall panel footings in Seismic Design Categories D0, D1 and D2.In Seismic Design Categories D0, D1 and D2, interior footings supporting bearing walls or braced wall panels, and cast monolithically with a slab on grade, shall extend to a depth of not less than 12 inches (305 mm) below the top of the slab.R403.1.3.5 Reinforcement.Footing and stem wall reinforcement shall comply with Sections R403.1.3.5.1 through R403.1.3.5.4.R403.1.3.5.1 Steel reinforcement.Steel reinforcement shall comply with the requirements of ASTM A 615, A 706 or A 996. ASTM A 996 bars produced from rail steel shall be Type R. The minimum yield strength of reinforcing steel shall be 40,000 psi (Grade 40) (276 MPa).R403.1.3.5.2 Location of reinforcement in wall.The center of vertical reinforcement in stem walls shall be located at the centerline of the wall. Horizontal and vertical reinforcement shall be located in footings and stem walls to provide the minimum cover required by Section R403.1.3.5.3.R403.1.3.5.3 Support and cover.Reinforcement shall be secured in the proper location in the forms with tie wire or other bar support system to prevent displacement during the concrete placement operation. Steel reinforcement in concrete cast against the earth shall have a minimum cover of 3 inches (75 mm). Minimum cover for reinforcement in concrete cast in removable forms that will be exposed to the earth or weather shall be 11/2 inches (38 mm) for No. 5 bars and smaller, and 2 inches (50 mm) for No. 6 bars and larger. For concrete cast in removable forms that will not be exposed to the earth or weather, and for concrete cast in stay-in-place forms, minimum cover shall be 3/4 inch (19 mm).R403.1.3.5.4 Lap splices.Vertical and horizontal reinforcement shall be the longest lengths practical. Where splices are necessary in reinforcement, the length of lap splice shall be in accordance with Table R608.5.4.(1) and Figure R608.5.4(1). The maximum gap between noncontact parallel bars at a lap splice shall not exceed the smaller of one-fifth the required lap length and 6 inches (152 mm) [see Figure R608.5.4(1)].R403.1.3.6 Isolated concrete footings.In detached one- and two-family dwellings that are three stories or less in height and constructed with stud bearing walls, isolated plain concrete footings supporting columns or pedestals are permitted.R403.1.4 Minimum depth.
 
@@ -5204,8 +5340,10 @@ Footings shall not bear on frozen soil unless the frozen condition is permanent.
 The top surface of footings shall be level. The bottom surface of footings shall not have a slope exceeding one unit vertical in 10 units horizontal (10-percent slope). Footings shall be stepped where it is necessary to change the elevation of the top surface of the footings or where the slope of the bottom surface of the footings will exceed one unit vertical in 10 units horizontal (10-percent slope).
 
 
-### R403.1.6 Foundation anchorage.Wood sill plates and wood walls supported directly on continuous foundations shall be anchored to the foundation in accordance with this section.
+### R403.1.6 Foundation anchorage.
 
+
+Wood sill plates and wood walls supported directly on continuous foundations shall be anchored to the foundation in accordance with this section.
 
 Cold-formed steel framing shall be anchored directly to the foundation or fastened to wood sill plates anchored to the foundation. Anchorage of cold-formed steel framing and sill plates supporting cold-formed steel framing shall be in accordance with this section and Section R505.3.1 or R603.3.1.
 
@@ -5843,8 +5981,10 @@ E
 Final grade shall be sloped in accordance with Section R401.3. In other than Group I Soils, as detailed in Table R405.1, gravel or crushed stone beneath horizontal insulation below ground shall drain to daylight or into an approved sewer system.
 
 
-### R403.3.4 Termite protection.The use of foam plastic in areas of “very heavy” termite infestation probability shall be in accordance with Section R318.4.R403.4 Footings for precast concrete foundations.Footings for precast concrete foundations shall comply with Section R403.4.TABLE R403.4
+### R403.3.4 Termite protection.
 
+
+The use of foam plastic in areas of “very heavy” termite infestation probability shall be in accordance with Section R318.4.R403.4 Footings for precast concrete foundations.Footings for precast concrete foundations shall comply with Section R403.4.TABLE R403.4
 
 MINIMUM DEPTH OF CRUSHED STONE FOOTINGSa(D), (inches)
 
@@ -5908,8 +6048,10 @@ ES
 Concrete foundation walls shall be selected and constructed in accordance with the provisions of Section R404.1.3. Masonry foundation walls shall be selected and constructed in accordance with the provisions of Section R404.1.2.
 
 
-### R404.1.1 Design required.Concrete or masonry foundation walls shall be designed in accordance with accepted engineering practice where either of the following conditions exists:
+### R404.1.1 Design required.
 
+
+Concrete or masonry foundation walls shall be designed in accordance with accepted engineering practice where either of the following conditions exists:
 
 1.	Walls are subject to hydrostatic pressure from ground water.
 
@@ -6771,8 +6913,10 @@ Forms shall be made of wood, steel, aluminum, plastic, a composite of cement and
 Form ties shall be steel, solid plastic, foam plastic, a composite of cement and wood chips, a composite of cement and foam plastic, or other suitable material capable of resisting the forces created by fluid pressure of fresh concrete.
 
 
-### R404.1.3.3.6.1 Stay-in-place forms.Stay-in-place concrete forms shall comply with this section.
+### R404.1.3.3.6.1 Stay-in-place forms.
 
+
+Stay-in-place concrete forms shall comply with this section.
 
 1.	Surface burning characteristics. The flame-spread index and smoke-developed index of forming material, other than foam plastic, left exposed on the interior shall comply with Section R302. The surface burning characteristics of foam plastic used in insulating concrete forms shall comply with Section R316.3.
 
@@ -6849,8 +6993,10 @@ Concrete foundation walls supporting above-grade concrete walls in townhouses as
 ### R404.1.4 Seismic Design Category D0, D1 or D2.
 
 
-### R404.1.4.1 Masonry foundation walls.In buildings assigned to Seismic Design Category D0, D1 or D2, as established in Table R301.2(1), masonry foundation walls shall comply with this section. In addition to the requirements of Table R404.1.1(1), plain masonry foundation walls shall comply with the following:
+### R404.1.4.1 Masonry foundation walls.
 
+
+In buildings assigned to Seismic Design Category D0, D1 or D2, as established in Table R301.2(1), masonry foundation walls shall comply with this section. In addition to the requirements of Table R404.1.1(1), plain masonry foundation walls shall comply with the following:
 
 1.	Wall height shall not exceed 8 feet (2438 mm).
 
@@ -6953,8 +7099,10 @@ Isolated masonry piers shall be constructed in accordance with this section and 
 Hollow masonry piers shall be capped with 4 inches (102 mm) of solid masonry or concrete, a masonry cap block, or shall have cavities of the top course filled with concrete or grout. Where required, termite protection for the pier cap shall be provided in accordance with Section R318.
 
 
-### R404.1.9.2 Masonry piers supporting floor girders.Masonry piers supporting wood girders sized in accordance with Tables R602.7(1) and R602.7(2) shall be permitted in accordance with this section. Piers supporting girders for interior bearing walls shall have a minimum nominal dimension of 12 inches (305 mm) and a maximum height of 10 feet (3048 mm) from top of footing to bottom of sill plate or girder. Piers supporting girders for exterior bearing walls shall have a minimum nominal dimension of 12 inches (305 mm) and a maximum height of 4 feet (1220 mm) from top of footing to bottom of sill plate or girder. Girders and sill plates shall be anchored to the pier or footing in accordance with Section R403.1.6 or Figure R404.1.5(1). Floor girder bearing shall be in accordance with Section R502.6.R404.1.9.3 Masonry piers supporting braced wall panels.
+### R404.1.9.2 Masonry piers supporting floor girders.
 
+
+Masonry piers supporting wood girders sized in accordance with Tables R602.7(1) and R602.7(2) shall be permitted in accordance with this section. Piers supporting girders for interior bearing walls shall have a minimum nominal dimension of 12 inches (305 mm) and a maximum height of 10 feet (3048 mm) from top of footing to bottom of sill plate or girder. Piers supporting girders for exterior bearing walls shall have a minimum nominal dimension of 12 inches (305 mm) and a maximum height of 4 feet (1220 mm) from top of footing to bottom of sill plate or girder. Girders and sill plates shall be anchored to the pier or footing in accordance with Section R403.1.6 or Figure R404.1.5(1). Floor girder bearing shall be in accordance with Section R502.6.R404.1.9.3 Masonry piers supporting braced wall panels.
 
 Masonry piers supporting braced wall panels shall be designed in accordance with accepted engineering practice.
 
@@ -7075,8 +7223,10 @@ Wood structural panel foundation wall sheathing shall be attached to framing in 
 Wood sill plates shall be a minimum of 2-inch by 4-inch (51 mm by 102 mm) nominal lumber. Sill plate anchorage shall be in accordance with Sections R403.1.6 and R602.11.
 
 
-### R404.4 Retaining walls.Retaining walls that are not laterally supported at the top and that retain in excess of 48 inches (1219 mm) of unbalanced fill, or retaining walls exceeding 24 inches (610 mm) in height that resist lateral loads in addition to soil, shall be designed in accordance with accepted engineering practice to ensure stability against overturning, sliding, excessive foundation pressure and water uplift. Retaining walls shall be designed for a safety factor of 1.5 against lateral sliding and overturning. This section shall not apply to foundation walls supporting buildings.R404.5 Precast concrete foundation walls.
+### R404.4 Retaining walls.
 
+
+Retaining walls that are not laterally supported at the top and that retain in excess of 48 inches (1219 mm) of unbalanced fill, or retaining walls exceeding 24 inches (610 mm) in height that resist lateral loads in addition to soil, shall be designed in accordance with accepted engineering practice to ensure stability against overturning, sliding, excessive foundation pressure and water uplift. Retaining walls shall be designed for a safety factor of 1.5 against lateral sliding and overturning. This section shall not apply to foundation walls supporting buildings.R404.5 Precast concrete foundation walls.
 
 
 ### R404.5.1 Design.
@@ -7118,8 +7268,10 @@ FOUNDATION DRAINAGE
 ES
 
 
-### R405.1 Concrete or masonry foundations.Drains shall be provided around concrete or masonry foundations that retain earth and enclose habitable or usable spaces located below grade. Drainage tiles, gravel or crushed stone drains, perforated pipe or other approved systems or materials shall be installed at or below the area to be protected and shall discharge by gravity or mechanical means into an approved drainage system. Gravel or crushed stone drains shall extend not less than 1 foot (305 mm) beyond the outside edge of the footing and 6 inches (152 mm) above the top of the footing and be covered with an approved filter membrane material. The top of open joints of drain tiles shall be protected with strips of building paper. Except where otherwise recommended by the drain manufacturer, perforated drains shall be surrounded with an approved filter membrane or the filter membrane shall cover the washed gravel or crushed rock covering the drain. Drainage tiles or perforated pipe shall be placed on a minimum of 2 inches (51 mm) of washed gravel or crushed rock not less than one sieve size larger than the tile joint opening or perforation and covered with not less than 6 inches (152 mm) of the same material.
+### R405.1 Concrete or masonry foundations.
 
+
+Drains shall be provided around concrete or masonry foundations that retain earth and enclose habitable or usable spaces located below grade. Drainage tiles, gravel or crushed stone drains, perforated pipe or other approved systems or materials shall be installed at or below the area to be protected and shall discharge by gravity or mechanical means into an approved drainage system. Gravel or crushed stone drains shall extend not less than 1 foot (305 mm) beyond the outside edge of the footing and 6 inches (152 mm) above the top of the footing and be covered with an approved filter membrane material. The top of open joints of drain tiles shall be protected with strips of building paper. Except where otherwise recommended by the drain manufacturer, perforated drains shall be surrounded with an approved filter membrane or the filter membrane shall cover the washed gravel or crushed rock covering the drain. Drainage tiles or perforated pipe shall be placed on a minimum of 2 inches (51 mm) of washed gravel or crushed rock not less than one sieve size larger than the tile joint opening or perforation and covered with not less than 6 inches (152 mm) of the same material.
 
 Exception: A drainage system is not required where the foundation is installed on well-drained ground or sand-gravel mixture soils according to the Unified Soil Classification System, Group I soils, as detailed in Table R405.1.TABLE R405.1
 
@@ -7210,8 +7362,10 @@ FOUNDATION WATERPROOFING AND DAMPPROOFING
 ES
 
 
-### R406.1 Concrete and masonry foundation dampproofing.Except where required by Section R406.2 to be waterproofed, foundation walls that retain earth and enclose interior spaces and floors below grade shall be dampproofed from the higher of (a) the top of the footing or (b) 6 inches (152 mm) below the top of the basement floor, to the finished grade. Masonry walls shall have not less than 3/8 inch (9.5 mm) portland cement parging applied to the exterior of the wall. The parging shall be dampproofed in accordance with one of the following:
+### R406.1 Concrete and masonry foundation dampproofing.
 
+
+Except where required by Section R406.2 to be waterproofed, foundation walls that retain earth and enclose interior spaces and floors below grade shall be dampproofed from the higher of (a) the top of the footing or (b) 6 inches (152 mm) below the top of the basement floor, to the finished grade. Masonry walls shall have not less than 3/8 inch (9.5 mm) portland cement parging applied to the exterior of the wall. The parging shall be dampproofed in accordance with one of the following:
 
 1.	Bituminous coating.
 
@@ -7421,8 +7575,10 @@ WOOD FLOOR FRAMING
 ES
 
 
-### R502.1 General.Wood and wood-based products used for load-supporting purposes shall conform to the applicable provisions of this section.R502.1.1 Sawn lumber.Sawn lumber shall be identified by a grade mark of an accredited lumber grading or inspection agency and have design values certified by an accreditation body that complies with DOC PS 20. In lieu of a grade mark, a certificate of inspection issued by a lumber grading or inspection agency meeting the requirements of this section shall be accepted.R502.1.1.1 Preservative-treated lumber.Preservative treated dimension lumber shall also be identified as required by Section R317.2.R502.1.1.2 End-jointed lumber.
+### R502.1 General.
 
+
+Wood and wood-based products used for load-supporting purposes shall conform to the applicable provisions of this section.R502.1.1 Sawn lumber.Sawn lumber shall be identified by a grade mark of an accredited lumber grading or inspection agency and have design values certified by an accreditation body that complies with DOC PS 20. In lieu of a grade mark, a certificate of inspection issued by a lumber grading or inspection agency meeting the requirements of this section shall be accepted.R502.1.1.1 Preservative-treated lumber.Preservative treated dimension lumber shall also be identified as required by Section R317.2.R502.1.1.2 End-jointed lumber.
 
 Approved end-jointed lumber identified by a grade mark conforming to Section R502.1.1 shall be permitted to be used interchangeably with solid-sawn members of the same species and grade. End-jointed lumber used in an assembly required elsewhere in this code to have a fire-resistance rating shall have the designation “Heat Resistant Adhesive” or “HRA” included in its grade mark.
 
@@ -7439,14 +7595,18 @@ Structural capacities and design provisions for prefabricated wood I-joists shal
 Glued laminated timbers shall be manufactured and identified as required in ANSI/AITC A190.1 and ASTM D 3737.
 
 
-### R502.1.4 Structural log members.Structural log members shall comply with the provisions of ICC-400.R502.1.5 Structural composite lumber.
+### R502.1.4 Structural log members.
 
+
+Structural log members shall comply with the provisions of ICC-400.R502.1.5 Structural composite lumber.
 
 Structural capacities for structural composite lumber shall be established and monitored in accordance with ASTM D 5456.
 
 
-### R502.1.6 Cross-laminated timber.Cross-laminated timber shall be manufactured and identified as required by ANSI/APA PRG 320.R502.1.7 Engineered wood rim board.Engineered wood rim boards shall conform to ANSI/APA PRR 410 or shall be evaluated in accordance with ASTM D 7672. Structural capacities shall be in accordance with ANSI/APA PRR 410 or established in accordance with ASTM D 7672. Rim boards conforming to ANSI/APA PRR 410 shall be marked in accordance with that standard.R502.2 Design and construction.
+### R502.1.6 Cross-laminated timber.
 
+
+Cross-laminated timber shall be manufactured and identified as required by ANSI/APA PRG 320.R502.1.7 Engineered wood rim board.Engineered wood rim boards shall conform to ANSI/APA PRR 410 or shall be evaluated in accordance with ASTM D 7672. Structural capacities shall be in accordance with ANSI/APA PRR 410 or established in accordance with ASTM D 7672. Rim boards conforming to ANSI/APA PRR 410 shall be marked in accordance with that standard.R502.2 Design and construction.
 
 Floors shall be designed and constructed in accordance with the provisions of this chapter, Figure R502.2 and Sections R317 and R318 or in accordance with ANSI AWC NDS.
 
@@ -7645,8 +7805,10 @@ b.	Dead load limits for townhouses in Seismic Design Category C and all structur
 Table R502.3.1(2) shall be used to determine the maximum allowable span of floor joists that support other areas of the building, other than sleeping rooms and attics, provided that the design live load does not exceed 40 pounds per square foot (1.92 kPa) and the design dead load does not exceed 20 pounds per square foot (0.96 kPa).
 
 
-### R502.3.3 Floor cantilevers.Floor cantilever spans shall not exceed the nominal depth of the wood floor joist. Floor cantilevers constructed in accordance with Table R502.3.3(1) shall be permitted where supporting a light-frame bearing wall and roof only. Floor cantilevers supporting an exterior balcony are permitted to be constructed in accordance with Table R502.3.3(2).TABLE R502.3.3(1)
+### R502.3.3 Floor cantilevers.
 
+
+Floor cantilever spans shall not exceed the nominal depth of the wood floor joist. Floor cantilevers constructed in accordance with Table R502.3.3(1) shall be permitted where supporting a light-frame bearing wall and roof only. Floor cantilevers supporting an exterior balcony are permitted to be constructed in accordance with Table R502.3.3(2).TABLE R502.3.3(1)
 
 CANTILEVER SPANS FOR FLOOR JOISTS SUPPORTING LIGHT-FRAME EXTERIOR BEARING WALL AND ROOF ONLYa, b, c, f, g, h(Floor Live Load ≤ 40 psf, Roof Live Load ≤ 20 psf)
 
@@ -7803,8 +7965,10 @@ f.	Linear interpolation shall be permitted for ground snow loads other than show
 Joists under parallel bearing partitions shall be of adequate size to support the load. Double joists, sized to adequately support the load, that are separated to permit the installation of piping or vents shall be full depth solid blocked with lumber not less than 2 inches (51 mm) in nominal thickness spaced not more than 4 feet (1219 mm) on center. Bearing partitions perpendicular to joists shall not be offset from supporting girders, walls or partitions more than the joist depth unless such joists are of sufficient size to carry the additional load.
 
 
-### R502.5 Allowable girder and header spans.The allowable spans of girders and headers fabricated of dimension lumber shall not exceed the values set forth in Tables R602.7(1), R602.7(2) and R602.7(3).R502.6 Bearing.
+### R502.5 Allowable girder and header spans.
 
+
+The allowable spans of girders and headers fabricated of dimension lumber shall not exceed the values set forth in Tables R602.7(1), R602.7(2) and R602.7(3).R502.6 Bearing.
 
 The ends of each joist, beam or girder shall have not less than 11/2 inches (38 mm) of bearing on wood or metal and not less than 3 inches (76 mm) on masonry or concrete except where supported on a 1-inch by 4-inch (25 mm by 102 mm) ribbon strip and nailed to the adjacent stud or by the use of approved joist hangers. The bearing on masonry or concrete shall be direct, or a sill plate of 2-inch-minimum (51 mm) nominal thickness shall be provided under the joist, beam or girder. The sill plate shall provide a minimum nominal bearing area of 48 square inches (30 865 square mm).
 
@@ -7859,14 +8023,18 @@ CUTTING, NOTCHING AND DRILLING
 Notches in solid lumber joists, rafters and beams shall not exceed one-sixth of the depth of the member, shall not be longer than one-third of the depth of the member and shall not be located in the middle one-third of the span. Notches at the ends of the member shall not exceed one-fourth the depth of the member. The tension side of members 4 inches (102 mm) or greater in nominal thickness shall not be notched except at the ends of the members. The diameter of holes bored or cut into members shall not exceed one-third the depth of the member. Holes shall not be closer than 2 inches (51 mm) to the top or bottom of the member, or to any other hole located in the member. Where the member is also notched, the hole shall not be closer than 2 inches (51 mm) to the notch.
 
 
-### R502.8.2 Engineered wood products.Cuts, notches and holes bored in trusses, structural composite lumber, structural glue-laminated members, cross-laminated timber members or I-joists are prohibited except where permitted by the manufacturer’s recommendations or where the effects of such alterations are specifically considered in the design of the member by a registered design professional.R502.9 Fastening.
+### R502.8.2 Engineered wood products.
 
+
+Cuts, notches and holes bored in trusses, structural composite lumber, structural glue-laminated members, cross-laminated timber members or I-joists are prohibited except where permitted by the manufacturer’s recommendations or where the effects of such alterations are specifically considered in the design of the member by a registered design professional.R502.9 Fastening.
 
 Floor framing shall be nailed in accordance with Table R602.3(1). Where posts and beam or girder construction is used to support floor framing, positive connections shall be provided to ensure against uplift and lateral displacement.
 
 
-### R502.10 Framing of openings.Openings in floor framing shall be framed with a header and trimmer joists. Where the header joist span does not exceed 4 feet (1219 mm), the header joist shall be a single member the same size as the floor joist. Single trimmer joists shall be used to carry a single header joist that is located within 3 feet (914 mm) of the trimmer joist bearing. Where the header joist span exceeds 4 feet (1219 mm), the trimmer joists and the header joist shall be doubled and of sufficient cross section to support the floor joists framing into the header.R502.11 Wood trusses.
+### R502.10 Framing of openings.
 
+
+Openings in floor framing shall be framed with a header and trimmer joists. Where the header joist span does not exceed 4 feet (1219 mm), the header joist shall be a single member the same size as the floor joist. Single trimmer joists shall be used to carry a single header joist that is located within 3 feet (914 mm) of the trimmer joist bearing. Where the header joist span exceeds 4 feet (1219 mm), the trimmer joists and the header joist shall be doubled and of sufficient cross section to support the floor joists framing into the header.R502.11 Wood trusses.
 
 ### R502.11.1 Design.
 
@@ -7991,8 +8159,10 @@ End joints in lumber used as sub-flooring shall occur over supports unless end-m
 ### R503.2 Wood structural panel sheathing.
 
 
-### R503.2.1 Identification and grade.Wood structural panel sheathing used for structural purposes shall conform to DOC PS 1, DOC PS 2, CSA O437 or CSA O325. Panels shall be identified for grade, bond classification and Performance Category by a grade mark or certificate of inspection issued by an approved agency. The Performance Category value shall be used as the “nominal panel thickness” or “panel thickness” wherever referenced in this codeR503.2.1.1 Subfloor and combined subfloor underlayment.Where used as subflooring or combination subfloor underlayment, wood structural panels shall be of one of the grades specified in Table R503.2.1.1(1). Where sanded plywood is used as combination subfloor underlayment, the grade, bond classification, and Performance Category shall be as specified in Table R503.2.1.1(2).TABLE R503.2.1.1(1)
+### R503.2.1 Identification and grade.
 
+
+Wood structural panel sheathing used for structural purposes shall conform to DOC PS 1, DOC PS 2, CSA O437 or CSA O325. Panels shall be identified for grade, bond classification and Performance Category by a grade mark or certificate of inspection issued by an approved agency. The Performance Category value shall be used as the “nominal panel thickness” or “panel thickness” wherever referenced in this codeR503.2.1.1 Subfloor and combined subfloor underlayment.Where used as subflooring or combination subfloor underlayment, wood structural panels shall be of one of the grades specified in Table R503.2.1.1(1). Where sanded plywood is used as combination subfloor underlayment, the grade, bond classification, and Performance Category shall be as specified in Table R503.2.1.1(2).TABLE R503.2.1.1(1)
 
 ALLOWABLE SPANS AND LOADS FOR WOOD STRUCTURAL PANELS FOR ROOF AND SUBFLOOR SHEATHING AND COMBINATION SUBFLOOR UNDERLAYMENTa, b, c
 
@@ -8188,8 +8358,10 @@ IN-LINE FRAMING
 Cold-formed steel trusses shall be designed, braced and installed in accordance with AISI S100, Section D4. In the absence of specific bracing requirements, trusses shall be braced in accordance with accepted industry practices, such as the SBCA Cold-Formed Steel Building Component Safety Information (CFSBCSI), Guide to Good Practice for Handling, Installing & Bracing of Cold-Formed Steel Trusses. Truss members shall not be notched, cut or altered in any manner without an approved design.
 
 
-### R505.2 Structural framing.Load-bearing cold-formed steel floor framing members shall be in accordance with this section.R505.2.1 Material.Load-bearing cold-formed steel framing members shall be cold formed to shape from structural quality sheet steel complying with the requirements of ASTM A 1003: Structural Grades 33 Type H and 50 Type H.R505.2.2 Corrosion protection.Load-bearing cold-formed steel framing shall have a metallic coating complying with ASTM A 1003 and one of the following:
+### R505.2 Structural framing.
 
+
+Load-bearing cold-formed steel floor framing members shall be in accordance with this section.R505.2.1 Material.Load-bearing cold-formed steel framing members shall be cold formed to shape from structural quality sheet steel complying with the requirements of ASTM A 1003: Structural Grades 33 Type H and 50 Type H.R505.2.2 Corrosion protection.Load-bearing cold-formed steel framing shall have a metallic coating complying with ASTM A 1003 and one of the following:
 
 1.	A minimum of G 60 in accordance with ASTM A 653.
 
@@ -8220,8 +8392,10 @@ For SI: 1 inch = 25.4 mm, 1 mil = 0.0254 mm.
 a.	The member designation is defined by the first number representing the member depth in 0.01 inch, the letter “S” representing a stud or joist member, the second number representing the flange width in 0.01 inch, and the letter “t” shall be a number representing the minimum base metal thickness in mils.
 
 
-### R505.2.4 Identification.Load-bearing cold-formed steel framing members shall have a legible label, stencil, stamp or embossment with the following information as a minimum:
+### R505.2.4 Identification.
 
+
+Load-bearing cold-formed steel framing members shall have a legible label, stencil, stamp or embossment with the following information as a minimum:
 
 1.	Manufacturer’s identification.
 
@@ -8252,8 +8426,10 @@ FIGURE R505.2.6.1
 FLOOR JOIST WEB HOLES
 
 
-### R505.2.6.2 Web hole reinforcing.Reinforcement of web holes in floor joists not conforming to the requirements of Section R505.2.6.1 shall be permitted if the hole is located fully within the center 40 percent of the span and the depth and length of the hole does not exceed 65 percent of the flat width of the web. The reinforcing shall be a steel plate or C-shape section with a hole that does not exceed the web hole size limitations of Section R505.2.6.1 for the member being reinforced. The steel reinforcing shall be the same thickness as the receiving member and shall extend not less than 1 inch (25 mm) beyond all edges of the hole. The steel reinforcing shall be fastened to the web of the receiving member with No. 8 screws spaced not more than 1 inch (25 mm) center-to-center along the edges of the patch with minimum edge distance of 1/2 inch (12.7 mm).R505.2.6.3 Hole patching.Patching of web holes in floor joists not conforming to the requirements in Section R505.2.6.1 shall be permitted in accordance with either of the following methods:
+### R505.2.6.2 Web hole reinforcing.
 
+
+Reinforcement of web holes in floor joists not conforming to the requirements of Section R505.2.6.1 shall be permitted if the hole is located fully within the center 40 percent of the span and the depth and length of the hole does not exceed 65 percent of the flat width of the web. The reinforcing shall be a steel plate or C-shape section with a hole that does not exceed the web hole size limitations of Section R505.2.6.1 for the member being reinforced. The steel reinforcing shall be the same thickness as the receiving member and shall extend not less than 1 inch (25 mm) beyond all edges of the hole. The steel reinforcing shall be fastened to the web of the receiving member with No. 8 screws spaced not more than 1 inch (25 mm) center-to-center along the edges of the patch with minimum edge distance of 1/2 inch (12.7 mm).R505.2.6.3 Hole patching.Patching of web holes in floor joists not conforming to the requirements in Section R505.2.6.1 shall be permitted in accordance with either of the following methods:
 
 1.	Framing members shall be replaced or designed in accordance with accepted engineering practices where web holes exceed the following size limits:
 
@@ -8274,8 +8450,10 @@ FLOOR JOIST WEB HOLE PATCH
 Cold-formed steel floors shall be constructed in accordance with this section.
 
 
-### R505.3.1 Floor to foundation or load-bearing wall connections.Cold-formed steel framed floors shall be anchored to foundations, wood sills or load-bearing walls in accordance with Table R505.3.1(1) and Figure R505.3.1(1), R505.3.1(2), R505.3.1(3), R505.3.1(4), R505.3.1(5) or R505.3.1(6). Anchor bolts shall be located not more than 12 inches (305 mm) from corners or the termination of bottom tracks. Continuous cold-formed steel joists supported by interior load-bearing walls shall be constructed in accordance with Figure R505.3.1(7). Lapped cold-formed steel joists shall be constructed in accordance with Figure R505.3.1(8). End floor joists constructed on foundation walls parallel to the joist span shall be doubled unless a C-shaped bearing stiffener, sized in accordance with Section R505.3.4, is installed web-to-web with the floor joist beneath each supported wall stud, as shown in Figure R505.3.1(9). Fastening of cold-formed steel joists to other framing members shall be in accordance with Section R505.2.5 and Table R505.3.1(2).TABLE R505.3.1(1)
+### R505.3.1 Floor to foundation or load-bearing wall connections.
 
+
+Cold-formed steel framed floors shall be anchored to foundations, wood sills or load-bearing walls in accordance with Table R505.3.1(1) and Figure R505.3.1(1), R505.3.1(2), R505.3.1(3), R505.3.1(4), R505.3.1(5) or R505.3.1(6). Anchor bolts shall be located not more than 12 inches (305 mm) from corners or the termination of bottom tracks. Continuous cold-formed steel joists supported by interior load-bearing walls shall be constructed in accordance with Figure R505.3.1(7). Lapped cold-formed steel joists shall be constructed in accordance with Figure R505.3.1(8). End floor joists constructed on foundation walls parallel to the joist span shall be doubled unless a C-shaped bearing stiffener, sized in accordance with Section R505.3.4, is installed web-to-web with the floor joist beneath each supported wall stud, as shown in Figure R505.3.1(9). Fastening of cold-formed steel joists to other framing members shall be in accordance with Section R505.2.5 and Table R505.3.1(2).TABLE R505.3.1(1)
 
 FLOOR TO FOUNDATION OR BEARING WALL CONNECTION REQUIREMENTSa, b
 
@@ -8396,8 +8574,10 @@ FIGURE R505.3.1(9)
 BEARING STIFFENERS FOR END JOISTS
 
 
-### R505.3.2 Minimum floor joist sizes.Floor joist size and thickness shall be determined in accordance with the limits set forth in Table R505.3.2 for single or continuous spans. Where continuous joist members are used, the interior bearing supports shall be located within 2 feet (610 mm) of midspan of the cold-formed steel joists, and the individual spans shall not exceed the spans in Table R505.3.2. Floor joists shall have a bearing support length of not less than 11/2 inches (38 mm) for exterior wall supports and 31/2 inches (89 mm) for interior wall supports. Tracks shall be not less than 33 mils (0.84 mm) thick except when used as part of a floor header or trimmer in accordance with Section R505.3.8. Bearing stiffeners shall be installed in accordance with Section R505.3.4.TABLE R505.3.2
+### R505.3.2 Minimum floor joist sizes.
 
+
+Floor joist size and thickness shall be determined in accordance with the limits set forth in Table R505.3.2 for single or continuous spans. Where continuous joist members are used, the interior bearing supports shall be located within 2 feet (610 mm) of midspan of the cold-formed steel joists, and the individual spans shall not exceed the spans in Table R505.3.2. Floor joists shall have a bearing support length of not less than 11/2 inches (38 mm) for exterior wall supports and 31/2 inches (89 mm) for interior wall supports. Tracks shall be not less than 33 mils (0.84 mm) thick except when used as part of a floor header or trimmer in accordance with Section R505.3.8. Bearing stiffeners shall be installed in accordance with Section R505.3.4.TABLE R505.3.2
 
 ALLOWABLE SPANS FOR COLD-FORMED STEEL JOISTS—SINGLE OR CONTINUOUS SPANSa, b, c, d, e
 
@@ -8440,8 +8620,10 @@ e.	Minimum Grade 33 ksi steel shall be used for 33 mil and 43 mil thickness. Min
 Joist bracing and blocking shall be in accordance with this section.
 
 
-### R505.3.3.1 Joist top flange bracing.The top flanges of cold-formed steel joists shall be laterally braced by the application of floor sheathing fastened to the joists in accordance with Section R505.2.5 and Table R505.3.1(2).R505.3.3.2 Joist bottom flange bracing/blocking.
+### R505.3.3.1 Joist top flange bracing.
 
+
+The top flanges of cold-formed steel joists shall be laterally braced by the application of floor sheathing fastened to the joists in accordance with Section R505.2.5 and Table R505.3.1(2).R505.3.3.2 Joist bottom flange bracing/blocking.
 
 Floor joists with spans that exceed 12 feet (3658 mm) shall have the bottom flanges laterally braced in accordance with one of the following:
 
@@ -8474,8 +8656,10 @@ Blocking is not required for continuous back-to-back floor joists at bearing sup
 Blocking shall be installed between every other joist over cantilever bearing supports in accordance with Figure R505.3.1(4), R505.3.1(5) or R505.3.1(6). Blocking shall consist of C-shape or track section with minimum thickness of 33 mils (0.84 mm). Blocking shall be fastened to each adjacent joist through bent web of blocking, 33 mil clip angle or flange of web stiffener with two No. 8 screws at each end. The depth of the blocking shall be equal to the depth of the joist. The minimum length of the angle shall be equal to the depth of the joist minus 2 inches (51 mm). Blocking shall be fastened through the floor sheathing and to the support with three No. 8 screws (top and bottom).
 
 
-### R505.3.4 Bearing stiffeners.Bearing stiffeners shall be installed at each joist bearing location in accordance with this section, except for joists lapped over an interior support not carrying a load-bearing wall above. Floor joists supporting jamb studs with multiple members shall have two bearing stiffeners in accordance with Figure R505.3.4(1). Bearing stiffeners shall be fabricated from a C-shaped, track or clip angle member in accordance with the one of following:
+### R505.3.4 Bearing stiffeners.
 
+
+Bearing stiffeners shall be installed at each joist bearing location in accordance with this section, except for joists lapped over an interior support not carrying a load-bearing wall above. Floor joists supporting jamb studs with multiple members shall have two bearing stiffeners in accordance with Figure R505.3.4(1). Bearing stiffeners shall be fabricated from a C-shaped, track or clip angle member in accordance with the one of following:
 
 1.	C-shaped bearing stiffeners:
 
@@ -8581,8 +8765,10 @@ The area within the foundation walls shall have all vegetation, top soil and for
 Fill material shall be free of vegetation and foreign material. The fill shall be compacted to ensure uniform support of the slab, and except where approved, the fill depths shall not exceed 24 inches (610 mm) for clean sand or gravel and 8 inches (203 mm) for earth.
 
 
-### R506.2.2 Base.A 4-inch-thick (102 mm) base course consisting of clean graded sand, gravel, crushed stone, crushed concrete or crushed blast-furnace slag passing a 2-inch (51 mm) sieve shall be placed on the prepared sub-grade where the slab is below grade.
+### R506.2.2 Base.
 
+
+A 4-inch-thick (102 mm) base course consisting of clean graded sand, gravel, crushed stone, crushed concrete or crushed blast-furnace slag passing a 2-inch (51 mm) sieve shall be placed on the prepared sub-grade where the slab is below grade.
 
 Exception: A base course is not required where the concrete slab is installed on well-drained or sand-gravel mixture soils classified as Group I according to the United Soil Classification System in accordance with Table R405.1.R506.2.3 Vapor retarder.
 
@@ -8678,8 +8864,10 @@ FIGURE R507.2.1(2)
 PLACEMENT OF LAG SCREWS AND BOLTS IN BAND JOISTS
 
 
-### R507.2.2 Band joist details.Band joists attached by a ledger in accordance with Section R507.2 shall be a minimum 2-inch-nominal (51 mm), solid-sawn, spruce-pine-fir lumber or a minimum 1-inch by 91/2-inch (25 mm × 241 mm) dimensional, Douglas fir, laminated veneer lumber. Band joists attached by a ledger in accordance with Section R507.2 shall be fully supported by a wall or sill plate below.R507.2.3 Ledger to band joist fastener details.
+### R507.2.2 Band joist details.
 
+
+Band joists attached by a ledger in accordance with Section R507.2 shall be a minimum 2-inch-nominal (51 mm), solid-sawn, spruce-pine-fir lumber or a minimum 1-inch by 91/2-inch (25 mm × 241 mm) dimensional, Douglas fir, laminated veneer lumber. Band joists attached by a ledger in accordance with Section R507.2 shall be fully supported by a wall or sill plate below.R507.2.3 Ledger to band joist fastener details.
 
 EFasteners used in deck ledger connections in accordance with Table R507.2 shall be hot-dipped galvanized or stainless steel and shall be installed in accordance with Table R507.2.1 and Figures R507.2.1(1) and R507.2.1(2).For SI: 1 inch = 25.4 mm.
 
@@ -8694,8 +8882,10 @@ FIGURE R507.2.3(2)
 DECK ATTACHMENT FOR LATERAL LOADS
 
 
-### R507.2.4 Deck lateral load connection.The lateral load connection required by Section R507.1 shall be permitted to be in accordance with Figure R507.2.3(1) or R507.2.3(2). Where the lateral load connection is provided in accordance with Figure R507.2.3(1), hold-down tension devices shall be installed in not less than two locations per deck, within 24 inches of each end of the deck. Each device shall have an allowable stress design capacity of not less than 1,500 pounds (6672 N). Where the lateral load connections are provided in accordance with Figure R507.2.3(2), the hold-down tension devices shall be installed in not less than four locations per deck, and each device shall have an allowable stress design capacity of not less than 750 pounds (3336 N).R507.3 Plastic composite deck boards, stair treads, guards, or handrails.Plastic composite exterior deck boards, stair treads, guards and handrails shall comply with the requirements of ASTM D 7032 and the requirements of Section 507.3.R507.3.1 Labeling.Plastic composite deck boards and stair treads, or their packaging, shall bear a label that indicates compliance to ASTM D 7032 and includes the allowable load and maximum allowable span determined in accordance with ASTM D 7032. Plastic or composite handrails and guards, or their packaging, shall bear a label that indicates compliance to ASTM D 7032 and includes the maximum allowable span determined in accordance with ASTM D 7032.R507.3.2 Flame spread index.Plastic composite deck boards, stair treads, guards, and handrails shall exhibit a flame spread index not exceeding 200 when tested in accordance with ASTM E 84 or UL 723 with the test specimen remaining in place during the test.
+### R507.2.4 Deck lateral load connection.
 
+
+The lateral load connection required by Section R507.1 shall be permitted to be in accordance with Figure R507.2.3(1) or R507.2.3(2). Where the lateral load connection is provided in accordance with Figure R507.2.3(1), hold-down tension devices shall be installed in not less than two locations per deck, within 24 inches of each end of the deck. Each device shall have an allowable stress design capacity of not less than 1,500 pounds (6672 N). Where the lateral load connections are provided in accordance with Figure R507.2.3(2), the hold-down tension devices shall be installed in not less than four locations per deck, and each device shall have an allowable stress design capacity of not less than 750 pounds (3336 N).R507.3 Plastic composite deck boards, stair treads, guards, or handrails.Plastic composite exterior deck boards, stair treads, guards and handrails shall comply with the requirements of ASTM D 7032 and the requirements of Section 507.3.R507.3.1 Labeling.Plastic composite deck boards and stair treads, or their packaging, shall bear a label that indicates compliance to ASTM D 7032 and includes the allowable load and maximum allowable span determined in accordance with ASTM D 7032. Plastic or composite handrails and guards, or their packaging, shall bear a label that indicates compliance to ASTM D 7032 and includes the maximum allowable span determined in accordance with ASTM D 7032.R507.3.2 Flame spread index.Plastic composite deck boards, stair treads, guards, and handrails shall exhibit a flame spread index not exceeding 200 when tested in accordance with ASTM E 84 or UL 723 with the test specimen remaining in place during the test.
 
 Exception: Plastic composites determined to be non-combustible.R507.3.3 Decay resistance.Plastic composite deck boards, stair treads, guards and handrails containing wood, cellulosic or other biodegradable materials shall be decay resistant in accordance with ASTM D 7032.R507.3.4 Termite resistance.Where required by Section 318, plastic composite deck boards, stair treads, guards and handrails containing wood, cellulosic or other biodegradable materials shall be termite resistant in accordance with ASTM D 7032.507.3.5 Installation of plastic composites.Plastic composite deck boards, stair treads, guards and handrails shall be installed in accordance with this code and the manufacturer’s instructions.R507.4 Decking.Maximum allowable spacing for joists supporting decking shall be in accordance with Table R507.4. Wood decking shall be attached to each supporting member with not less than (2) 8d threaded nails or (2) No. 8 wood screws.TABLE R507.4
 
@@ -8763,8 +8953,10 @@ FIGURE R507.5
 TYPICAL DECK JOIST SPANS
 
 
-### R507.5.1 Lateral restraint at supports.Joist ends and bearing locations shall be provided with lateral restraint to prevent rotation. Where lateral restraint is provided by joist hangers or blocking between joists, their depth shall equal not less than 60 percent of the joist depth. Where lateral restraint is provided by rim joists, they shall be secured to the end of each joist with not less than (3) 10d (3-inch × 0.128-inch) nails or (3) No. 10 × 3-inch (76 mm) long wood screws.R507.6 Deck Beams.Maximum allowable spans for wood deck beams, as shown in Figure R507.6, shall be in accordance with Table R507.6. Beam plies shall be fastened with two rows of 10d (3-inch × 0.128-inch) nails minimum at 16 inches (406 mm) on center along each edge. Beams shall be permitted to cantilever at each end up to one-fourth of the actual beam span. Splices of multispan beams shall be located at interior post locations.TABLE R507.6
+### R507.5.1 Lateral restraint at supports.
 
+
+Joist ends and bearing locations shall be provided with lateral restraint to prevent rotation. Where lateral restraint is provided by joist hangers or blocking between joists, their depth shall equal not less than 60 percent of the joist depth. Where lateral restraint is provided by rim joists, they shall be secured to the end of each joist with not less than (3) 10d (3-inch × 0.128-inch) nails or (3) No. 10 × 3-inch (76 mm) long wood screws.R507.6 Deck Beams.Maximum allowable spans for wood deck beams, as shown in Figure R507.6, shall be in accordance with Table R507.6. Beam plies shall be fastened with two rows of 10d (3-inch × 0.128-inch) nails minimum at 16 inches (406 mm) on center along each edge. Beams shall be permitted to cantilever at each end up to one-fourth of the actual beam span. Splices of multispan beams shall be located at interior post locations.TABLE R507.6
 
 DECK BEAM SPAN LENGTHSa, b(ft. - in.)
 
@@ -8818,8 +9010,10 @@ FIGURE R507.6
 TYPICAL DECK BEAM SPANS
 
 
-### R507.7 Deck joist and deck beam bearing.The ends of each joist and beam shall have not less than 11/2 inches (38 mm) of bearing on wood or metal and not less than 3 inches (76 mm) on concrete or masonry for the entire width of the beam. Joist framing into the side of a ledger board or beam shall be supported by approved joist hangers. Joists bearing on a beam shall be connected to the beam to resist lateral displacement.R507.7.1 Deck post to deck beam.Deck beams shall be attached to deck posts in accordance with Figure R507.7.1 or by other equivalent means capable to resist lateral displacement. Manufactured post-to-beam connectors shall be sized for the post and beam sizes. All bolts shall have washers under the head and nut.
+### R507.7 Deck joist and deck beam bearing.
 
+
+The ends of each joist and beam shall have not less than 11/2 inches (38 mm) of bearing on wood or metal and not less than 3 inches (76 mm) on concrete or masonry for the entire width of the beam. Joist framing into the side of a ledger board or beam shall be supported by approved joist hangers. Joists bearing on a beam shall be connected to the beam to resist lateral displacement.R507.7.1 Deck post to deck beam.Deck beams shall be attached to deck posts in accordance with Figure R507.7.1 or by other equivalent means capable to resist lateral displacement. Manufactured post-to-beam connectors shall be sized for the post and beam sizes. All bolts shall have washers under the head and nut.
 
 Exception: Where deck beams bear directly on footings in accordance with Section R507.8.1.For SI: 1 inch = 25.4 mm.
 
@@ -8828,8 +9022,10 @@ FIGURE R507.7.1
 DECK BEAM TO DECK POST
 
 
-### R507.8 Deck posts.For single-level wood-framed decks with beams sized in accordance with Table R507.6, deck post size shall be in accordance with Table R507.8.TABLE R507.8
+### R507.8 Deck posts.
 
+
+For single-level wood-framed decks with beams sized in accordance with Table R507.6, deck post size shall be in accordance with Table R507.8.TABLE R507.8
 
 DECK POST HEIGHTa
 
@@ -8843,8 +9039,10 @@ For SI: 1 foot = 304.8 mm.
 a.	Measured to the underside of the beam.
 
 
-### R507.8.1 Deck post to deck footing.Posts shall bear on footings in accordance with Section R403 and Figure R507.8.1. Posts shall be restrained to prevent lateral displacement at the bottom support. Such lateral restraint shall be provided by manufactured connectors installed in accordance with Section R507 and the manufacturers’ instructions or a minimum post embedment of 12 inches (305 mm) in surrounding soils or concrete piers.FIGURE R507.8.1
+### R507.8.1 Deck post to deck footing.
 
+
+Posts shall bear on footings in accordance with Section R403 and Figure R507.8.1. Posts shall be restrained to prevent lateral displacement at the bottom support. Such lateral restraint shall be provided by manufactured connectors installed in accordance with Section R507 and the manufacturers’ instructions or a minimum post embedment of 12 inches (305 mm) in surrounding soils or concrete piers.FIGURE R507.8.1
 
 TYPICAL DECK POSTS TO DECK FOOTINGS
 
@@ -8887,8 +9085,10 @@ WOOD WALL FRAMING
 ES
 
 
-### R602.1 General.Wood and wood-based products used for load-supporting purposes shall conform to the applicable provisions of this section.R602.1.1 Sawn lumber.
+### R602.1 General.
 
+
+Wood and wood-based products used for load-supporting purposes shall conform to the applicable provisions of this section.R602.1.1 Sawn lumber.
 
 Sawn lumber shall be identified by a grade mark of an accredited lumber grading or inspection agency and have design values certified by an accreditation body that complies with DOC PS 20. In lieu of a grade mark, a certification of inspection issued by a lumber grading or inspection agency meeting the requirements of this section shall be accepted.
 
@@ -8905,14 +9105,18 @@ Approved end-jointed lumber identified by a grade mark conforming to Section R60
 Glued-laminated timbers shall be manufactured and identified as required in ANSI/AITC A190.1 and ASTM D 3737.
 
 
-### R602.1.4 Structural log members.Structural log members shall comply with the provisions of ICC 400.R602.1.5 Structural composite lumber.
+### R602.1.4 Structural log members.
 
+
+Structural log members shall comply with the provisions of ICC 400.R602.1.5 Structural composite lumber.
 
 Structural capacities for structural composite lumber shall be established and monitored in accordance with ASTM D 5456.
 
 
-### R602.1.6 Cross-laminated timber.Cross-laminated timber shall be manufactured and identified as required by ANSI/APA PRG 320.R602.1.7 Engineered wood rim board.Engineered wood rim boards shall conform to ANSI/APA PRR 410 or shall be evaluated in accordance with ASTM D 7672. Structural capacities shall be in accordance with either ANSI/APA PRR 410 or established in accordance with ASTM D 7672. Rim boards conforming to ANSI/APA PRR 410 shall be marked in accordance with that standard.R602.1.8 Wood structural panels.Wood structural panel sheathing shall conform to DOC PS 1, DOC PS 2 or, when manufactured in Canada, CSA O437 or CSA O325. Panels shall be identified for grade, bond classification, and performance category by a grade mark or certificate of inspection issued by an approved agency.R602.1.9 Particleboard.Particleboard shall conform to ANSI A208.1. Particleboard shall be identified by the grade mark or certificate of inspection issued by an approved agency.R602.1.10 Fiberboard.
+### R602.1.6 Cross-laminated timber.
 
+
+Cross-laminated timber shall be manufactured and identified as required by ANSI/APA PRG 320.R602.1.7 Engineered wood rim board.Engineered wood rim boards shall conform to ANSI/APA PRR 410 or shall be evaluated in accordance with ASTM D 7672. Structural capacities shall be in accordance with either ANSI/APA PRR 410 or established in accordance with ASTM D 7672. Rim boards conforming to ANSI/APA PRR 410 shall be marked in accordance with that standard.R602.1.8 Wood structural panels.Wood structural panel sheathing shall conform to DOC PS 1, DOC PS 2 or, when manufactured in Canada, CSA O437 or CSA O325. Panels shall be identified for grade, bond classification, and performance category by a grade mark or certificate of inspection issued by an approved agency.R602.1.9 Particleboard.Particleboard shall conform to ANSI A208.1. Particleboard shall be identified by the grade mark or certificate of inspection issued by an approved agency.R602.1.10 Fiberboard.
 
 Fiberboard shall conform to ASTM C 208. Fiberboard sheathing, where used structurally, shall be identified by an approved agency as conforming to ASTM C 208.
 
@@ -8925,8 +9129,10 @@ Studs shall be a minimum No. 3, standard or stud grade lumber.
 Exception: Bearing studs not supporting floors and non-bearing studs shall be permitted to be utility grade lumber, provided the studs are spaced in accordance with Table R602.3(5).
 
 
-### R602.3 Design and construction.Exterior walls of wood-frame construction shall be designed and constructed in accordance with the provisions of this chapter and Figures R602.3(1) and R602.3(2), or in accordance with AWC NDS. Components of exterior walls shall be fastened in accordance with Tables R602.3(1) through R602.3(4). Wall sheathing shall be fastened directly to framing members and, where placed on the exterior side of an exterior wall, shall be capable of resisting the wind pressures listed in Table R301.2(2) adjusted for height and exposure using Table R301.2(3) and shall conform to the requirements of Table R602.3(3). Wall sheathing used only for exterior wall covering purposes shall comply with Section R703.
+### R602.3 Design and construction.
 
+
+Exterior walls of wood-frame construction shall be designed and constructed in accordance with the provisions of this chapter and Figures R602.3(1) and R602.3(2), or in accordance with AWC NDS. Components of exterior walls shall be fastened in accordance with Tables R602.3(1) through R602.3(4). Wall sheathing shall be fastened directly to framing members and, where placed on the exterior side of an exterior wall, shall be capable of resisting the wind pressures listed in Table R301.2(2) adjusted for height and exposure using Table R301.2(3) and shall conform to the requirements of Table R602.3(3). Wall sheathing used only for exterior wall covering purposes shall comply with Section R703.
 
 Studs shall be continuous from support at the sole plate to a support at the top plate to resist loads perpendicular to the wall. The support shall be a foundation or floor, ceiling or roof diaphragm or shall be designed in accordance with accepted engineering practice.
 
@@ -9421,8 +9627,10 @@ FIGURE R602.3(2)
 FRAMING DETAILS
 
 
-### R602.3.1 Stud size, height and spacing.The size, height and spacing of studs shall be in accordance with Table R602.3.(5).
+### R602.3.1 Stud size, height and spacing.
 
+
+The size, height and spacing of studs shall be in accordance with Table R602.3.(5).
 
 Exceptions:
 
@@ -9494,8 +9702,10 @@ Exceptions:
 Studs shall have full bearing on a nominal 2-by (51 mm) or larger plate or sill having a width not less than to the width of the studs.
 
 
-### R602.3.5 Braced wall panel uplift load path.Braced wall panels located at exterior walls that support roof rafters or trusses (including stories below top story) shall have the framing members connected in accordance with one of the following:
+### R602.3.5 Braced wall panel uplift load path.
 
+
+Braced wall panels located at exterior walls that support roof rafters or trusses (including stories below top story) shall have the framing members connected in accordance with one of the following:
 
 1.	Fastening in accordance with Table R602.3(1) where:
 
@@ -9725,8 +9935,10 @@ b.	Tabulated values assume #2 grade lumber, wet service and incising for refract
 c.	Porch depth is measured horizontally from building face to centerline of the header. For depths between those shown, spans are permitted to be interpolated.
 
 
-### R602.7.1 Single member headers.Single headers shall be framed with a single flat 2-inch-nominal (51 mm) member or wall plate not less in width than the wall studs on the top and bottom of the header in accordance with Figures R602.7.1(1) and R602.7.1(2) and face nailed to the top and bottom of the header with 10d box nails (3 inches × 0.128 inches) spaced 12 inches on center.FIGURE R602.7.1(1)
+### R602.7.1 Single member headers.
 
+
+Single headers shall be framed with a single flat 2-inch-nominal (51 mm) member or wall plate not less in width than the wall studs on the top and bottom of the header in accordance with Figures R602.7.1(1) and R602.7.1(2) and face nailed to the top and bottom of the header with 10d box nails (3 inches × 0.128 inches) spaced 12 inches on center.FIGURE R602.7.1(1)
 
 SINGLE MEMBER HEADER IN EXTERIOR BEARING WALL
 
@@ -9745,8 +9957,10 @@ FIGURE R602.7.2
 RIM BOARD HEADER CONSTRUCTION
 
 
-### R602.7.3 Wood structural panel box headers.Wood structural panel box headers shall be constructed in accordance with Figure R602.7.3 and Table R602.7.3.TABLE R602.7.3
+### R602.7.3 Wood structural panel box headers.
 
+
+Wood structural panel box headers shall be constructed in accordance with Figure R602.7.3 and Table R602.7.3.TABLE R602.7.3
 
 MAXIMUM SPANS FOR WOOD STRUCTURAL PANEL BOX HEADERSa
 
@@ -9811,8 +10025,10 @@ TYPICAL WOOD STRUCTURAL PANEL BOX HEADER CONSTRUCTION
 Load-bearing headers are not required in interior or exterior nonbearing walls. A single flat 2-inch by 4-inch (51 mm by 102 mm) member shall be permitted to be used as a header in interior or exterior non-bearing walls for openings up to 8 feet (2438 mm) in width if the vertical distance to the parallel nailing surface above is not more than 24 inches (610 mm). For such nonbearing headers, cripples or blocking are not required above the header.
 
 
-### R602.7.5 Supports for headers.Headers shall be supported on each end with one or more jack studs or with approved framing anchors in accordance with Table R602.7(1) or R602.7(2). The full-height stud adjacent to each end of the header shall be end nailed to each end of the header with four-16d nails (3.5 inches × 0.135 inches). The minimum number of full-height studs at each end of a header shall be in accordance with Table R602.7.5.TABLE R602.7.5
+### R602.7.5 Supports for headers.
 
+
+Headers shall be supported on each end with one or more jack studs or with approved framing anchors in accordance with Table R602.7(1) or R602.7(2). The full-height stud adjacent to each end of the header shall be end nailed to each end of the header with four-16d nails (3.5 inches × 0.135 inches). The minimum number of full-height studs at each end of a header shall be in accordance with Table R602.7.5.TABLE R602.7.5
 
 MINIMUM NUMBER OF FULL HEIGHT STUDS AT EACH END OF HEADERS IN EXTERIOR WALLS
 
@@ -9874,8 +10090,10 @@ BRACED WALL LINES
 Exterior walls parallel to a braced wall line shall be offset not more than 4 feet (1219 mm) from the designated braced wall line location as shown in Figure R602.10.1.1. Interior walls used as bracing shall be offset not more than 4 feet (1219 mm) from a braced wall line through the interior of the building as shown in Figure R602.10.1.1.
 
 
-### R602.10.1.3 Spacing of braced wall lines.The spacing between parallel braced wall lines shall be in accordance with Table R602.10.1.3. Intermediate braced wall lines through the interior of the building shall be permitted.TABLE R602.10.1.3
+### R602.10.1.3 Spacing of braced wall lines.
 
+
+The spacing between parallel braced wall lines shall be in accordance with Table R602.10.1.3. Intermediate braced wall lines through the interior of the building shall be permitted.TABLE R602.10.1.3
 
 BRACED WALL LINE SPACING
 
@@ -9945,8 +10163,10 @@ FIGURE R602.10.2.2
 LOCATION OF BRACED WALL PANELS
 
 
-### R602.10.2.2.1 Location of braced wall panels in Seismic Design Categories D0, D1 and D2.Braced wall panels shall be located at each end of a braced wall line.
+### R602.10.2.2.1 Location of braced wall panels in Seismic Design Categories D0, D1 and D2.
 
+
+Braced wall panels shall be located at each end of a braced wall line.
 
 Exception: Braced wall panels constructed of Method WSP or BV-WSP and continuous sheathing methods as specified in Section R602.10.4 shall be permitted to begin not more than 10 feet (3048 mm) from each end of a braced wall line provided each end complies with one of the following:
 
@@ -10629,8 +10849,10 @@ Exceptions:
 3.	Except for Method LIB, gypsum wall board is permitted to be omitted provided the required length of bracing in Tables R602.10.3(1) and R602.10.3(3) is multiplied by the appropriate adjustment factor in Tables R602.10.3(2) and R602.10.3(4), respectively, unless otherwise required by Section R302.6.
 
 
-### R602.10.5 Minimum length of a braced wall panel.The minimum length of a braced wall panel shall comply with Table R602.10.5. For Methods CS-WSP and CS-SFB, the minimum panel length shall be based on the adjacent clear opening height in accordance with Table R602.10.5 and Figure R602.10.5. Where a panel has an opening on either side of differing heights, the taller opening height shall be used to determine the panel length.TABLE R602.10.5
+### R602.10.5 Minimum length of a braced wall panel.
 
+
+The minimum length of a braced wall panel shall comply with Table R602.10.5. For Methods CS-WSP and CS-SFB, the minimum panel length shall be based on the adjacent clear opening height in accordance with Table R602.10.5 and Figure R602.10.5. Where a panel has an opening on either side of differing heights, the taller opening height shall be used to determine the panel length.TABLE R602.10.5
 
 MINIMUM LENGTH OF BRACED WALL PANELS
 
@@ -10742,8 +10964,10 @@ a.	Linear interpolation shall be permitted.
 Methods ABW, PFH, PFG, CS-PF and BV-WSP shall be constructed as specified in Sections R602.10.6.1 through R602.10.6.5.
 
 
-### R602.10.6.1 Method ABW: Alternate braced wall panels.Method ABW braced wall panels shall be constructed in accordance with Figure R602.10.6.1. The hold-down force shall be in accordance with Table R602.10.6.1.TABLE R602.10.6.1
+### R602.10.6.1 Method ABW: Alternate braced wall panels.
 
+
+Method ABW braced wall panels shall be constructed in accordance with Figure R602.10.6.1. The hold-down force shall be in accordance with Table R602.10.6.1.TABLE R602.10.6.1
 
 MINIMUM HOLD-DOWN FORCES FOR METHOD ABW BRACED WALL PANELS
 
@@ -10770,24 +10994,30 @@ FIGURE R602.10.6.1
 METHOD ABW—ALTERNATE BRACED WALL PANEL
 
 
-### R602.10.6.2 Method PFH: Portal frame with hold-downs.Method PFH braced wall panels shall be constructed in accordance with Figure R602.10.6.2.For SI: 1 inch = 25.4 mm, 1 foot = 304.8 mm.
+### R602.10.6.2 Method PFH: Portal frame with hold-downs.
 
+
+Method PFH braced wall panels shall be constructed in accordance with Figure R602.10.6.2.For SI: 1 inch = 25.4 mm, 1 foot = 304.8 mm.
 
 FIGURE R602.10.6.2
 
 METHOD PFH—PORTAL FRAME WITH HOLD-DOWNS
 
 
-### R602.10.6.3 Method PFG: Portal frame at garage door openings in Seismic Design Categories A, B and C.Where supporting a roof or one story and a roof, a Method PFG braced wall panel constructed in accordance with Figure R602.10.6.3 shall be permitted on either side of garage door openings.For SI: 1 inch = 25.4 mm, 1 foot = 304.8 mm.
+### R602.10.6.3 Method PFG: Portal frame at garage door openings in Seismic Design Categories A, B and C.
 
+
+Where supporting a roof or one story and a roof, a Method PFG braced wall panel constructed in accordance with Figure R602.10.6.3 shall be permitted on either side of garage door openings.For SI: 1 inch = 25.4 mm, 1 foot = 304.8 mm.
 
 FIGURE R602.10.6.3
 
 METHOD PFG—PORTAL FRAME AT GARAGE DOOR OPENINGS IN SEISMIC DESIGN CATEGORIES A, B AND C
 
 
-### R602.10.6.4 Method CS-PF: Continuously sheathed portal frame.Continuously sheathed portal frame braced wall panels shall be constructed in accordance with Figure R602.10.6.4 and Table R602.10.6.4. The number of continuously sheathed portal frame panels in a single braced wall line shall not exceed four.For SI: 1 inch = 25.4 mm, 1 foot = 304.8 mm.
+### R602.10.6.4 Method CS-PF: Continuously sheathed portal frame.
 
+
+Continuously sheathed portal frame braced wall panels shall be constructed in accordance with Figure R602.10.6.4 and Table R602.10.6.4. The number of continuously sheathed portal frame panels in a single braced wall line shall not exceed four.For SI: 1 inch = 25.4 mm, 1 foot = 304.8 mm.
 
 FIGURE R602.10.6.4
 
@@ -10908,8 +11138,10 @@ FIGURE R602.10.6.5
 METHOD BV-WSP—WALL BRACING FOR DWELLINGS WITH STONE AND MASONRY VENEER IN SEISMIC DESIGN CATEGORIES D0, D1 and D2
 
 
-### R602.10.6.5.1 Length of bracing.The length of bracing along each braced wall line shall be the greater of that required by the ultimate design wind speed and braced wall line spacing in accordance with Table R602.10.3(1) as adjusted by the factors in Table R602.10.3(2) or the seismic design category and braced wall line length in accordance with Table R602.10.6.5. Angled walls shall be permitted to be counted in accordance with Section R602.10.1.4, and braced wall panel location shall be in accordance with Section R602.10.2.2. Spacing between braced wall lines shall be in accordance with Table R602.10.1.3. The seismic adjustment factors in Table R602.10.3(4) shall not be applied to the length of bracing determined using Table R602.10.6.5, except that the bracing amount increase for braced wall line spacing greater than 25 feet (7620 mm) in accordance with Table R602.10.1.3 shall be required. The minimum total length of bracing in a braced wall line, after all adjustments have been taken, shall not be less than 48 inches (1219 mm) total.R602.10.7 Ends of braced wall lines with continuous sheathing.
+### R602.10.6.5.1 Length of bracing.
 
+
+The length of bracing along each braced wall line shall be the greater of that required by the ultimate design wind speed and braced wall line spacing in accordance with Table R602.10.3(1) as adjusted by the factors in Table R602.10.3(2) or the seismic design category and braced wall line length in accordance with Table R602.10.6.5. Angled walls shall be permitted to be counted in accordance with Section R602.10.1.4, and braced wall panel location shall be in accordance with Section R602.10.2.2. Spacing between braced wall lines shall be in accordance with Table R602.10.1.3. The seismic adjustment factors in Table R602.10.3(4) shall not be applied to the length of bracing determined using Table R602.10.6.5, except that the bracing amount increase for braced wall line spacing greater than 25 feet (7620 mm) in accordance with Table R602.10.1.3 shall be required. The minimum total length of bracing in a braced wall line, after all adjustments have been taken, shall not be less than 48 inches (1219 mm) total.R602.10.7 Ends of braced wall lines with continuous sheathing.
 
 E
 
@@ -11014,8 +11246,10 @@ FIGURE R602.10.9
 MASONRY STEM WALLS SUPPORTING BRACED WALL PANELS
 
 
-### R602.10.9.1 Braced wall panel support for Seismic Design Categories D0, D1 and D2.In Seismic Design Categories D0, D1 and D2, braced wall panel footings shall be as specified in Section R403.1.2.R602.10.10 Panel joints.
+### R602.10.9.1 Braced wall panel support for Seismic Design Categories D0, D1 and D2.
 
+
+In Seismic Design Categories D0, D1 and D2, braced wall panel footings shall be as specified in Section R403.1.2.R602.10.10 Panel joints.
 
 Vertical joints of panel sheathing shall occur over, and be fastened to, common studs. Horizontal joints in braced wall panels shall occur over, and be fastened to, common blocking of a minimum 11/2 inch (38 mm) thickness.
 
@@ -11030,8 +11264,10 @@ Exceptions:
 4.	Where Method GB panels are installed horizontally, blocking of horizontal joints is not required.
 
 
-### R602.10.11 Cripple wall bracing.Cripple walls shall be constructed in accordance with Section R602.9 and braced in accordance with this section. Cripple walls shall be braced with the length and method of bracing used for the wall above in accordance with Tables R602.10.3(1) and R602.10.3(3), and the applicable adjustment factors in Table R602.10.3(2) or R602.10.3(4), respectively, except that the length of cripple wall bracing shall be multiplied by a factor of 1.15. Where gypsum wall board is not used on the inside of the cripple wall bracing, the length adjustments for the elimination of the gypsum wallboard, or equivalent, shall be applied as directed in Tables R602.10.3(2) and R602.10.3(4) to the length of cripple wall bracing required. This adjustment shall be taken in addition to the 1.15 increase.R602.10.11.1 Cripple wall bracing for Seismic Design Categories D0 and D1 and townhouses in Seismic Design Category C.
+### R602.10.11 Cripple wall bracing.
 
+
+Cripple walls shall be constructed in accordance with Section R602.9 and braced in accordance with this section. Cripple walls shall be braced with the length and method of bracing used for the wall above in accordance with Tables R602.10.3(1) and R602.10.3(3), and the applicable adjustment factors in Table R602.10.3(2) or R602.10.3(4), respectively, except that the length of cripple wall bracing shall be multiplied by a factor of 1.15. Where gypsum wall board is not used on the inside of the cripple wall bracing, the length adjustments for the elimination of the gypsum wallboard, or equivalent, shall be applied as directed in Tables R602.10.3(2) and R602.10.3(4) to the length of cripple wall bracing required. This adjustment shall be taken in addition to the 1.15 increase.R602.10.11.1 Cripple wall bracing for Seismic Design Categories D0 and D1 and townhouses in Seismic Design Category C.
 
 In addition to the requirements in Section R602.10.11, the distance between adjacent edges of braced wall panels for cripple walls along a braced wall line shall be 14 feet (4267 mm) maximum.
 
@@ -11082,8 +11318,10 @@ FIGURE R602.11.2
 STEPPED FOUNDATION CONSTRUCTION
 
 
-### R602.12 Simplified wall bracing.Buildings meeting all of the conditions listed below shall be permitted to be braced in accordance with this section as an alternate to the requirements of Section R602.10. The entire building shall be braced in accordance with this section; the use of other bracing provisions of Section R602.10, except as specified herein, shall not be permitted.
+### R602.12 Simplified wall bracing.
 
+
+Buildings meeting all of the conditions listed below shall be permitted to be braced in accordance with this section as an alternate to the requirements of Section R602.10. The entire building shall be braced in accordance with this section; the use of other bracing provisions of Section R602.10, except as specified herein, shall not be permitted.
 
 1.	There shall be not more than three stories above the top of a concrete or masonry foundation or basement wall. Permanent wood foundations shall not be permitted.
 
@@ -11134,8 +11372,10 @@ A bracing unit shall be a full-height sheathed segment of the exterior wall with
 Segments of wall compliant with Section R602.12.3 and longer than the minimum bracing unit length shall be considered as multiple bracing units. The number of bracing units shall be determined by dividing the wall segment length by the minimum bracing unit length. Full-height sheathed segments of wall narrower than the minimum bracing unit length shall not contribute toward a bracing unit except as specified in Section R602.12.6.
 
 
-### R602.12.4 Number of bracing units.Each side of the circumscribed rectangle, as shown in Figure R602.12.1, shall have, at a minimum, the number of bracing units in accordance with Table R602.12.4 placed on the parallel exterior walls facing the side of the rectangle. Bracing units shall then be placed using the distribution requirements specified in Section R602.12.5.TABLE R602.12.4
+### R602.12.4 Number of bracing units.
 
+
+Each side of the circumscribed rectangle, as shown in Figure R602.12.1, shall have, at a minimum, the number of bracing units in accordance with Table R602.12.4 placed on the parallel exterior walls facing the side of the rectangle. Bracing units shall then be placed using the distribution requirements specified in Section R602.12.5.TABLE R602.12.4
 
 MINIMUM NUMBER OF BRACING UNITS ON EACH SIDE OF THE CIRCUMSCRIBED RECTANGLE
 
@@ -11219,8 +11459,10 @@ The bracing methods referenced in Section R602.10 and specified in Sections R602
 Braced wall panels constructed as Method CS-G in accordance with Tables R602.10.4 and R602.10.5 shall be permitted for one-story garages where all framed portions of all exterior walls are sheathed with wood structural panels. Each CS-G panel shall be equivalent to 0.5 of a bracing unit. Segments of wall that include a Method CS-G panel shall meet the requirements of Section R602.10.4.2.
 
 
-### R602.12.6.2 Method CS-PF.Braced wall panels constructed as Method CS-PF in accordance with Section R602.10.6.4 shall be permitted where all framed portions of all exterior walls are sheathed with wood structural panels. Each CS-PF panel shall equal 0.75 bracing units. Not more than four CS-PF panels shall be permitted on all segments of walls parallel to each side of the circumscribed rectangle. Segments of wall that include a Method CS-PF panel shall meet the requirements of Section R602.10.4.2.R602.12.6.3 Methods ABW, PFH and PFG.Braced wall panels constructed as Method ABW, PFH and PFG shall be permitted where bracing units are constructed using wood structural panels applied either continuously or intermittently. Each ABW and PFH panel shall equal one bracing unit and each PFG panel shall be equal to 0.75 bracing unit.R602.12.7 Lateral support.
+### R602.12.6.2 Method CS-PF.
 
+
+Braced wall panels constructed as Method CS-PF in accordance with Section R602.10.6.4 shall be permitted where all framed portions of all exterior walls are sheathed with wood structural panels. Each CS-PF panel shall equal 0.75 bracing units. Not more than four CS-PF panels shall be permitted on all segments of walls parallel to each side of the circumscribed rectangle. Segments of wall that include a Method CS-PF panel shall meet the requirements of Section R602.10.4.2.R602.12.6.3 Methods ABW, PFH and PFG.Braced wall panels constructed as Method ABW, PFH and PFG shall be permitted where bracing units are constructed using wood structural panels applied either continuously or intermittently. Each ABW and PFH panel shall equal one bracing unit and each PFG panel shall be equal to 0.75 bracing unit.R602.12.7 Lateral support.
 
 For bracing units located along the eaves, the vertical distance from the outside edge of the top wall plate to the roof sheathing above shall not exceed 9.25 inches (235 mm) at the location of a bracing unit unless lateral support is provided in accordance with Section R602.10.8.2.
 
@@ -11240,8 +11482,10 @@ ESR603.1 General.
 Elements shall be straight and free of any defects that would significantly affect structural performance. Cold-formed steel wall framing members shall be in accordance with the requirements of this section.
 
 
-### R603.1.1 Applicability limits.The provisions of this section shall control the construction of exterior cold-formed steel wall framing and interior load-bearing cold-formed steel wall framing for buildings not more than 60 feet (18 288 mm) long perpendicular to the joist or truss span, not more than 40 feet (12 192 mm) wide parallel to the joist or truss span, and less than or equal to three stories above grade plane. Exterior walls installed in accordance with the provisions of this section shall be considered as load-bearing walls. Cold-formed steel walls constructed in accordance with the provisions of this section shall be limited to sites where the ultimate design wind speed is less than 139 miles per hour (62 m/s), Exposure Category B or C, and the ground snow load is less than or equal to 70 pounds per square foot (3.35 kPa).R603.1.2 In-line framing.
+### R603.1.1 Applicability limits.
 
+
+The provisions of this section shall control the construction of exterior cold-formed steel wall framing and interior load-bearing cold-formed steel wall framing for buildings not more than 60 feet (18 288 mm) long perpendicular to the joist or truss span, not more than 40 feet (12 192 mm) wide parallel to the joist or truss span, and less than or equal to three stories above grade plane. Exterior walls installed in accordance with the provisions of this section shall be considered as load-bearing walls. Cold-formed steel walls constructed in accordance with the provisions of this section shall be limited to sites where the ultimate design wind speed is less than 139 miles per hour (62 m/s), Exposure Category B or C, and the ground snow load is less than or equal to 70 pounds per square foot (3.35 kPa).R603.1.2 In-line framing.
 
 Load-bearing cold-formed steel studs constructed in accordance with Section R603 shall be located in-line with joists, trusses and rafters in accordance with Figure R603.1.2 and the tolerances specified as follows:
 
@@ -11394,8 +11638,10 @@ WALL STUD WEB HOLE PATCH
 Exterior cold-formed steel framed walls and interior load-bearing cold-formed steel framed walls shall be constructed in accordance with the provisions of this section.
 
 
-### R603.3.1 Wall to foundation or floor connection.Cold-formed steel framed walls shall be anchored to foundations or floors in accordance with Table R603.3.1 and Figure R603.3.1(1), R603.3.1(2), R603.3.1(3) or R603.3.1(4). Anchor bolts shall be located not more than 12 inches (305 mm) from corners or the termination of bottom tracks. Anchor bolts shall extend not less than 15 inches (381 mm) into masonry or 7 inches (178 mm) into concrete. Foundation anchor straps shall be permitted, in lieu of anchor bolts, if spaced as required to provide equivalent anchorage to the required anchor bolts and installed in accordance with manufacturer’s requirements.TABLE R603.3.1
+### R603.3.1 Wall to foundation or floor connection.
 
+
+Cold-formed steel framed walls shall be anchored to foundations or floors in accordance with Table R603.3.1 and Figure R603.3.1(1), R603.3.1(2), R603.3.1(3) or R603.3.1(4). Anchor bolts shall be located not more than 12 inches (305 mm) from corners or the termination of bottom tracks. Anchor bolts shall extend not less than 15 inches (381 mm) into masonry or 7 inches (178 mm) into concrete. Foundation anchor straps shall be permitted, in lieu of anchor bolts, if spaced as required to provide equivalent anchorage to the required anchor bolts and installed in accordance with manufacturer’s requirements.TABLE R603.3.1
 
 WALL TO FOUNDATION OR FLOOR CONNECTION REQUIREMENTSa, b
 
@@ -11579,8 +11825,10 @@ c.	Stud height, h, is measured from wall bottom track to wall top track or brace
 d.	Foundation anchor straps are permitted in place of anchor bolts if spaced as required to provide equivalent anchorage to the required anchor bolts and installed in accordance with manufacturer’s requirements.
 
 
-### R603.3.2 Minimum stud sizes.Cold-formed steel walls shall be constructed in accordance with Figure R603.3.1(1), R603.3.1(2) or R603.3.1(3), as applicable. Exterior wall stud size and thickness shall be determined in accordance with the limits set forth in Tables R603.3.2(2) through R603.3.2(16). Interior load-bearing wall stud size and thickness shall be determined in accordance with the limits set forth in Tables R603.3.2(2) through R603.3.2(16) based upon an ultimate design wind speed of 115 miles per hour (51 m/s), Exposure Category B, and the building width, stud spacing and snow load, as appropriate. Fastening requirements shall be in accordance with Section R603.2.5 and Table R603.3.2(1). Top and bottom tracks shall have the same minimum thickness as the wall studs.
+### R603.3.2 Minimum stud sizes.
 
+
+Cold-formed steel walls shall be constructed in accordance with Figure R603.3.1(1), R603.3.1(2) or R603.3.1(3), as applicable. Exterior wall stud size and thickness shall be determined in accordance with the limits set forth in Tables R603.3.2(2) through R603.3.2(16). Interior load-bearing wall stud size and thickness shall be determined in accordance with the limits set forth in Tables R603.3.2(2) through R603.3.2(16) based upon an ultimate design wind speed of 115 miles per hour (51 m/s), Exposure Category B, and the building width, stud spacing and snow load, as appropriate. Fastening requirements shall be in accordance with Section R603.2.5 and Table R603.3.2(1). Top and bottom tracks shall have the same minimum thickness as the wall studs.
 
 Exterior wall studs shall be permitted to be reduced to the next thinner size, as shown in Tables R603.3.2(2) through R603.3.2(16), but not less than 33 mils (0.84 mm), where both of the following conditions exist:
 
@@ -12501,8 +12749,10 @@ c.	Building width is in the direction of horizontal framing members supported by
 d.	Minimum Grade 33 ksi steel shall be used for 33 mil and 43 mil thicknesses. Minimum Grade 50 ksi steel shall be used for 54 and 68 mil thicknesses.
 
 
-### R603.3.2.1 Gable endwalls.The size and thickness of gable endwall studs with heights less than or equal to 10 feet (3048 mm) shall be permitted in accordance with the limits set forth in Table R603.3.2.1(1). The size and thickness of gable endwall studs with heights greater than 10 feet (3048 mm) shall be determined in accordance with the limits set forth in Table R603.3.2.1(2)TABLE R603.3.2.1(1)
+### R603.3.2.1 Gable endwalls.
 
+
+The size and thickness of gable endwall studs with heights less than or equal to 10 feet (3048 mm) shall be permitted in accordance with the limits set forth in Table R603.3.2.1(1). The size and thickness of gable endwall studs with heights greater than 10 feet (3048 mm) shall be determined in accordance with the limits set forth in Table R603.3.2.1(2)TABLE R603.3.2.1(1)
 
 ALL BUILDING WIDTHS GABLE ENDWALLS 8, 9 OR 10 FEET IN HEIGHTa, b, c, d
 
@@ -13061,8 +13311,10 @@ c.	For roof slopes of 6:12 or greater, the required number of screws shall be pe
 d.	Screws can be replaced by an uplift connector that has a capacity of the number of screws multiplied by 164 pounds.
 
 
-### R603.8 Head and sill track.Head track spans above door and window openings and sill track spans beneath window openings shall comply with Table R603.8. For openings less than 4 feet (1219 mm) in height that have both a head track and a sill track, multiplying the spans by 1.75 shall be permitted in Table R603.8. For openings less than or equal to 6 feet (1829 mm) in height that have both a head track and a sill track, multiplying the spans in Table R603.8 by 1.50 shall be permitted.TABLE R603.8
+### R603.8 Head and sill track.
 
+
+Head track spans above door and window openings and sill track spans beneath window openings shall comply with Table R603.8. For openings less than 4 feet (1219 mm) in height that have both a head track and a sill track, multiplying the spans by 1.75 shall be permitted in Table R603.8. For openings less than or equal to 6 feet (1829 mm) in height that have both a head track and a sill track, multiplying the spans in Table R603.8 by 1.50 shall be permitted.TABLE R603.8
 
 HEAD AND SILL TRACK SPAN
 
@@ -13399,14 +13651,18 @@ In Seismic Design Categories D0, D1 and D2, the required length of structural sh
 
 WOOD STRUCTURAL PANELS
 
-### R604.1 Identification and grade.Wood structural panels shall conform to DOC PS 1, DOC PS 2 or ANSI/APA PRP 210, CSA O437 or CSA O325. Panels shall be identified by a grade mark or certificate of inspection issued by an approved agency.R604.2 Allowable spans.
+### R604.1 Identification and grade.
 
+
+Wood structural panels shall conform to DOC PS 1, DOC PS 2 or ANSI/APA PRP 210, CSA O437 or CSA O325. Panels shall be identified by a grade mark or certificate of inspection issued by an approved agency.R604.2 Allowable spans.
 
 The maximum allowable spans for wood structural panel wall sheathing shall not exceed the values set forth in Table R602.3(3).
 
 
-### R604.3 Installation.Wood structural panel wall sheathing shall be attached to framing in accordance with Table R602.3(1) or R602.3(3).SECTION R605
+### R604.3 Installation.
 
+
+Wood structural panel wall sheathing shall be attached to framing in accordance with Table R602.3(1) or R602.3(3).SECTION R605
 PARTICLEBOARD
 
 ES
@@ -13437,8 +13693,10 @@ Masonry construction shall be designed and constructed in accordance with the pr
 When the empirical design provisions of Appendix A of TMS 402/ACI 530/ASCE 5, the provisions of TMS 403, or the provisions of this section are used to design masonry, project drawings, typical details and specifications are not required to bear the seal of the architect or engineer responsible for design, unless otherwise required by the state law of the jurisdiction having authority.
 
 
-### R606.2 Masonry construction materials.R606.2.1 Concrete masonry units.Concrete masonry units shall conform to the following standards: ASTM C 55 for concrete brick; ASTM C 73 for calcium silicate face brick; ASTM C 90 for load-bearing concrete masonry units; ASTM C 744 for prefaced concrete and calcium silicate masonry units; or ASTM C 1634 for concrete facing brick.R606.2.2 Clay or shale masonry units.Clay or shale masonry units shall conform to the following standards: ASTM C 34 for structural clay load-bearing wall tile; ASTM C 56 for structural clay nonload-bearing wall tile; ASTM C 62 for building brick (solid masonry units made from clay or shale); ASTM C 1088 for solid units of thin veneer brick; ASTM C 126 for ceramic-glazed structural clay facing tile, facing brick and solid masonry units; ASTM C 212 for structural clay facing tile; ASTM C 216 for facing brick (solid masonry units made from clay or shale); ASTM C652 for hollow brick (hollow masonry units made from clay or shale); or ASTM C1405 for glazed brick (single-fired solid brick units).
+### R606.2 Masonry construction materials.
 
+
+R606.2.1 Concrete masonry units.Concrete masonry units shall conform to the following standards: ASTM C 55 for concrete brick; ASTM C 73 for calcium silicate face brick; ASTM C 90 for load-bearing concrete masonry units; ASTM C 744 for prefaced concrete and calcium silicate masonry units; or ASTM C 1634 for concrete facing brick.R606.2.2 Clay or shale masonry units.Clay or shale masonry units shall conform to the following standards: ASTM C 34 for structural clay load-bearing wall tile; ASTM C 56 for structural clay nonload-bearing wall tile; ASTM C 62 for building brick (solid masonry units made from clay or shale); ASTM C 1088 for solid units of thin veneer brick; ASTM C 126 for ceramic-glazed structural clay facing tile, facing brick and solid masonry units; ASTM C 212 for structural clay facing tile; ASTM C 216 for facing brick (solid masonry units made from clay or shale); ASTM C652 for hollow brick (hollow masonry units made from clay or shale); or ASTM C1405 for glazed brick (single-fired solid brick units).
 
 Exception: Structural clay tile for nonstructural use in fireproofing of structural members and in wall furring shall not be required to meet the compressive strength specifications. The fire-resistance rating shall be determined in accordance with ASTM E 119 or UL 263 and shall comply with the requirements of Section R302.R606.2.3 AAC masonry.AAC masonry units shall conform to ASTM C 1386 for the strength class specified.R606.2.4 Stone masonry units.Stone masonry units shall conform to the following standards: ASTM C 503 for marble building stone (exterior); ASTM C 568 for limestone building stone; ASTM C 615 for granite building stone; ASTM C 616 for sandstone building stone; or ASTM C 629 for slate building stone.R606.2.5 Architectural cast stone.Architectural cast stone shall conform to ASTM C 1364.R606.2.6 Second hand units.Second hand masonry units shall not be reused unless they conform to the requirements of new units. The units shall be of whole, sound materials and free from cracks and other defects that will interfere with proper laying or use. Old mortar shall be cleaned from the unit before reuse.R606.2.7 Mortar.Except for mortars listed in Sections R606.2.8, R606.2.9 and R606.2.10, mortar for use in masonry construction shall meet the proportion specifications of Table R606.2.7 or the property specifications of ASTM C 270. The type of mortar shall be in accordance with Sections R606.2.7.1, R606.2.7.2 and R606.2.7.3.TABLE R606.2.7
 
@@ -13489,8 +13747,10 @@ b.	Two air-entraining materials shall not be combined in mortar.
 c.	Hydrated lime conforming to the requirements of ASTM C 207.
 
 
-### R606.2.7.1 Foundation walls.Mortar for masonry foundation walls constructed as set forth in Tables R404.1.1(1) through R404.1.1(4) shall be Type M or S mortar.R606.2.7.2 Masonry in Seismic Design Categories A, B and C.Mortar for masonry serving as the lateral-force-resisting system in Seismic Design Categories A, B and C shall be Type M, S or N mortar.R606.2.7.3 Masonry in Seismic Design Categories D0, D1 and D2.Mortar for masonry serving as the lateral-force-resisting system in Seismic Design Categories D0, D1 and D2 shall be Type M or S Portland cement-lime or mortar cement mortar.R606.2.8 Surface-bonding mortar.Surface-bonding mortar shall comply with ASTM C 887. Surface bonding of concrete masonry units shall comply with ASTM C 946.R606.2.9 Mortar for AAC masonry.Thin-bed mortar for AAC masonry shall comply with Article 2.1 C.1 of TMS 602/ACI 530.1/ASCE 6. Mortar used for the leveling courses of AAC masonry shall comply with Article 2.1 C.2 of TMS 602/ACI 530.1/ASCE 6.R606.2.10 Mortar for adhered masonry veneer.Mortar for use with adhered masonry veneer shall conform to ASTM C 270 Type S or Type N or shall comply with ANSI A118.4 for latex-modified portland cement mortar.R606.2.11 Grout.Grout shall consist of cementitious material and aggregate in accordance with ASTM C 476 or the proportion specifications of Table R606.2.11. Type M or Type S mortar to which sufficient water has been added to produce pouring consistency shall be permitted to be used as grout.TABLE R606.2.11
+### R606.2.7.1 Foundation walls.
 
+
+Mortar for masonry foundation walls constructed as set forth in Tables R404.1.1(1) through R404.1.1(4) shall be Type M or S mortar.R606.2.7.2 Masonry in Seismic Design Categories A, B and C.Mortar for masonry serving as the lateral-force-resisting system in Seismic Design Categories A, B and C shall be Type M, S or N mortar.R606.2.7.3 Masonry in Seismic Design Categories D0, D1 and D2.Mortar for masonry serving as the lateral-force-resisting system in Seismic Design Categories D0, D1 and D2 shall be Type M or S Portland cement-lime or mortar cement mortar.R606.2.8 Surface-bonding mortar.Surface-bonding mortar shall comply with ASTM C 887. Surface bonding of concrete masonry units shall comply with ASTM C 946.R606.2.9 Mortar for AAC masonry.Thin-bed mortar for AAC masonry shall comply with Article 2.1 C.1 of TMS 602/ACI 530.1/ASCE 6. Mortar used for the leveling courses of AAC masonry shall comply with Article 2.1 C.2 of TMS 602/ACI 530.1/ASCE 6.R606.2.10 Mortar for adhered masonry veneer.Mortar for use with adhered masonry veneer shall conform to ASTM C 270 Type S or Type N or shall comply with ANSI A118.4 for latex-modified portland cement mortar.R606.2.11 Grout.Grout shall consist of cementitious material and aggregate in accordance with ASTM C 476 or the proportion specifications of Table R606.2.11. Type M or Type S mortar to which sufficient water has been added to produce pouring consistency shall be permitted to be used as grout.TABLE R606.2.11
 
 GROUT PROPORTIONS BY VOLUME FOR MASONRY CONSTRUCTION
 
@@ -13509,8 +13769,10 @@ of the cementitious materials
 1 to 2 times the sum of the volumes
 of the cementitious materials
 
-### R606.2.12 Metal reinforcement and accessories.Metal reinforcement and accessories shall conform to Article 2.4 of TMS 602/ACI 530.1/ASCE 6.R606.3 Construction requirements.R606.3.1 Bed and head joints.Unless otherwise required or indicated on the project drawings, head and bed joints shall be 3/8 inch (9.5 mm) thick, except that the thickness of the bed joint of the starting course placed over foundations shall be not less than 1/4 inch (6.4 mm) and not more than 3/4 inch (19.1 mm). Mortar joint thickness for load-bearing masonry shall be within the following tolerances from the specified dimensions:
+### R606.2.12 Metal reinforcement and accessories.
 
+
+Metal reinforcement and accessories shall conform to Article 2.4 of TMS 602/ACI 530.1/ASCE 6.R606.3 Construction requirements.R606.3.1 Bed and head joints.Unless otherwise required or indicated on the project drawings, head and bed joints shall be 3/8 inch (9.5 mm) thick, except that the thickness of the bed joint of the starting course placed over foundations shall be not less than 1/4 inch (6.4 mm) and not more than 3/4 inch (19.1 mm). Mortar joint thickness for load-bearing masonry shall be within the following tolerances from the specified dimensions:
 
 1.	Bed joint: + 1/8 inch (3.2 mm).
 
@@ -13551,8 +13813,10 @@ Designation G60
 
 Stainless steel hardware for any exposure	ASTM A 167, Type 304
 
-### R606.3.5 Grouting requirements.R606.3.5.1 Grout placement.Grout shall be a plastic mix suitable for pumping without segregation of the constituents and shall be mixed thoroughly. Grout shall be placed by pumping or by an approved alternate method and shall be placed before any initial set occurs and not more than 11/2 hours after water has been added. Grout shall be consolidated by puddling or mechanical vibrating during placing and reconsolidated after excess moisture has been absorbed but before plasticity is lost. Grout shall not be pumped through aluminum pipes.
+### R606.3.5 Grouting requirements.
 
+
+R606.3.5.1 Grout placement.Grout shall be a plastic mix suitable for pumping without segregation of the constituents and shall be mixed thoroughly. Grout shall be placed by pumping or by an approved alternate method and shall be placed before any initial set occurs and not more than 11/2 hours after water has been added. Grout shall be consolidated by puddling or mechanical vibrating during placing and reconsolidated after excess moisture has been absorbed but before plasticity is lost. Grout shall not be pumped through aluminum pipes.
 
 Maximum pour heights and the minimum dimensions of spaces provided for grout placement shall conform to Table R606.3.5.1. Grout shall be poured in lifts of 8-foot (2438 mm) maximum height. Where a total grout pour exceeds 8 feet (2438 mm) in height, the grout shall be placed in lifts not exceeding 64 inches (1626 mm) and special inspection during grouting shall be required. If the work is stopped for 1 hour or longer, the horizontal construction joints shall be formed by stopping all tiers at the same elevation and with the grout 1 inch (25 mm) below the top.TABLE R606.3.5.1
 
@@ -13585,8 +13849,10 @@ b.	Grout space dimension is the clear dimension between any masonry protrusion a
 c.	Area of vertical reinforcement shall not exceed 6 percent of the area of the grout space.
 
 
-### R606.3.5.2 Cleanouts.Provisions shall be made for cleaning the space to be grouted. Mortar that projects more than 1/2 inch (12.7 mm) into the grout space and any other foreign matter shall be removed from the grout space prior to inspection and grouting. Where required by the building official, cleanouts shall be provided in the bottom course of masonry for each grout pour where the grout pour height exceeds 64 inches (1626 mm). In solid grouted masonry, cleanouts shall be spaced horizontally not more than 32 inches (813 mm) on center. The cleanouts shall be sealed before grouting and after inspection.R606.3.5.3 Construction.Requirements for grouted masonry construction shall be as follows:
+### R606.3.5.2 Cleanouts.
 
+
+Provisions shall be made for cleaning the space to be grouted. Mortar that projects more than 1/2 inch (12.7 mm) into the grout space and any other foreign matter shall be removed from the grout space prior to inspection and grouting. Where required by the building official, cleanouts shall be provided in the bottom course of masonry for each grout pour where the grout pour height exceeds 64 inches (1626 mm). In solid grouted masonry, cleanouts shall be spaced horizontally not more than 32 inches (813 mm) on center. The cleanouts shall be sealed before grouting and after inspection.R606.3.5.3 Construction.Requirements for grouted masonry construction shall be as follows:
 
 1.	Masonry shall be built to preserve the unobstructed vertical continuity of the cells or spaces to be filled. In partially grouted construction, cross webs forming cells to be filled shall be full-bedded in mortar to prevent leakage of grout. Head and end joints shall be solidly filled with mortar for a distance in from the face of the wall or unit not less than the thickness of the longitudinal face shells.
 
@@ -13619,8 +13885,10 @@ a.	Except for cavity walls and cantilevered walls, the thickness of a wall shall
 b.	An additional unsupported height of 6 feet is permitted for gable end walls.
 
 
-### R606.6.4.1 Horizontal lateral support.Lateral support in the horizontal direction provided by intersecting masonry walls shall be provided by one of the methods in Section R606.6.4.1.1 or R606.6.4.1.2.R606.6.4.1.1 Bonding pattern.Fifty percent of the units at the intersection shall be laid in an overlapping masonry bonding pattern, with alternate units having a bearing of not less than 3 inches (76 mm) on the unit below.R606.6.4.1.2 Metal reinforcement.Interior non-load- bearing walls shall be anchored at their intersections, at vertical intervals of not more than 16 inches (406 mm) with joint reinforcement of not less than 9 gage [0.148 inch (4mm)], or 1/4-inch (6 mm) galvanized mesh hardware cloth. Intersecting masonry walls, other than interior nonloadbearing walls, shall be anchored at vertical intervals of not more than 8 inches (203 mm) with joint reinforcement of not less than 9 gage and shall extend not less than 30 inches (762 mm) in each direction at the intersection. Other metal ties, joint reinforcement or anchors, if used, shall be spaced to provide equivalent area of anchorage to that required by this section.R606.6.4.2 Vertical lateral support.Vertical lateral support of masonry walls in Seismic Design Category A, B or C shall be provided in accordance with one of the methods in Section R606.6.4.2.1 or R606.6.4.2.2.R606.6.4.2.1 Roof structures.Masonry walls shall be anchored to roof structures with metal strap anchors spaced in accordance with the manufacturer’s instructions, 1/2-inch (13 mm) bolts spaced not more than 6 feet (1829 mm) on center, or other approved anchors. Anchors shall be embedded not less than 16 inches (406 mm) into the masonry, or be hooked or welded to bond beam reinforcement placed not less than 6 inches (152 mm) from the top of the wall.R606.6.4.2.2 Floor diaphragms.Masonry walls shall be anchored to floor diaphragm framing by metal strap anchors spaced in accordance with the manufacturer’s instructions, 1/2-inch-diameter (13 mm) bolts spaced at intervals not to exceed 6 feet (1829 mm) and installed as shown in Figure R606.11(1), or by other approved methods.R606.7 Piers.The unsupported height of masonry piers shall not exceed 10 times their least dimension. Where structural clay tile or hollow concrete masonry units are used for isolated piers to support beams and girders, the cellular spaces shall be filled solidly with grout or Type M or S mortar, except that unfilled hollow piers shall be permitted to be used if their unsupported height is not more than four times their least dimension. Where hollow masonry units are solidly filled with grout or Type M, S or N mortar, the allowable compressive stress shall be permitted to be increased as provided in Table R606.9.R606.7.1 Pier cap.Hollow piers shall be capped with 4 inches (102 mm) of solid masonry or concrete, a masonry cap block, or shall have cavities of the top course filled with concrete or grout.R606.8 Chases.Chases and recesses in masonry walls shall not be deeper than one-third the wall thickness, and the maximum length of a horizontal chase or horizontal projection shall not exceed 4 feet (1219 mm), and shall have not less than 8 inches (203 mm) of masonry in back of the chases and recesses and between adjacent chases or recesses and the jambs of openings. Chases and recesses in masonry walls shall be designed and constructed so as not to reduce the required strength or required fire resistance of the wall and in no case shall a chase or recess be permitted within the required area of a pier. Masonry directly above chases or recesses wider than 12 inches (305 mm) shall be supported on noncombustible lintels.R606.9 Allowable stresses.Allowable compressive stresses in masonry shall not exceed the values prescribed in Table R606.9. In determining the stresses in masonry, the effects of all loads and conditions of loading and the influence of all forces affecting the design and strength of the several parts shall be taken into account.TABLE R606.9
+### R606.6.4.1 Horizontal lateral support.
 
+
+Lateral support in the horizontal direction provided by intersecting masonry walls shall be provided by one of the methods in Section R606.6.4.1.1 or R606.6.4.1.2.R606.6.4.1.1 Bonding pattern.Fifty percent of the units at the intersection shall be laid in an overlapping masonry bonding pattern, with alternate units having a bearing of not less than 3 inches (76 mm) on the unit below.R606.6.4.1.2 Metal reinforcement.Interior non-load- bearing walls shall be anchored at their intersections, at vertical intervals of not more than 16 inches (406 mm) with joint reinforcement of not less than 9 gage [0.148 inch (4mm)], or 1/4-inch (6 mm) galvanized mesh hardware cloth. Intersecting masonry walls, other than interior nonloadbearing walls, shall be anchored at vertical intervals of not more than 8 inches (203 mm) with joint reinforcement of not less than 9 gage and shall extend not less than 30 inches (762 mm) in each direction at the intersection. Other metal ties, joint reinforcement or anchors, if used, shall be spaced to provide equivalent area of anchorage to that required by this section.R606.6.4.2 Vertical lateral support.Vertical lateral support of masonry walls in Seismic Design Category A, B or C shall be provided in accordance with one of the methods in Section R606.6.4.2.1 or R606.6.4.2.2.R606.6.4.2.1 Roof structures.Masonry walls shall be anchored to roof structures with metal strap anchors spaced in accordance with the manufacturer’s instructions, 1/2-inch (13 mm) bolts spaced not more than 6 feet (1829 mm) on center, or other approved anchors. Anchors shall be embedded not less than 16 inches (406 mm) into the masonry, or be hooked or welded to bond beam reinforcement placed not less than 6 inches (152 mm) from the top of the wall.R606.6.4.2.2 Floor diaphragms.Masonry walls shall be anchored to floor diaphragm framing by metal strap anchors spaced in accordance with the manufacturer’s instructions, 1/2-inch-diameter (13 mm) bolts spaced at intervals not to exceed 6 feet (1829 mm) and installed as shown in Figure R606.11(1), or by other approved methods.R606.7 Piers.The unsupported height of masonry piers shall not exceed 10 times their least dimension. Where structural clay tile or hollow concrete masonry units are used for isolated piers to support beams and girders, the cellular spaces shall be filled solidly with grout or Type M or S mortar, except that unfilled hollow piers shall be permitted to be used if their unsupported height is not more than four times their least dimension. Where hollow masonry units are solidly filled with grout or Type M, S or N mortar, the allowable compressive stress shall be permitted to be increased as provided in Table R606.9.R606.7.1 Pier cap.Hollow piers shall be capped with 4 inches (102 mm) of solid masonry or concrete, a masonry cap block, or shall have cavities of the top course filled with concrete or grout.R606.8 Chases.Chases and recesses in masonry walls shall not be deeper than one-third the wall thickness, and the maximum length of a horizontal chase or horizontal projection shall not exceed 4 feet (1219 mm), and shall have not less than 8 inches (203 mm) of masonry in back of the chases and recesses and between adjacent chases or recesses and the jambs of openings. Chases and recesses in masonry walls shall be designed and constructed so as not to reduce the required strength or required fire resistance of the wall and in no case shall a chase or recess be permitted within the required area of a pier. Masonry directly above chases or recesses wider than 12 inches (305 mm) shall be supported on noncombustible lintels.R606.9 Allowable stresses.Allowable compressive stresses in masonry shall not exceed the values prescribed in Table R606.9. In determining the stresses in masonry, the effects of all loads and conditions of loading and the influence of all forces affecting the design and strength of the several parts shall be taken into account.TABLE R606.9
 
 ALLOWABLE COMPRESSIVE STRESSES FOR EMPIRICAL DESIGN OF MASONRY
 
@@ -13684,14 +13952,18 @@ c.	See Section R606.13.
 d.	Where floor and roof loads are carried upon one wythe, the gross cross-sectional area is that of the wythe under load; if both wythes are loaded, the gross cross-sectional area is that of the wall minus the area of the cavity between the wythes. Walls bonded with metal ties shall be considered as cavity walls unless the collar joints are filled with mortar or grout.
 
 
-### R606.9.1 Combined units.In walls or other structural members composed of different kinds or grades of units, materials or mortars, the maximum stress shall not exceed the allowable stress for the weakest of the combination of units, materials and mortars of which the member is composed. The net thickness of any facing unit that is used to resist stress shall be not less than 11/2 inches (38 mm).R606.10 Lintels.
+### R606.9.1 Combined units.
 
+
+In walls or other structural members composed of different kinds or grades of units, materials or mortars, the maximum stress shall not exceed the allowable stress for the weakest of the combination of units, materials and mortars of which the member is composed. The net thickness of any facing unit that is used to resist stress shall be not less than 11/2 inches (38 mm).R606.10 Lintels.
 
 Masonry over openings shall be supported by steel lintels, reinforced concrete or masonry lintels or masonry arches, designed to support load imposed.
 
 
-### R606.11 Anchorage.Masonry walls shall be anchored to floor and roof systems in accordance with the details shown in Figure R606.11(1), R606.11(2) or R606.11(3). Footings shall be permitted to be considered as points of lateral support.For SI: 1 inch = 25.4 mm, 1 foot = 304.8 mm, 1 pound per square foot = 0.0.479 kPa.
+### R606.11 Anchorage.
 
+
+Masonry walls shall be anchored to floor and roof systems in accordance with the details shown in Figure R606.11(1), R606.11(2) or R606.11(3). Footings shall be permitted to be considered as points of lateral support.For SI: 1 inch = 25.4 mm, 1 foot = 304.8 mm, 1 pound per square foot = 0.0.479 kPa.
 
 Note:Where bolts are located in hollow masonry, the cells in the courses receiving the bolt shall be grouted solid.
 
@@ -13714,8 +13986,10 @@ FIGURE R606.11(3)
 REQUIREMENTS FOR REINFORCED MASONRY CONSTRUCTION IN SEISMIC DESIGN CATEGORY D0, D1 OR D2
 
 
-### R606.12 Seismic requirements.The seismic requirements of this section shall apply to the design of masonry and the construction of masonry building elements located in Seismic Design Category D0, D1 or D2. Townhouses in Seismic Design Category C shall comply with the requirements of Section R606.12.2. These requirements shall not apply to glass unit masonry conforming to Section R610, anchored masonry veneer conforming to Section R703.8 or adhered masonry veneer conforming to Section R703.12.R606.12.1 General.
+### R606.12 Seismic requirements.
 
+
+The seismic requirements of this section shall apply to the design of masonry and the construction of masonry building elements located in Seismic Design Category D0, D1 or D2. Townhouses in Seismic Design Category C shall comply with the requirements of Section R606.12.2. These requirements shall not apply to glass unit masonry conforming to Section R610, anchored masonry veneer conforming to Section R703.8 or adhered masonry veneer conforming to Section R703.12.R606.12.1 General.
 
 Masonry structures and masonry elements shall comply with the requirements of Sections R606.12.2 through R606.12.4 based on the seismic design category established in Table R301.2(1). Masonry structures and masonry elements shall comply with the requirements of Section R606.12 and Figures R606.11(1), R606.11(2) and R606.11(3) or shall be designed in accordance with TMS 402/ACI 530/ASCE 5 or TMS 403.
 
@@ -13808,8 +14082,10 @@ Vertical reinforcement of not less than one No. 4 bar shall be provided at corne
 Horizontal joint reinforcement shall consist of not less than two wires of W1.7 spaced not more than 16 inches (406 mm); or bond beam reinforcement of not less than one No. 4 bar spaced not more than 10 feet (3048 mm) shall be provided. Horizontal reinforcement shall be provided at the bottom and top of wall openings and shall extend not less than 24 inches (610 mm) nor less than 40 bar diameters past the opening; continuously at structurally connected roof and floor levels; and within 16 inches (406 mm) of the top of walls.
 
 
-### R606.12.3 Seismic Design Category D0 or D1.Structures in Seismic Design Category D0 or D1 shall comply with the requirements of Seismic Design Category C and the additional requirements of this section. AAC masonry shall not be used for the design of masonry elements that are part of the lateral force-resisting system.R606.12.3.1 Design requirements.
+### R606.12.3 Seismic Design Category D0 or D1.
 
+
+Structures in Seismic Design Category D0 or D1 shall comply with the requirements of Seismic Design Category C and the additional requirements of this section. AAC masonry shall not be used for the design of masonry elements that are part of the lateral force-resisting system.R606.12.3.1 Design requirements.
 
 Masonry elements other than those covered by Section R606.12.2.2.2 shall be designed in accordance with the requirements of Chapters 1 through 7 and Sections 8.1 and 8.3 of TMS 402, ACI 530/ASCE 5 and shall meet the minimum reinforcement requirements contained in Sections R606.12.3.2 and R606.12.3.2.1. Otherwise, masonry shall be designed in accordance with TMS 403.
 
@@ -13925,8 +14201,10 @@ SPACED AT 16 INCHES
 For SI: 1 inch = 25.4 mm.
 
 
-### R606.13 Multiple-wythe masonry.The facing and backing of multiple-wythe masonry walls shall be bonded in accordance with Section R606.13.1, R606.13.2 or R606.13.3. In cavity walls, neither the facing nor the backing shall be less than 3 inches (76 mm) nominal in thickness and the cavity shall be not more than 4 inches (102 mm) nominal in width. The backing shall be not less than as thick as the facing.
+### R606.13 Multiple-wythe masonry.
 
+
+The facing and backing of multiple-wythe masonry walls shall be bonded in accordance with Section R606.13.1, R606.13.2 or R606.13.3. In cavity walls, neither the facing nor the backing shall be less than 3 inches (76 mm) nominal in thickness and the cavity shall be not more than 4 inches (102 mm) nominal in width. The backing shall be not less than as thick as the facing.
 
 Exception: Cavities shall be permitted to exceed the 4-inch (102 mm) nominal dimension provided tie size and tie spacing have been established by calculation.R606.13.1 Bonding with masonry headers.Bonding with solid or hollow masonry headers shall comply with Sections R606.13.1.1 and R606.13.1.2.R606.13.1.1 Solid units.Where the facing and backing (adjacent wythes) of solid masonry construction are bonded by means of masonry headers, not less than 4 percent of the wall surface of each face shall be composed of headers extending not less than 3 inches (76 mm) into the backing. The distance between adjacent full-length headers shall not exceed 24 inches (610 mm) either vertically or horizontally. In walls in which a single header does not extend through the wall, headers from the opposite sides shall overlap not less than 3 inches (76 mm), or headers from opposite sides shall be covered with another header course overlapping the header below not less than 3 inches (76 mm).R606.13.1.2 Hollow units.Where two or more hollow units are used to make up the thickness of a wall, the stretcher courses shall be bonded at vertical intervals not exceeding 34 inches (864 mm) by lapping not less than 3 inches (76 mm) over the unit below, or by lapping at vertical intervals not exceeding 17 inches (432 mm) with units that are not less than 50 percent thicker than the units below.R606.13.2 Bonding with wall ties or joint reinforcement.Bonding with wall ties or joint reinforcement shall comply with Section R606.13.2.3.R606.13.2.1 Bonding with wall ties.Bonding with wall ties, except as required by Section R607, where the facing and backing (adjacent wythes) of masonry walls are bonded with 3/16-inch-diameter (5 mm) wall ties embedded in the horizontal mortar joints, there shall be not less than one metal tie for each 41/2 square feet (0.418 m2) of wall area. Ties in alternate courses shall be staggered. The maximum vertical distance between ties shall not exceed 24 inches (610 mm), and the maximum horizontal distance shall not exceed 36 inches (914 mm). Rods or ties bent to rectangular shape shall be used with hollow masonry units laid with the cells vertical. In other walls, the ends of ties shall be bent to 90-degree (0.79 rad) angles to provide hooks not less than 2 inches (51 mm) long. Additional bonding ties shall be provided at all openings, spaced not more than 3 feet (914 mm) apart around the perimeter and within 12 inches (305 mm) of the opening.R606.13.2.2 Bonding with adjustable wall ties.Where the facing and backing (adjacent wythes) of masonry are bonded with adjustable wall ties, there shall be not less than one tie for each 2.67 square feet (0.248 m2) of wall area. Neither the vertical nor the horizontal spacing of the adjustable wall ties shall exceed 24 inches (610 mm). The maximum vertical offset of bed joints from one wythe to the other shall be 1.25 inches (32 mm). The maximum clearance between connecting parts of the ties shall be 1/16 inch (2 mm). Where pintle legs are used, ties shall have not less than two 3/16-inch-diameter (5 mm) legs.R606.13.2.3 Bonding with prefabricated joint reinforcement.Where the facing and backing (adjacent wythes) of masonry are bonded with prefabricated joint reinforcement, there shall be not less than one cross wire serving as a tie for each 2.67 square feet (0.248 m2) of wall area. The vertical spacing of the joint reinforcement shall not exceed 16 inches (406 mm). Cross wires on prefabricated joint reinforcement shall not be smaller than No. 9 gage. The longitudinal wires shall be embedded in the mortar.R606.13.3 Bonding with natural or cast stone.Bonding with natural and cast stone shall conform to Sections R606.13.3.1 and R606.13.3.2.R606.13.3.1 Ashlar masonry.In ashlar masonry, bonder units, uniformly distributed, shall be provided to the extent of not less than 10 percent of the wall area. Such bonder units shall extend not less than 4 inches (102 mm) into the backing wall.R606.13.3.2 Rubble stone masonry.Rubble stone masonry 24 inches (610 mm) or less in thickness shall have bonder units with a maximum spacing of 3 feet (914 mm) vertically and 3 feet (914 mm) horizontally, and if the masonry is of greater thickness than 24 inches (610 mm), shall have one bonder unit for each 6 square feet (0.557 m2) of wall surface on both sides.R606.14 Anchored and adhered masonry veneer.R606.14.1 Anchored veneer.Anchored masonry veneer installed over a backing of wood or cold-formed steel shall meet the requirements of Section R703.8.R606.14.2 Adhered veneer.Adhered masonry veneer shall be installed in accordance with the requirements of Section R703.12.SECTION R607
 GLASS UNIT MASONRY
@@ -14090,8 +14368,10 @@ Aspects of concrete construction not specifically addressed by this code, includ
 Exterior concrete walls constructed in accordance with this code shall comply with the shapes and minimum concrete cross-sectional dimensions of Table R608.3. Other types of forming systems resulting in concrete walls not in compliance with this section shall be designed in accordance with ACI 318.
 
 
-### R608.2 Applicability limits.The provisions of this section shall apply to the construction of exterior concrete walls for buildings not greater than 60 feet (18 288 mm) in plan dimensions, floors with clear spans not greater than 32 feet (9754 mm) and roofs with clear spans not greater than 40 feet (12 192 mm). Buildings shall not exceed 35 feet (10 668 mm) in mean roof height or two stories in height above grade. Floor/ceiling dead loads shall not exceed 10 pounds per square foot (479 Pa), roof/ceiling dead loads shall not exceed 15 pounds per square foot (718 Pa) and attic live loads shall not exceed 20 pounds per square foot (958 Pa). Roof overhangs shall not exceed 2 feet (610 mm) of horizontal projection beyond the exterior wall and the dead load of the overhangs shall not exceed 8 pounds per square foot (383 Pa).
+### R608.2 Applicability limits.
 
+
+The provisions of this section shall apply to the construction of exterior concrete walls for buildings not greater than 60 feet (18 288 mm) in plan dimensions, floors with clear spans not greater than 32 feet (9754 mm) and roofs with clear spans not greater than 40 feet (12 192 mm). Buildings shall not exceed 35 feet (10 668 mm) in mean roof height or two stories in height above grade. Floor/ceiling dead loads shall not exceed 10 pounds per square foot (479 Pa), roof/ceiling dead loads shall not exceed 15 pounds per square foot (718 Pa) and attic live loads shall not exceed 20 pounds per square foot (958 Pa). Roof overhangs shall not exceed 2 feet (610 mm) of horizontal projection beyond the exterior wall and the dead load of the overhangs shall not exceed 8 pounds per square foot (383 Pa).
 
 Walls constructed in accordance with the provisions of this section shall be limited to buildings subjected to a maximum design wind speed of 160 mph (72 m/s) Exposure B, 136 mph (61 m/s) Exposure C and 125 mph (56 m/s) Exposure D. Walls constructed in accordance with the provisions of this section shall be limited to detached one- and two-family dwellings and townhouses assigned to Seismic Design Category A or B, and detached one- and two-family dwellings assigned to Seismic Design Category C.
 
@@ -14223,8 +14503,10 @@ Flat ICF wall system forms shall conform to ASTM E 2634.
 Materials used in the construction of concrete walls shall comply with this section.
 
 
-### R608.5.1 Concrete and materials for concrete.Materials used in concrete, and the concrete itself, shall conform to requirements of this section, PCA 100 or ACI 318.R608.5.1.1 Cements.The following standards as referenced in Chapter 44 shall be permitted to be used.
+### R608.5.1 Concrete and materials for concrete.
 
+
+Materials used in concrete, and the concrete itself, shall conform to requirements of this section, PCA 100 or ACI 318.R608.5.1.1 Cements.The following standards as referenced in Chapter 44 shall be permitted to be used.
 
 1.	ASTM C 150
 
@@ -14470,8 +14752,10 @@ Construction joints shall be made and located to not impair the strength of the 
 Exception: Vertical wall reinforcement required by this code is permitted to be used in lieu of construction joint reinforcement, provided the spacing does not exceed 24 inches (610 mm), or the combination of wall reinforcement and No. 4 bars described in Section R608.5.5 does not exceed 24 inches (610 mm).
 
 
-### R608.6 Above-grade wall requirements.For SI: 1 foot = 304.8 mm.
+### R608.6 Above-grade wall requirements.
 
+
+For SI: 1 foot = 304.8 mm.
 
 FIGURE R608.6(1)
 
@@ -14737,8 +15021,10 @@ The minimum thickness of load-bearing and nonload-bearing above-grade walls and 
 Above-grade concrete walls shall be constructed in accordance with this section and Figure R608.6(1), R608.6(2), R608.6(3) or R608.6(4). Above-grade concrete walls that are continuous with stem walls and not laterally supported by the slab-on-ground shall be designed and constructed in accordance with this section. Concrete walls shall be supported on continuous foundation walls or slabs-on-ground that are monolithic with the footing in accordance with Section R403. The minimum length of solid wall without openings shall be in accordance with Section R608.7. Reinforcement around openings, including lintels, shall be in accordance with Section R608.8. Lateral support for above-grade walls in the out-of-plane direction shall be provided by connections to the floor framing system, if applicable, and to ceiling and roof framing systems in accordance with Section R608.9. The wall thickness shall be equal to or greater than the thickness of the wall in the story above.
 
 
-### R608.6.2 Wall reinforcement for wind.Vertical wall reinforcement for resistance to out-of-plane wind forces shall be determined from Table R608.6(1), R608.6(2), R608.6(3) or R608.6(4). For the design of nonload-bearing walls, in Tables R608.6(1), R608.6(2) and R608.6(3) use the appropriate column labeled “Top.” (see Sections R608.7.2.2.2 and R608.7.2.2.3). There shall be a vertical bar at corners of exterior walls. Unless more horizontal reinforcement is required by Section R608.7.2.2.1, the minimum horizontal reinforcement shall be four No. 4 bars [Grade 40 (280 MPa)] placed as follows: top bar within 12 inches (305 mm) of the top of the wall, bottom bar within 12 inches (305 mm) of the finish floor and one bar each at approximately one-third and two-thirds of the wall height.R608.6.3 Continuity of wall reinforcement between stories.
+### R608.6.2 Wall reinforcement for wind.
 
+
+Vertical wall reinforcement for resistance to out-of-plane wind forces shall be determined from Table R608.6(1), R608.6(2), R608.6(3) or R608.6(4). For the design of nonload-bearing walls, in Tables R608.6(1), R608.6(2) and R608.6(3) use the appropriate column labeled “Top.” (see Sections R608.7.2.2.2 and R608.7.2.2.3). There shall be a vertical bar at corners of exterior walls. Unless more horizontal reinforcement is required by Section R608.7.2.2.1, the minimum horizontal reinforcement shall be four No. 4 bars [Grade 40 (280 MPa)] placed as follows: top bar within 12 inches (305 mm) of the top of the wall, bottom bar within 12 inches (305 mm) of the finish floor and one bar each at approximately one-third and two-thirds of the wall height.R608.6.3 Continuity of wall reinforcement between stories.
 
 Vertical reinforcement required by this section shall be continuous between elements providing lateral support for the wall. Reinforcement in the wall of the story above shall be continuous with the reinforcement in the wall of the story below, or the foundation wall, if applicable. Lap splices, where required, shall comply with Section R608.5.4.3 and Figure R608.5.4(1). Where the above-grade wall is supported by a monolithic slab-on-ground and footing, dowel bars with a size and spacing to match the vertical above-grade concrete wall reinforcement shall be embedded in the monolithic slab-on-ground and footing the distance required to develop the dowel bar in tension in accordance with Section R608.5.4.4 and Figure R608.5.4(2) and lap-spliced with the above-grade wall reinforcement in accordance with Section R608.5.4.3 and Figure R608.5.4(1).
 
@@ -14777,8 +15063,10 @@ In required solid wall segments where the reduction factor for design strength, 
 Except for vertical reinforcement at the ends of required solid wall segments, which shall be located as required by Section R608.7.2.2.2, the location of the vertical reinforcement shall not vary from the center of the wall by more than the greater of 10 percent of the wall thickness and 3/8-inch (10 mm). Horizontal and vertical reinforcement shall be located to provide not less than the minimum cover required by Section R608.5.4.1.
 
 
-### R608.7 Solid walls for resistance to lateral forces.TABLE R608.7(1A)
+### R608.7 Solid walls for resistance to lateral forces.
 
+
+TABLE R608.7(1A)
 
 UNREDUCED LENGTH, UR, OF SOLID WALL REQUIRED IN EACH EXTERIOR ENDWALL FOR WIND PERPENDICULAR TO RIDGE ONE STORY OR TOP STORY OF TWO STORYa, c, d, e, f, g
 
@@ -15266,8 +15554,10 @@ VERTICAL WALL REINFORCEMENT ADJACENT TO WALL OPENINGS
 Each exterior wall line in each story shall have a total length of solid wall required by Section R608.7.1.1. A solid wall is a section of flat, waffle-grid or screen-grid wall, extending the full story height without openings or penetrations, except those permitted by Section R608.7.2. Solid wall segments that contribute to the total length of solid wall shall comply with Section R608.7.2.
 
 
-### R608.7.1.1 Length of solid wall for wind.Buildings shall have solid walls in each exterior endwall line (the side of a building that is parallel to the span of the roof or floor framing) and sidewall line (the side of a building that is perpendicular to the span of the roof or floor framing) to resist lateral in-plane wind forces. The site-appropriate basic wind speed and exposure category shall be used in Tables R608.7(1A) through (1C) to determine the unreduced total length, UR, of solid wall required in each exterior endwall line and sidewall line. For buildings with a mean roof height of less than 35 feet (10 668 mm), the unreduced values determined from Tables R608.7(1A) though (1C) are permitted to be reduced by multiplying by the applicable factor, R1, from Table R608.7(2); however, reduced values shall be not less than the minimum values in Tables R608.7(1A) through (1C). Where the floor-to-ceiling height of a story is less than 10 feet (3048 mm), the unreduced values determined from Tables R608.7(1A) through (C), including minimum values, are permitted to be reduced by multiplying by the applicable factor, R2, from Table R608.7(3). To account for different design strengths than assumed in determining the values in Tables R608.7(1A) through (1C), the unreduced lengths determined from Tables R608.7(1A) through (1C), including minimum values, are permitted to be reduced by multiplying by the applicable factor, R3, from Table R608.7(4). The reductions permitted by Tables R608.7(2), R608.7(3) and R608.7(4) are cumulative.
+### R608.7.1.1 Length of solid wall for wind.
 
+
+Buildings shall have solid walls in each exterior endwall line (the side of a building that is parallel to the span of the roof or floor framing) and sidewall line (the side of a building that is perpendicular to the span of the roof or floor framing) to resist lateral in-plane wind forces. The site-appropriate basic wind speed and exposure category shall be used in Tables R608.7(1A) through (1C) to determine the unreduced total length, UR, of solid wall required in each exterior endwall line and sidewall line. For buildings with a mean roof height of less than 35 feet (10 668 mm), the unreduced values determined from Tables R608.7(1A) though (1C) are permitted to be reduced by multiplying by the applicable factor, R1, from Table R608.7(2); however, reduced values shall be not less than the minimum values in Tables R608.7(1A) through (1C). Where the floor-to-ceiling height of a story is less than 10 feet (3048 mm), the unreduced values determined from Tables R608.7(1A) through (C), including minimum values, are permitted to be reduced by multiplying by the applicable factor, R2, from Table R608.7(3). To account for different design strengths than assumed in determining the values in Tables R608.7(1A) through (1C), the unreduced lengths determined from Tables R608.7(1A) through (1C), including minimum values, are permitted to be reduced by multiplying by the applicable factor, R3, from Table R608.7(4). The reductions permitted by Tables R608.7(2), R608.7(3) and R608.7(4) are cumulative.
 
 The total length of solid wall segments, TL, in a wall line that comply with the minimum length requirements of Section R608.7.2.1 [see Figure R608.7(1)] shall be equal to or greater than the product of the unreduced length of solid wall from Tables R608.7(1A) through (1C), UR and the applicable reduction factors, if any, from Tables R608.7(2), R608.7(3) and R608.7(4) as indicated by Equation R6-1.
 
@@ -16356,8 +16646,10 @@ It is permitted to bundle two bars in contact with each other in lintels if all 
 The maximum clear span of lintels without stirrups designed for nonload-bearing conditions of Table R608.8(1).1 shall be determined in accordance with this section. The maximum clear span of lintels without stirrups in flat walls shall be determined in accordance with Table R608.8(9), and the maximum clear span of lintels without stirrups in walls of waffle-grid or screen-grid construction shall be determined in accordance with Table R608.8(10).
 
 
-### R608.9 Requirements for connections–general.Concrete walls shall be connected to footings, floors, ceilings and roofs in accordance with this section.For SI: 1 mil = 0.0254 mm, 1 inch = 25.4 mm, 1 pound-force = 4.448 N.
+### R608.9 Requirements for connections–general.
 
+
+Concrete walls shall be connected to footings, floors, ceilings and roofs in accordance with this section.For SI: 1 mil = 0.0254 mm, 1 inch = 25.4 mm, 1 pound-force = 4.448 N.
 
 FIGURE R608.9(1)
 
@@ -16846,8 +17138,10 @@ Holes in stay-in-place forms for installing bolts for attaching face-mounted woo
 Exception: A vapor retarder or other material less than or equal to 1/16 inch (1.6 mm) in thickness is permitted to be installed between the wood ledger or cold-formed track and the concrete.
 
 
-### R608.9.2 Connections between concrete walls and light-framed floor systems.Connections between concrete walls and light-framed floor systems shall be in accordance with one of the following:
+### R608.9.2 Connections between concrete walls and light-framed floor systems.
 
+
+Connections between concrete walls and light-framed floor systems shall be in accordance with one of the following:
 
 1.	For floor systems of wood frame construction, the provisions of Section R608.9.1 and the prescriptive details of Figures R608.9(1) through R608.9(4), where permitted by the tables accompanying those figures. Portions of connections of wood-framed floor systems not noted in the figures shall be in accordance with Section R502, or AWC WFCM, if applicable. Wood framing members shall be of a species having a specific gravity equal to or greater than 0.42.
 
@@ -16876,8 +17170,10 @@ EXTERIOR WINDOWS AND DOORS
 This section prescribes performance and construction requirements for exterior windows and doors installed in walls. Windows and doors shall be installed and flashed in accordance with the fenestration manufacturer’s written instructions. Window and door openings shall be flashed in accordance with Section R703.4. Written installation instructions shall be provided by the fenestration manufacturer for each window or door.
 
 
-### R609.2 Performance.Exterior windows and doors shall be designed to resist the design wind loads specified in Table R301.2(2) adjusted for height and exposure in accordance with Table R301.2(3) or determined in accordance with ASCE 7 using the allowable stress design load combinations of ASCE 7. Design wind loads for exterior glazing not part of a labeled assembly shall be permitted to be determined in accordance with Chapter 24 of the International Building Code.R609.3 Testing and labeling.Exterior windows and sliding doors shall be tested by an approved independent laboratory, and bear a label identifying manufacturer, performance characteristics and approved inspection agency to indicate compliance with AAMA/WDMA/CSA 101/I.S.2/A440. Exterior side-hinged doors shall be tested and labeled as conforming to AAMA/WDMA/CSA 101/I.S.2/A440 or AMD 100, or comply with Section R609.5.
+### R609.2 Performance.
 
+
+Exterior windows and doors shall be designed to resist the design wind loads specified in Table R301.2(2) adjusted for height and exposure in accordance with Table R301.2(3) or determined in accordance with ASCE 7 using the allowable stress design load combinations of ASCE 7. Design wind loads for exterior glazing not part of a labeled assembly shall be permitted to be determined in accordance with Chapter 24 of the International Building Code.R609.3 Testing and labeling.Exterior windows and sliding doors shall be tested by an approved independent laboratory, and bear a label identifying manufacturer, performance characteristics and approved inspection agency to indicate compliance with AAMA/WDMA/CSA 101/I.S.2/A440. Exterior side-hinged doors shall be tested and labeled as conforming to AAMA/WDMA/CSA 101/I.S.2/A440 or AMD 100, or comply with Section R609.5.
 
 Exception: Decorative glazed openings.R609.3.1 Comparative analysis.Structural wind load design pressures for window and door units different than the size tested in accordance with Section R609.3 shall be permitted to be different than the design value of the tested unit where determined in accordance with one of the following comparative analysis methods:
 
@@ -17011,8 +17307,10 @@ ES
 Structural insulated panel (SIP) walls shall be designed in accordance with the provisions of this section. Where the provisions of this section are used to design structural insulated panel walls, project drawings, typical details and specifications are not required to bear the seal of the architect or engineer responsible for design, unless otherwise required by the state law of the jurisdiction having authority.
 
 
-### R610.2 Applicability limits.The provisions of this section shall control the construction of exterior structural insulated panel walls and interior load-bearing structural insulated panel walls for buildings not greater than 60 feet (18 288 mm) in length perpendicular to the joist or truss span, not greater than 40 feet (12 192 mm) in width parallel to the joist or truss span and not greater than two stories in height with each wall not greater than 10 feet (3048 mm) high. Exterior walls installed in accordance with the provisions of this section shall be considered as load-bearing walls. Structural insulated panel walls constructed in accordance with the provisions of this section shall be limited to sites where the ultimate design wind speed (Vult) is not greater than 155 miles per hour (69 m/s), Exposure B or 140 miles per hour (63 m/s) Exposure C, the ground snow load is not greater than 70 pounds per foot (3.35 kPa), and the seismic design category is A, B or C.R610.3 Materials.
+### R610.2 Applicability limits.
 
+
+The provisions of this section shall control the construction of exterior structural insulated panel walls and interior load-bearing structural insulated panel walls for buildings not greater than 60 feet (18 288 mm) in length perpendicular to the joist or truss span, not greater than 40 feet (12 192 mm) in width parallel to the joist or truss span and not greater than two stories in height with each wall not greater than 10 feet (3048 mm) high. Exterior walls installed in accordance with the provisions of this section shall be considered as load-bearing walls. Structural insulated panel walls constructed in accordance with the provisions of this section shall be limited to sites where the ultimate design wind speed (Vult) is not greater than 155 miles per hour (69 m/s), Exposure B or 140 miles per hour (63 m/s) Exposure C, the ground snow load is not greater than 70 pounds per foot (3.35 kPa), and the seismic design category is A, B or C.R610.3 Materials.
 
 SIPs shall comply with the following criteria:
 
@@ -17128,8 +17426,10 @@ Panels shall be identified by grade mark or certificate of inspection issued by 
 3.	Quality assurance agency.
 
 
-### R610.5 Wall construction.Exterior walls of SIP construction shall be designed and constructed in accordance with the provisions of this section and Tables R610.5(1) and R610.5(2) and Figures R610.5(1) through R610.5(5). SIP walls shall be fastened to other wood building components in accordance with Tables R602.3(1) through R602.3(4).
+### R610.5 Wall construction.
 
+
+Exterior walls of SIP construction shall be designed and constructed in accordance with the provisions of this section and Tables R610.5(1) and R610.5(2) and Figures R610.5(1) through R610.5(5). SIP walls shall be fastened to other wood building components in accordance with Tables R602.3(1) through R602.3(4).
 
 Framing shall be attached in accordance with Table R602.3(1) unless otherwise provided for in Section R610.TABLE R610.5(1)
 
@@ -17274,8 +17574,10 @@ FIGURE R610.5(5)
 SIP WALL-TO-WALL BALLOON FRAME CONNECTION (I-Joist floor shown for Illustration only)
 
 
-### R610.5.1 Top plate connection.SIP walls shall be capped with a double top plate installed to provide overlapping at corner, intersections and splines in accordance with Figure R610.5.1. The double top plates shall be made up of a single 2 by top plate having a width equal to the width of the panel core, and shall be recessed into the SIP below. Over this top plate a cap plate shall be placed. The cap plate width shall match the SIP thickness and overlap the facers on both sides of the panel. End joints in top plates shall be offset not less than 24 inches (610 mm).For SI: 1 inch = 25.4 mm.
+### R610.5.1 Top plate connection.
 
+
+SIP walls shall be capped with a double top plate installed to provide overlapping at corner, intersections and splines in accordance with Figure R610.5.1. The double top plates shall be made up of a single 2 by top plate having a width equal to the width of the panel core, and shall be recessed into the SIP below. Over this top plate a cap plate shall be placed. The cap plate width shall match the SIP thickness and overlap the facers on both sides of the panel. End joints in top plates shall be offset not less than 24 inches (610 mm).For SI: 1 inch = 25.4 mm.
 
 Notes:
 
@@ -17316,8 +17618,10 @@ SIP walls shall be braced in accordance with Section R602.10. SIP walls shall be
 Interior load-bearing walls shall be constructed as specified for exterior walls.
 
 
-### R610.7 Drilling and notching.The maximum vertical chase penetration in SIPs shall have a maximum side dimension of 2 inches (51 mm) centered in the panel. Vertical chases shall have a minimum spacing of 24 inches (610 mm) on center. A maximum of two horizontal chases shall be permitted in each wall panel—one at 14 inches (360 mm) plus or minus 2 inches (51 mm) from the bottom of the panel and one at 48 inches (1220 mm) plus or minus 2 inches (51 mm) from the bottom edge of the SIPs panel. Additional penetrations are permitted where justified by analysis.R610.8 Connection.
+### R610.7 Drilling and notching.
 
+
+The maximum vertical chase penetration in SIPs shall have a maximum side dimension of 2 inches (51 mm) centered in the panel. Vertical chases shall have a minimum spacing of 24 inches (610 mm) on center. A maximum of two horizontal chases shall be permitted in each wall panel—one at 14 inches (360 mm) plus or minus 2 inches (51 mm) from the bottom of the panel and one at 48 inches (1220 mm) plus or minus 2 inches (51 mm) from the bottom edge of the SIPs panel. Additional penetrations are permitted where justified by analysis.R610.8 Connection.
 
 SIPs shall be connected at vertical in-plane joints in accordance with Figure R610.8 or by other approved methods.
 
@@ -17564,8 +17868,10 @@ The finish coat for two-coat cement plaster shall not be applied sooner than 48 
 Support spacing for gypsum or metal lath on walls or ceilings shall not exceed 16 inches (406 mm) for 3/8-inch-thick (9.5 mm) or 24 inches (610 mm) for 1/2-inch-thick (12.7 mm) plain gypsum lath. Gypsum lath shall be installed at right angles to support framing with end joints in adjacent courses staggered by not less than one framing space.
 
 
-### R702.3 Gypsum board and gypsum panel products.R702.3.1 Materials.Gypsum board and gypsum panel product materials and accessories shall conform to ASTM C 22, C 475, C 514, C 1002, C 1047, C 1177, C 1178, C 1278, C 1396 or C 1658 and shall be installed in accordance with the provisions of this section. Adhesives for the installation of gypsum board and gypsum panel products shall conform to ASTM C 557.R702.3.2 Wood framing.Wood framing supporting gypsum board and gypsum panel products shall be not less than 2 inches (51 mm) nominal thickness in the least dimension except that wood furring strips not less than 1-inch by 2-inch (25 mm by 51 mm) nominal dimension shall be permitted to be used over solid backing or framing spaced not more than 24 inches (610 mm) on center.R702.3.3 Cold-formed steel framing.Cold-formed steel framing supporting gypsum board and gypsum panel products shall be not less than 11/4 inches (32 mm) wide in the least dimension. Nonload-bearing cold-formed steel framing shall comply with AISI S220 and ASTM C645, Section 10. Load-bearing cold-formed steel framing shall comply with AISI S200 and ASTM C 955, Section 8.R702.3.4 Insulating concrete form walls.
+### R702.3 Gypsum board and gypsum panel products.
 
+
+R702.3.1 Materials.Gypsum board and gypsum panel product materials and accessories shall conform to ASTM C 22, C 475, C 514, C 1002, C 1047, C 1177, C 1178, C 1278, C 1396 or C 1658 and shall be installed in accordance with the provisions of this section. Adhesives for the installation of gypsum board and gypsum panel products shall conform to ASTM C 557.R702.3.2 Wood framing.Wood framing supporting gypsum board and gypsum panel products shall be not less than 2 inches (51 mm) nominal thickness in the least dimension except that wood furring strips not less than 1-inch by 2-inch (25 mm by 51 mm) nominal dimension shall be permitted to be used over solid backing or framing spaced not more than 24 inches (610 mm) on center.R702.3.3 Cold-formed steel framing.Cold-formed steel framing supporting gypsum board and gypsum panel products shall be not less than 11/4 inches (32 mm) wide in the least dimension. Nonload-bearing cold-formed steel framing shall comply with AISI S220 and ASTM C645, Section 10. Load-bearing cold-formed steel framing shall comply with AISI S200 and ASTM C 955, Section 8.R702.3.4 Insulating concrete form walls.
 
 Foam plastics for insulating concrete form walls constructed in accordance with Sections R404.1.2 and R608 on the interior of habitable spaces shall be protected in accordance with Section R316.4. Use of adhesives in conjunction with mechanical fasteners is permitted. Adhesives used for interior and exterior finishes shall be compatible with the insulating form materials.
 
@@ -17659,8 +17965,10 @@ c.	Where cold-formed steel framing is used with a clinching design to receive na
 d.Three-eighths-inch-thick single-ply gypsum board or gypsum panel product shall not be used on a ceiling where a water-based textured finish is to be applied, or where it will be required to support insulation above a ceiling. On ceiling applications to receive a water-based texture material, either hand or spray applied, the gypsum board or gypsum panel product shall be applied perpendicular to framing. Where applying a water-based texture material, the minimum gypsum board thickness shall be increased from 3/8 inch to 1/2 inch for 16-inch on center framing, and from 1/2 inch to 5/8 inch for 24-inch on center framing or 1/2-inch sag-resistant gypsum ceiling board shall be used.
 
 
-### R702.3.5.1 Screw fastening.Screws for attaching gypsum board and gypsum panel products to wood framing shall be Type W or Type S in accordance with ASTM C 1002 and shall penetrate the wood not less than 5/8 inch (15.9 mm). Gypsum board and gypsum panel products shall be attached to cold-formed steel framing with minimum No. 6 screws. Screws for attaching gypsum board and gypsum panel products to cold-formed steel framing less than 0.033 inch (1 mm) thick shall be Type S in accordance with ASTM C 1002 or bugle head style in accordance with ASTM C 1513 and shall penetrate the steel not less than 3/8 inch (9.5 mm). Screws for attaching gypsum board and gypsum panel products to cold-formed steel framing 0.033 inch to 0.112 inch (1 mm to 3 mm) thick shall be in accordance with ASTM C 954 or bugle head style in accordance with ASTM C 1513. Screws for attaching gypsum board and gypsum panel products to structural insulated panels shall penetrate the wood structural panel facing not less than 7/16 inch (11.1 mm).R702.3.6 Horizontal gypsum board diaphragm ceilings.Gypsum board and gypsum panel products shall be permitted on wood joists to create a horizontal diaphragm in accordance with Table R702.3.6. Gypsum board and gypsum panel products shall be installed perpendicular to ceiling framing members. End joints of adjacent courses of board and panels shall not occur on the same joist. The maximum allowable diaphragm proportions shall be 11/2:1 between shear resisting elements. Rotation or cantilever conditions shall not be permitted. Gypsum board or gypsum panel products shall not be used in diaphragm ceilings to resist lateral forces imposed by masonry or concrete construction. Perimeter edges shall be blocked using wood members not less than 2-inch by 6-inch (51 mm by 152 mm) nominal dimension. Blocking material shall be installed flat over the top plate of the wall to provide a nailing surface not less than 2 inches (51 mm) in width for the attachment of the gypsum board or gypsum panel product.TABLE R702.3.6
+### R702.3.5.1 Screw fastening.
 
+
+Screws for attaching gypsum board and gypsum panel products to wood framing shall be Type W or Type S in accordance with ASTM C 1002 and shall penetrate the wood not less than 5/8 inch (15.9 mm). Gypsum board and gypsum panel products shall be attached to cold-formed steel framing with minimum No. 6 screws. Screws for attaching gypsum board and gypsum panel products to cold-formed steel framing less than 0.033 inch (1 mm) thick shall be Type S in accordance with ASTM C 1002 or bugle head style in accordance with ASTM C 1513 and shall penetrate the steel not less than 3/8 inch (9.5 mm). Screws for attaching gypsum board and gypsum panel products to cold-formed steel framing 0.033 inch to 0.112 inch (1 mm to 3 mm) thick shall be in accordance with ASTM C 954 or bugle head style in accordance with ASTM C 1513. Screws for attaching gypsum board and gypsum panel products to structural insulated panels shall penetrate the wood structural panel facing not less than 7/16 inch (11.1 mm).R702.3.6 Horizontal gypsum board diaphragm ceilings.Gypsum board and gypsum panel products shall be permitted on wood joists to create a horizontal diaphragm in accordance with Table R702.3.6. Gypsum board and gypsum panel products shall be installed perpendicular to ceiling framing members. End joints of adjacent courses of board and panels shall not occur on the same joist. The maximum allowable diaphragm proportions shall be 11/2:1 between shear resisting elements. Rotation or cantilever conditions shall not be permitted. Gypsum board or gypsum panel products shall not be used in diaphragm ceilings to resist lateral forces imposed by masonry or concrete construction. Perimeter edges shall be blocked using wood members not less than 2-inch by 6-inch (51 mm by 152 mm) nominal dimension. Blocking material shall be installed flat over the top plate of the wall to provide a nailing surface not less than 2 inches (51 mm) in width for the attachment of the gypsum board or gypsum panel product.TABLE R702.3.6
 
 SHEAR CAPACITY FOR HORIZONTAL WOOD-FRAMED GYPSUM BOARD DIAPHRAGM CEILING ASSEMBLIES
 
@@ -17696,8 +18004,10 @@ c.	11/4-inch, No. 6 Type S or W screws shall be permitted to be substituted for 
 d.	Fasteners shall be spaced not more than 7 inches on center at all supports, including perimeter blocking, and not less than 3/8 inch from the edges and ends of the gypsum board.
 
 
-### R702.3.7 Water-resistant gypsum backing board.Gypsum board used as the base or backer for adhesive application of ceramic tile or other required nonabsorbent finish material shall conform to ASTM C 1396, C 1178 or C 1278. Use of water-resistant gypsum backing board shall be permitted on ceilings. Water-resistant gypsum board shall not be installed over a Class I or II vapor retarder in a shower or tub compartment. Cut or exposed edges, including those at wall intersections, shall be sealed as recommended by the manufacturer.R702.3.7.1 Limitations.
+### R702.3.7 Water-resistant gypsum backing board.
 
+
+Gypsum board used as the base or backer for adhesive application of ceramic tile or other required nonabsorbent finish material shall conform to ASTM C 1396, C 1178 or C 1278. Use of water-resistant gypsum backing board shall be permitted on ceilings. Water-resistant gypsum board shall not be installed over a Class I or II vapor retarder in a shower or tub compartment. Cut or exposed edges, including those at wall intersections, shall be sealed as recommended by the manufacturer.R702.3.7.1 Limitations.
 
 Water-resistant gypsum backing board shall not be used where there will be direct exposure to water, or in areas subject to continuous high humidity.
 
@@ -17714,8 +18024,10 @@ ES
 Ceramic tile surfaces shall be installed in accordance with ANSI A108.1, A108.4, A108.5, A108.6, A108.11, A118.1, A118.3, A136.1 and A137.1.
 
 
-### R702.4.2 Backer boards.Materials used as backers for wall tile in tub and shower areas and wall panels in shower areas shall be of materials listed in Table R702.4.2, and installed in accordance with the manufacturer’s recommendations.TABLE R702.4.2
+### R702.4.2 Backer boards.
 
+
+Materials used as backers for wall tile in tub and shower areas and wall panels in shower areas shall be of materials listed in Table R702.4.2, and installed in accordance with the manufacturer’s recommendations.TABLE R702.4.2
 
 BACKER BOARD MATERIALS
 
@@ -17731,8 +18043,10 @@ Nonasbestos fiber mat reinforced
 cementitious backer units
 ASTM C 1325
 
-### R702.5 Other finishes.Wood veneer paneling and hardboard paneling shall be placed on wood or cold-formed steel framing spaced not more than 16 inches (406 mm) on center. Wood veneer and hard board paneling less than 1/4-inch (6 mm) nominal thickness shall not have less than a 3/8-inch (10 mm) gypsum board or gypsum panel product backer. Wood veneer paneling not less than 1/4-inch (6 mm) nominal thickness shall conform to ANSI/HPVA HP-1. Hardboard paneling shall conform to CPA/ANSI A135.5.R702.6 Wood shakes and shingles.
+### R702.5 Other finishes.
 
+
+Wood veneer paneling and hardboard paneling shall be placed on wood or cold-formed steel framing spaced not more than 16 inches (406 mm) on center. Wood veneer and hard board paneling less than 1/4-inch (6 mm) nominal thickness shall not have less than a 3/8-inch (10 mm) gypsum board or gypsum panel product backer. Wood veneer paneling not less than 1/4-inch (6 mm) nominal thickness shall conform to ANSI/HPVA HP-1. Hardboard paneling shall conform to CPA/ANSI A135.5.R702.6 Wood shakes and shingles.
 
 Wood shakes and shingles shall conform to CSSB Grading Rules for Wood Shakes and Shingles and shall be permitted to be installed directly to the studs with maximum 24 inches (610 mm) on-center spacing.
 
@@ -17763,8 +18077,10 @@ Exceptions:
 3.	Construction where moisture or its freezing will not damage the materials.
 
 
-### R702.7.1 Class III vapor retarders.Class III vapor retarders shall be permitted where any one of the conditions in Table R702.7.1 is met.TABLE R702.7.1
+### R702.7.1 Class III vapor retarders.
 
+
+Class III vapor retarders shall be permitted where any one of the conditions in Table R702.7.1 is met.TABLE R702.7.1
 
 CLASS III VAPOR RETARDERS
 
@@ -17831,8 +18147,10 @@ EXTERIOR COVERING
 ES
 
 
-### R703.1 General.Exterior walls shall provide the building with a weather-resistant exterior wall envelope. The exterior wall envelope shall include flashing as described in Section R703.4.
+### R703.1 General.
 
+
+Exterior walls shall provide the building with a weather-resistant exterior wall envelope. The exterior wall envelope shall include flashing as described in Section R703.4.
 
 Exception: Log walls designed and constructed in accordance with the provisions of ICC 400.R703.1.1 Water resistance.
 
@@ -18257,8 +18575,10 @@ d.	Pan head, hex washer head, modified truss head or other screw head types with
 e.	Aluminum siding shall not be fastened directly to cold-formed steel light frame construction.
 
 
-### R703.3.1 Wind limitations.Where the design wind pressure exceeds 30 psf or where the limits of Table R703.3.1 are exceeded, the attachment of wall coverings shall be designed to resist the component and cladding loads specified in Table R301.2(2), adjusted for height and exposure in accordance with Table R301.2(3). For the determination of wall covering attachment, component and cladding loads shall be determined using an effective wind area of 10 square feet (0.93 m2).TABLE R703.3.1
+### R703.3.1 Wind limitations.
 
+
+Where the design wind pressure exceeds 30 psf or where the limits of Table R703.3.1 are exceeded, the attachment of wall coverings shall be designed to resist the component and cladding loads specified in Table R301.2(2), adjusted for height and exposure in accordance with Table R301.2(3). For the determination of wall covering attachment, component and cladding loads shall be determined using an effective wind area of 10 square feet (0.93 m2).TABLE R703.3.1
 
 LIMITS FOR ATTACHMENT PER TABLE R703.3(1)
 
@@ -18277,8 +18597,10 @@ For SI: 1 foot = 304.8 mm, 1 mile per hour = 0.447 m/s.
 NL = Not limited by Table R703.3.1, DR = Design required.
 
 
-### R703.3.2 Fasteners.Exterior wall coverings shall be securely fastened with aluminum, galvanized, stainless steel or rust-preventative coated nails or staples in accordance with Table R703.3(1) or with other approved corrosion-resistant fasteners in accordance with the wall covering manufacturer’s installation instructions. Nails and staples shall comply with ASTM F 1667. Nails shall be T-head, modified round head, or round head with smooth or deformed shanks. Staples shall have a minimum crown width of 7/16 inch (11.1 mm) outside diameter and be manufactured of minimum 16-gage wire. Where fiber-board, gypsum, or foam plastic sheathing backing is used, nails or staples shall be driven into the studs. Where wood or wood structural panel sheathing is used, fasteners shall be driven into studs unless otherwise permitted to be driven into sheathing in accordance with either the siding manufacturer’s installation instructions or Table R703.3.2.TABLE R703.3.2
+### R703.3.2 Fasteners.
 
+
+Exterior wall coverings shall be securely fastened with aluminum, galvanized, stainless steel or rust-preventative coated nails or staples in accordance with Table R703.3(1) or with other approved corrosion-resistant fasteners in accordance with the wall covering manufacturer’s installation instructions. Nails and staples shall comply with ASTM F 1667. Nails shall be T-head, modified round head, or round head with smooth or deformed shanks. Staples shall have a minimum crown width of 7/16 inch (11.1 mm) outside diameter and be manufactured of minimum 16-gage wire. Where fiber-board, gypsum, or foam plastic sheathing backing is used, nails or staples shall be driven into the studs. Where wood or wood structural panel sheathing is used, fasteners shall be driven into studs unless otherwise permitted to be driven into sheathing in accordance with either the siding manufacturer’s installation instructions or Table R703.3.2.TABLE R703.3.2
 
 OPTIONAL SIDING ATTACHMENT SCHEDULE FOR FASTENERS WHERE NO STUD PENETRATION NECESSARY
 
@@ -18299,8 +18621,10 @@ a.	Fastener length shall be sufficient to penetrate back side of the wood struct
 b.	Spacing of fasteners is per 12 inches of siding width. For other siding widths, multiply “Spacing of Fasteners” above by a factor of 12/s, where “s” is the siding width in inches. Fastener spacing shall never be greater than the manufacturer’s minimum recommendations.
 
 
-### R703.3.3 Minimum fastener length and penetration.Fasteners shall have the greater of the minimum length specified in Table R703.3(1) or as required to provide a minimum penetration into framing as follows:
+### R703.3.3 Minimum fastener length and penetration.
 
+
+Fasteners shall have the greater of the minimum length specified in Table R703.3(1) or as required to provide a minimum penetration into framing as follows:
 
 1.	Fasteners for horizontal aluminum siding, steel siding, particleboard panel siding, wood structural panel siding in accordance with ANSI/APA-PRP 210, fiber-cement panel siding and fiber-cement lap siding installed over foam plastic sheathing shall penetrate not less than 11/2 inches (38 mm) into framing or shall be in accordance with the manufacturer’s installation instructions.
 
@@ -18337,8 +18661,10 @@ E
 Wood, hardboard, and wood structural panel siding shall be installed in accordance with this section and Table R703.3(1). Hardboard siding shall comply with CPA/ANSI A135.6. Hardboard siding used as architectural trim shall comply with CPA/ANSI A 135.7.
 
 
-### R703.5.1 Vertical wood siding.Wood siding applied vertically shall be nailed to horizontal nailing strips or blocking set not more than 24 inches (610 mm) on center.R703.5.2 Panel siding.
+### R703.5.1 Vertical wood siding.
 
+
+Wood siding applied vertically shall be nailed to horizontal nailing strips or blocking set not more than 24 inches (610 mm) on center.R703.5.2 Panel siding.
 
 3/8-inch (9.5 mm) wood structural panel siding shall not be applied directly to studs spaced more than 16 inches (406 mm) on center where long dimension is parallel to studs. Wood structural panel siding 7/16 inch (11.1 mm) or thinner shall not be applied directly to studs spaced more than 24 inches (610 mm) on center. The stud spacing shall not exceed the panel span rating provided by the manufacturer unless the panels are installed with the face grain perpendicular to the studs or over sheathing approved for that stud spacing.
 
@@ -18357,8 +18683,10 @@ Horizontal lap siding shall be installed in accordance with the manufacturer’s
 Wood shakes and shingles shall conform to CSSB Grading Rules for Wood Shakes and Shingles.
 
 
-### R703.6.1 Application.Wood shakes or shingles shall be applied either single course or double course over nominal 1/2-inch (12.7 mm) wood-based sheathing or to furring strips over 1/2-inch (12.7 mm) nominal nonwood sheathing. A water-resistive barrier shall be provided over all sheathing, with horizontal overlaps in the membrane of not less than 2 inches (51 mm) and vertical overlaps of not less than 6 inches (152 mm). Where horizontal furring strips are used, they shall be 1 inch by 3 inches or 1 inch by 4 inches (25 mm by 76 mm or 25 mm by 102 mm) and shall be fastened to the studs with minimum 7d or 8d box nails and shall be spaced a distance on center equal to the actual weather exposure of the shakes or shingles, not to exceed the maximum exposure specified in Table R703.6.1. When installing shakes or shingles over a nonpermeable water-resistive barrier, furring strips shall be placed first vertically over the barrier and in addition, horizontal furring strips shall be fastened to the vertical furring strips prior to attaching the shakes or shingles to the horizontal furring strips. The spacing between adjacent shingles to allow for expansion shall be 1/8 inch (3.2 mm) to 1/4 inch (6.4 mm) apart, and between adjacent shakes shall be 3/8 inch (9.5 mm) to 1/2 inch (12.7 mm) apart. The offset spacing between joints in adjacent courses shall be not less than 11/2 inches (38 mm).TABLE R703.6.1
+### R703.6.1 Application.
 
+
+Wood shakes or shingles shall be applied either single course or double course over nominal 1/2-inch (12.7 mm) wood-based sheathing or to furring strips over 1/2-inch (12.7 mm) nominal nonwood sheathing. A water-resistive barrier shall be provided over all sheathing, with horizontal overlaps in the membrane of not less than 2 inches (51 mm) and vertical overlaps of not less than 6 inches (152 mm). Where horizontal furring strips are used, they shall be 1 inch by 3 inches or 1 inch by 4 inches (25 mm by 76 mm or 25 mm by 102 mm) and shall be fastened to the studs with minimum 7d or 8d box nails and shall be spaced a distance on center equal to the actual weather exposure of the shakes or shingles, not to exceed the maximum exposure specified in Table R703.6.1. When installing shakes or shingles over a nonpermeable water-resistive barrier, furring strips shall be placed first vertically over the barrier and in addition, horizontal furring strips shall be fastened to the vertical furring strips prior to attaching the shakes or shingles to the horizontal furring strips. The spacing between adjacent shingles to allow for expansion shall be 1/8 inch (3.2 mm) to 1/4 inch (6.4 mm) apart, and between adjacent shakes shall be 3/8 inch (9.5 mm) to 1/2 inch (12.7 mm) apart. The offset spacing between joints in adjacent courses shall be not less than 11/2 inches (38 mm).TABLE R703.6.1
 
 MAXIMUM WEATHER EXPOSURE FOR WOOD SHAKES AND SHINGLES ON EXTERIOR WALLSa, b, c(Dimensions are in inches)
 
@@ -18386,8 +18714,10 @@ c.	A maximum 10-inch exposure is permitted for No. 2 grade.
 d.	A maximum 14-inch exposure is permitted for No. 2 grade.
 
 
-### R703.6.2 Weather exposure.The maximum weather exposure for shakes and shingles shall not exceed that specified in Table 703.6.1.R703.6.3 Attachment.Wood shakes or shingles shall be installed according to this chapter and the manufacturer’s instructions. Each shake or shingle shall be held in place by two stainless steel Type 304, Type 316 or hot-dipped zinc-coated galvanized corrosion-resistant box nails in accordance with Table R703.6.3(1) or R703.6.3(2). The hot-dipped zinc-coated galvanizing shall conform to minimum standard ASTM A 153D, 1.0 ounce per square foot. Alternatively, 16-gage stainless steel Type 304 or Type 316 staples with crown widths 7/16 inch (11 mm) minimum, 3/4 inch (19 mm) maximum, shall be used and the crown of the staple shall be placed parallel with the butt of the shake or the shingle. In single-course application, the fasteners shall be concealed by the course above and shall be driven approximately 1 inch (25 mm) above the butt line of the succeeding course and 3/4 inch (19 mm) from the edge. In double-course applications, the exposed shake or shingle shall be face-nailed with two fasteners, driven approximately 2 inches (51 mm) above the butt line and 3/4 inch (19 mm) from each edge. Fasteners installed within 15 miles (24 km) of salt water coastal areas shall be stainless steel Type 316. Fasteners for fire-retardant-treated shakes or shingles in accordance with Section R902 or pressure-impregnated-preservative-treated shakes or shingles in accordance with AWPA U1 shall be stainless steel Type 316. The fasteners shall penetrate the sheathing or furring strips by not less than 1/2 inch (13 mm) and shall not be overdriven. Fasteners for untreated (natural) and treated products shall comply with ASTM F 1667.TABLE R703.6.3(1)
+### R703.6.2 Weather exposure.
 
+
+The maximum weather exposure for shakes and shingles shall not exceed that specified in Table 703.6.1.R703.6.3 Attachment.Wood shakes or shingles shall be installed according to this chapter and the manufacturer’s instructions. Each shake or shingle shall be held in place by two stainless steel Type 304, Type 316 or hot-dipped zinc-coated galvanized corrosion-resistant box nails in accordance with Table R703.6.3(1) or R703.6.3(2). The hot-dipped zinc-coated galvanizing shall conform to minimum standard ASTM A 153D, 1.0 ounce per square foot. Alternatively, 16-gage stainless steel Type 304 or Type 316 staples with crown widths 7/16 inch (11 mm) minimum, 3/4 inch (19 mm) maximum, shall be used and the crown of the staple shall be placed parallel with the butt of the shake or the shingle. In single-course application, the fasteners shall be concealed by the course above and shall be driven approximately 1 inch (25 mm) above the butt line of the succeeding course and 3/4 inch (19 mm) from the edge. In double-course applications, the exposed shake or shingle shall be face-nailed with two fasteners, driven approximately 2 inches (51 mm) above the butt line and 3/4 inch (19 mm) from each edge. Fasteners installed within 15 miles (24 km) of salt water coastal areas shall be stainless steel Type 316. Fasteners for fire-retardant-treated shakes or shingles in accordance with Section R902 or pressure-impregnated-preservative-treated shakes or shingles in accordance with AWPA U1 shall be stainless steel Type 316. The fasteners shall penetrate the sheathing or furring strips by not less than 1/2 inch (13 mm) and shall not be overdriven. Fasteners for untreated (natural) and treated products shall comply with ASTM F 1667.TABLE R703.6.3(1)
 
 SINGLE COURSE SIDEWALL FASTENERS
 
@@ -18494,8 +18824,10 @@ Exception: Applications installed in accordance with ASTM C 926.
 The finish coat for two-coat cement plaster shall not be applied sooner than seven days after application of the first coat. For three-coat cement plaster, the second coat shall not be applied sooner than 48 hours after application of the first coat. The finish coat for three-coat cement plaster shall not be applied sooner than seven days after application of the second coat.
 
 
-### R703.8 Anchored stone and masonry veneer, general.Anchored stone and masonry veneer shall be installed in accordance with this chapter, Table R703.3(1) and Figure R703.8. These veneers installed over a backing of wood or cold-formed steel shall be limited to the first story above grade plane and shall not exceed 5 inches (127 mm) in thickness. See Section R602.10 for wall bracing requirements for masonry veneer for wood-framed construction and Section R603.9.5 for wall bracing requirements for masonry veneer for cold-formed steel construction.
+### R703.8 Anchored stone and masonry veneer, general.
 
+
+Anchored stone and masonry veneer shall be installed in accordance with this chapter, Table R703.3(1) and Figure R703.8. These veneers installed over a backing of wood or cold-formed steel shall be limited to the first story above grade plane and shall not exceed 5 inches (127 mm) in thickness. See Section R602.10 for wall bracing requirements for masonry veneer for wood-framed construction and Section R603.9.5 for wall bracing requirements for masonry veneer for cold-formed steel construction.
 
 Exceptions:
 
@@ -18606,16 +18938,20 @@ Veneers used as interior wall finishes shall be permitted to be supported on woo
 Except in Seismic Design Categories D0, D1 and D2, exterior masonry veneers having an installed weight of 40 pounds per square foot (195 kg/m2) or less shall be permitted to be supported on wood or cold-formed steel construction. Where masonry veneer supported by wood or cold-formed steel construction adjoins masonry veneer supported by the foundation, there shall be a movement joint between the veneer supported by the wood or cold-formed steel construction and the veneer supported by the foundation. The wood or cold-formed steel construction supporting the masonry veneer shall be designed to limit the deflection to 1/600 of the span for the supporting members. The design of the wood or cold-formed steel construction shall consider the weight of the veneer and any other loads.
 
 
-### R703.8.2.1 Support by steel angle.A minimum 6-inch by 4-inch by 5/16-inch (152 mm by 102 mm by 8 mm) steel angle, with the long leg placed vertically, shall be anchored to double 2-inch by 4-inch (51 mm by 102 mm) wood studs or double 350S162 cold-formed steel studs at a maximum on-center spacing of 16 inches (406 mm). Anchorage of the steel angle at every double stud spacing shall be not less than two 7/16-inch-diameter (11 mm) by 4-inch (102 mm) lag screws for wood construction or two 7/16-inch (11.1 mm) bolts with washers for cold-formed steel construction. The steel angle shall have a minimum clearance to underlying construction of 1/16 inch (1.6 mm). Not less than two-thirds the width of the masonry veneer thickness shall bear on the steel angle. Flashing and weep holes shall be located in the masonry veneer in accordance with Figure R703.8.2.1. The maximum height of masonry veneer above the steel angle support shall be 12 feet 8 inches (3861 mm). The airspace separating the masonry veneer from the wood backing shall be in accordance with Sections R703.8.4 and R703.8.4.2. The method of support for the masonry veneer on wood construction shall be constructed in accordance with Figure R703.8.2.1
+### R703.8.2.1 Support by steel angle.
 
+
+A minimum 6-inch by 4-inch by 5/16-inch (152 mm by 102 mm by 8 mm) steel angle, with the long leg placed vertically, shall be anchored to double 2-inch by 4-inch (51 mm by 102 mm) wood studs or double 350S162 cold-formed steel studs at a maximum on-center spacing of 16 inches (406 mm). Anchorage of the steel angle at every double stud spacing shall be not less than two 7/16-inch-diameter (11 mm) by 4-inch (102 mm) lag screws for wood construction or two 7/16-inch (11.1 mm) bolts with washers for cold-formed steel construction. The steel angle shall have a minimum clearance to underlying construction of 1/16 inch (1.6 mm). Not less than two-thirds the width of the masonry veneer thickness shall bear on the steel angle. Flashing and weep holes shall be located in the masonry veneer in accordance with Figure R703.8.2.1. The maximum height of masonry veneer above the steel angle support shall be 12 feet 8 inches (3861 mm). The airspace separating the masonry veneer from the wood backing shall be in accordance with Sections R703.8.4 and R703.8.4.2. The method of support for the masonry veneer on wood construction shall be constructed in accordance with Figure R703.8.2.1
 
 The maximum slope of the roof construction without stops shall be 7:12. Roof construction with slopes greater than 7:12 but not more than 12:12 shall have stops of a minimum 3-inch by 3-inch by 1/4-inch (76 mm by 76 mm by 6.4 mm) steel plate welded to the angle at 24 inches (610 mm) on center along the angle or as approved by the building official.FIGURE R703.8.2.1
 
 EXTERIOR MASONRY VENEER SUPPORT BY STEEL ANGLES
 
 
-### R703.8.2.2 Support by roof construction.A steel angle shall be placed directly on top of the roof construction. The roof supporting construction for the steel angle shall consist of not fewer than three 2-inch by 6-inch (51 mm by 152 mm) wood members for wood construction or three 550S162 cold-formed steel members for cold-formed steel light frame construction. A wood member abutting the vertical wall stud construction shall be anchored with not fewer than three 5/8-inch (15.9 mm) diameter by 5-inch (127 mm) lag screws to every wood stud spacing. Each additional wood roof member shall be anchored by the use of two 10d nails at every wood stud spacing. A cold-formed steel member abutting the vertical wall stud shall be anchored with not fewer than nine No. 8 screws to every cold-formed steel stud. Each additional cold-formed steel roof member shall be anchored to the adjoining roof member using two No. 8 screws at every stud spacing. Not less than two-thirds the width of the masonry veneer thickness shall bear on the steel angle. Flashing and weep holes shall be located in the masonry veneer wythe in accordance with Figure R703.8.2.2. The maximum height of the masonry veneer above the steel angle support shall be 12 feet 8 inches (38.61 mm). The airspace separating the masonry veneer from the wood backing shall be in accordance with Sections R703.8.4 and R703.8.4.2. The support for the masonry veneer shall be constructed in accordance with Figure R703.8.2.2.
+### R703.8.2.2 Support by roof construction.
 
+
+A steel angle shall be placed directly on top of the roof construction. The roof supporting construction for the steel angle shall consist of not fewer than three 2-inch by 6-inch (51 mm by 152 mm) wood members for wood construction or three 550S162 cold-formed steel members for cold-formed steel light frame construction. A wood member abutting the vertical wall stud construction shall be anchored with not fewer than three 5/8-inch (15.9 mm) diameter by 5-inch (127 mm) lag screws to every wood stud spacing. Each additional wood roof member shall be anchored by the use of two 10d nails at every wood stud spacing. A cold-formed steel member abutting the vertical wall stud shall be anchored with not fewer than nine No. 8 screws to every cold-formed steel stud. Each additional cold-formed steel roof member shall be anchored to the adjoining roof member using two No. 8 screws at every stud spacing. Not less than two-thirds the width of the masonry veneer thickness shall bear on the steel angle. Flashing and weep holes shall be located in the masonry veneer wythe in accordance with Figure R703.8.2.2. The maximum height of the masonry veneer above the steel angle support shall be 12 feet 8 inches (38.61 mm). The airspace separating the masonry veneer from the wood backing shall be in accordance with Sections R703.8.4 and R703.8.4.2. The support for the masonry veneer shall be constructed in accordance with Figure R703.8.2.2.
 
 The maximum slope of the roof construction without stops shall be 7:12. Roof construction with slopes greater than 7:12 but not more than 12:12 shall have stops of a minimum 3-inch by 3-inch by 1/4-inch (76 mm by 76 mm by 6.4 mm) steel plate welded to the angle at 24 inches (610 mm) on center along the angle or as approved by the building official.FIGURE R703.8.2.2
 
@@ -18780,8 +19116,10 @@ Flashing shall be located beneath the first course of masonry above finished gro
 Weepholes shall be provided in the outside wythe of masonry walls at a maximum spacing of 33 inches (838 mm) on center. Weepholes shall be not less than 3/16 inch (5 mm) in diameter. Weepholes shall be located immediately above the flashing.
 
 
-### R703.9 Exterior insulation and finish system (EIFS)/EIFS with drainage.Exterior insulation and finish systems (EIFS) shall comply with this chapter and Section R703.9.1. EIFS with drainage shall comply with this chapter and Section R703.9.2.R703.9.1 Exterior insulation and finish systems (EIFS).
+### R703.9 Exterior insulation and finish system (EIFS)/EIFS with drainage.
 
+
+Exterior insulation and finish systems (EIFS) shall comply with this chapter and Section R703.9.1. EIFS with drainage shall comply with this chapter and Section R703.9.2.R703.9.1 Exterior insulation and finish systems (EIFS).
 
 EEIFS shall comply with the following:
 
@@ -18817,8 +19155,10 @@ EEIFS with drainage shall comply with the following:
 
 9.	Decorative trim shall not be face-nailed through the EIFS with drainage.R703.10 Fiber cement siding.
 
-### R703.10.1 Panel siding.Fiber-cement panels shall comply with the requirements of ASTM C 1186, Type A, minimum Grade II or ISO 8336, Category A, minimum Class 2. Panels shall be installed with the long dimension either parallel or perpendicular to framing. Vertical and horizontal joints shall occur over framing members and shall be protected with caulking, or with battens or flashing, or be vertical or horizontal shiplap, or otherwise designed to comply with Section R703.1. Panel siding shall be installed with fasteners in accordance with Table R703.3(1) or the approved manufacturer’s instructions.R703.10.2 Lap siding.Fiber-cement lap siding having a maximum width of 12 inches (305 mm) shall comply with the requirements of ASTM C 1186, Type A, minimum Grade II or ISO 8336, Category A, minimum Class 2. Lap siding shall be lapped a minimum of 11/4 inches (32 mm) and lap siding not having tongue-and-groove end joints shall have the ends protected with caulking, covered with an H-section joint cover, located over a strip of flashing, or shall be designed to comply with Section R703.1. Lap siding courses shall be installed with the fastener heads exposed or concealed, in accordance with Table R703.3(1) or approved manufacturer’s instructions.R703.11 Vinyl siding.
+### R703.10.1 Panel siding.
 
+
+Fiber-cement panels shall comply with the requirements of ASTM C 1186, Type A, minimum Grade II or ISO 8336, Category A, minimum Class 2. Panels shall be installed with the long dimension either parallel or perpendicular to framing. Vertical and horizontal joints shall occur over framing members and shall be protected with caulking, or with battens or flashing, or be vertical or horizontal shiplap, or otherwise designed to comply with Section R703.1. Panel siding shall be installed with fasteners in accordance with Table R703.3(1) or the approved manufacturer’s instructions.R703.10.2 Lap siding.Fiber-cement lap siding having a maximum width of 12 inches (305 mm) shall comply with the requirements of ASTM C 1186, Type A, minimum Grade II or ISO 8336, Category A, minimum Class 2. Lap siding shall be lapped a minimum of 11/4 inches (32 mm) and lap siding not having tongue-and-groove end joints shall have the ends protected with caulking, covered with an H-section joint cover, located over a strip of flashing, or shall be designed to comply with Section R703.1. Lap siding courses shall be installed with the fastener heads exposed or concealed, in accordance with Table R703.3(1) or approved manufacturer’s instructions.R703.11 Vinyl siding.
 
 Vinyl siding shall be certified and labeled as conforming to the requirements of ASTM D 3679 by an approved quality control agency.
 
@@ -18829,14 +19169,18 @@ Vinyl siding shall be certified and labeled as conforming to the requirements of
 Vinyl siding, soffit and accessories shall be installed in accordance with the manufacturer’s instructions.
 
 
-### R703.11.1.1 Fasteners.Unless specified otherwise by the manufacturer’s instructions, fasteners for vinyl siding shall be 0.120-inch (3 mm) shank diameter nail with a 0.313-inch (8 mm) head or 16-gage staple with a 3/8-inch (9.5 mm) to 1/2-inch (12.7 mm) crown.R703.11.1.2 Penetration depth.Unless specified otherwise by the manufacturer’s instructions, fasteners shall penetrate into building framing. The total penetration into sheathing, furring framing or other nailable substrate shall be a minimum 11/4 inches (32 mm). Where specified by the manufacturer’s instructions and supported by a test report, fasteners are permitted to penetrate into or fully through nailable sheathing or other nailable substrate of minimum thickness specified by the instructions or test report without penetrating into framing. Where the fastener penetrates fully through the sheathing, the end of the fastener shall extend a minimum of 1/4 inch (6.4 mm) beyond the opposite face of the sheathing or nailable substrate.R703.11.1.3 Spacing.Unless specified otherwise by the manufacturer’s instructions, the maximum spacing between fasteners for horizontal siding shall be 16 inches (406 mm), and for vertical siding 12 inches (305 mm) both horizontally and vertically. Where specified by the manufacturer’s instructions and supported by a test report, greater fastener spacing is permitted.R703.11.1.4 Vinyl soffit panels.
+### R703.11.1.1 Fasteners.
 
+
+Unless specified otherwise by the manufacturer’s instructions, fasteners for vinyl siding shall be 0.120-inch (3 mm) shank diameter nail with a 0.313-inch (8 mm) head or 16-gage staple with a 3/8-inch (9.5 mm) to 1/2-inch (12.7 mm) crown.R703.11.1.2 Penetration depth.Unless specified otherwise by the manufacturer’s instructions, fasteners shall penetrate into building framing. The total penetration into sheathing, furring framing or other nailable substrate shall be a minimum 11/4 inches (32 mm). Where specified by the manufacturer’s instructions and supported by a test report, fasteners are permitted to penetrate into or fully through nailable sheathing or other nailable substrate of minimum thickness specified by the instructions or test report without penetrating into framing. Where the fastener penetrates fully through the sheathing, the end of the fastener shall extend a minimum of 1/4 inch (6.4 mm) beyond the opposite face of the sheathing or nailable substrate.R703.11.1.3 Spacing.Unless specified otherwise by the manufacturer’s instructions, the maximum spacing between fasteners for horizontal siding shall be 16 inches (406 mm), and for vertical siding 12 inches (305 mm) both horizontally and vertically. Where specified by the manufacturer’s instructions and supported by a test report, greater fastener spacing is permitted.R703.11.1.4 Vinyl soffit panels.
 
 Soffit panels shall be individually fastened to a supporting component such as a nailing strip, fascia or subfascia component or as specified by the manufacturer’s instructions.
 
 
-### R703.11.2 Foam plastic sheathing.Vinyl siding and insulated vinyl siding used with foam plastic sheathing shall be installed in accordance with Section R703.11.2.1, R703.11.2.2 or R703.11.2.3.
+### R703.11.2 Foam plastic sheathing.
 
+
+Vinyl siding and insulated vinyl siding used with foam plastic sheathing shall be installed in accordance with Section R703.11.2.1, R703.11.2.2 or R703.11.2.3.
 
 Exception: Where the foam plastic sheathing is applied directly over wood structural panels, fiberboard, gypsum sheathing or other approved backing capable of independently resisting the design wind pressure, the vinyl siding shall be installed in accordance with Section R703.11.1.R703.11.2.1 Basic wind speed not exceeding 115 miles per hour and Exposure Category B.Where the ultimate design wind speed does not exceed 115 miles per hour (51 m/s), the exposure category is B and gypsum board, gypsum panel product or equivalent is installed on the side of the wall opposite the foam plastic sheathing, the minimum siding fastener penetration into wood framing shall be 11/4 inches (32 mm) using minimum 0.120-inch-diameter (3 mm) nail (shank) with a minimum 0.313-inch-diameter head, 16 inches (406 mm) on center. The foam plastic sheathing shall be minimum 1/2-inch-thick (12.7 mm) (nominal) extruded polystyrene in accordance with ASTM C 578, 1/2-inch-thick (12.7 mm) (nominal) polyisocyanurate in accordance with ASTM C 1289 or 1-inch-thick (25 mm) (nominal) expanded polystyrene in accordance with ASTM C 578.R703.11.2.2 Basic wind speed exceeding 115 miles per hour or Exposure Categories C and D.Where the ultimate design wind speed exceeds 115 miles per hour (51 m/s), the exposure category is C or D, or all conditions of Section R703.11.2.1 are not met, the adjusted design pressure rating for the assembly shall meet or exceed the loads listed in Table R301.2(2) adjusted for height and exposure using Table R301.2(3). The design wind pressure rating of the vinyl siding for installation over solid sheathing as provided in the vinyl siding manufacturer’s product specifications shall be adjusted for the following wall assembly conditions:
 
@@ -18941,8 +19285,10 @@ b.	Nail fasteners shall comply with ASTM F 1667, except nail length shall be per
 c.	Foam sheathing shall have a minimum compressive strength of 15 psi in accordance with ASTM C 578 or ASTM C 1289.
 
 
-### R703.15.2 Furred cladding attachment.Where wood furring is used to attach cladding over foam sheathing, furring minimum fastening requirements to support the cladding weight shall be as specified in Table R703.15.2. Where placed horizontally, wood furring shall be preservative-treated wood in accordance with Section R317.1 or naturally durable wood and fasteners shall be corrosion resistant in accordance Section R317.3.TABLE R703.15.2
+### R703.15.2 Furred cladding attachment.
 
+
+Where wood furring is used to attach cladding over foam sheathing, furring minimum fastening requirements to support the cladding weight shall be as specified in Table R703.15.2. Where placed horizontally, wood furring shall be preservative-treated wood in accordance with Section R317.1 or naturally durable wood and fasteners shall be corrosion resistant in accordance Section R317.3.TABLE R703.15.2
 
 FURRING MINIMUM FASTENING REQUIREMENTS FOR APPLICATION OVER FOAM PLASTIC SHEATHING TO SUPPORT CLADDING WEIGHTa, b
 
@@ -19068,8 +19414,10 @@ b.	Screws shall comply with the requirements of ASTM C 1513.
 c.	Foam sheathing shall have a minimum compressive strength of 15 psi in accordance with ASTM C 578 or ASTM C 1289.
 
 
-### R703.16.2 Furred cladding attachment.Where steel or wood furring is used to attach cladding over foam sheathing, furring minimum fastening requirements to support the cladding weight shall be as specified in Table R703.16.2. Where placed horizontally, wood furring shall be preservative-treated wood in accordance with Section R317.1 or naturally durable wood and fasteners shall be corrosion resistant in accordance with Section R317.3. Steel furring shall have a minimum G60 galvanized coating.TABLE R703.16.2
+### R703.16.2 Furred cladding attachment.
 
+
+Where steel or wood furring is used to attach cladding over foam sheathing, furring minimum fastening requirements to support the cladding weight shall be as specified in Table R703.16.2. Where placed horizontally, wood furring shall be preservative-treated wood in accordance with Section R317.1 or naturally durable wood and fasteners shall be corrosion resistant in accordance with Section R317.3. Steel furring shall have a minimum G60 galvanized coating.TABLE R703.16.2
 
 FURRING MINIMUM FASTENING REQUIREMENTS FOR APPLICATION OVER FOAM PLASTIC SHEATHING TO SUPPORT CLADDING WEIGHTa
 
@@ -19196,8 +19544,10 @@ WOOD ROOF FRAMING
 ES
 
 
-### R802.1 General.Wood and wood-based products used for load-supporting purposes shall conform to the applicable provisions of this section.R802.1.1 Sawn lumber.Sawn lumber shall be identified by a grade mark of an accredited lumber grading or inspection agency and have design values certified by an accreditation body that complies with DOC PS 20. In lieu of a grade mark, a certificate of inspection issued by a lumber grading or inspection agency meeting the requirements of this section shall be accepted.R802.1.1.1 End-jointed lumber.
+### R802.1 General.
 
+
+Wood and wood-based products used for load-supporting purposes shall conform to the applicable provisions of this section.R802.1.1 Sawn lumber.Sawn lumber shall be identified by a grade mark of an accredited lumber grading or inspection agency and have design values certified by an accreditation body that complies with DOC PS 20. In lieu of a grade mark, a certificate of inspection issued by a lumber grading or inspection agency meeting the requirements of this section shall be accepted.R802.1.1.1 End-jointed lumber.
 
 EApproved end-jointed lumber identified by a grade mark conforming to Section R802.1.1 shall be permitted to be used interchangeably with solid-sawn members of the same species and grade. End-jointed lumber used in an assembly required elsewhere in this code to have a fire-resistance rating shall have the designation “Heat-Resistant Adhesive” or “HRA” included in its grade mark.R802.1.2 Structural glued laminated timbers.Glued laminated timbers shall be manufactured and identified as required in ANSI/AITC A190.1 and ASTM D 3737.R802.1.3 Structural log members.Structural log members shall comply with the provisions of ICC 400.R802.1.4 Structural composite lumber.Structural capacities for structural composite lumber shall be established and monitored in accordance with ASTM D 5456.R802.1.5 Fire-retardant-treated wood.Fire-retardant-treated wood (FRTW) is any wood product that, when impregnated with chemicals by a pressure process or other means during manufacture, shall have, when tested in accordance with ASTM E 84 or UL 723, a listed flame spread index of 25 or less and shows no evidence of significant progressive combustion where the test is continued for an additional 20-minute period. In addition, the flame front shall not progress more than 10.5 feet (3200 mm) beyond the center line of the burners at any time during the test.R802.1.5.1 Pressure process.For wood products impregnated with chemicals by a pressure process, the process shall be performed in closed vessels under pressures not less than 50 pounds per square inch gauge (psig) (344.7 kPa).R802.1.5.2 Other means during manufacture.For wood products produced by other means during manufacture the treatment shall be an integral part of the manufacturing process of the wood product. The treatment shall provide permanent protection to all surfaces of the wood product.R802.1.5.3 Testing.
 
@@ -19222,8 +19572,10 @@ EFor wood products produced by other means during manufacture, other than a pres
 The framing details required in Section R802 apply to roofs having a minimum slope of three units vertical in 12 units horizontal (25-percent slope) or greater. Roof-ceilings shall be designed and constructed in accordance with the provisions of this chapter and Figures R606.11(1), R606.11(2) and R606.11(3) or in accordance with AWC NDS. Components of roof-ceilings shall be fastened in accordance with Table R602.3(1).
 
 
-### R802.3 Framing details.Rafters shall be framed not more than 11/2-inches (38 mm) offset from each other to ridge board or directly opposite from each other with a gusset plate as a tie. Ridge board shall be not less than 1-inch (25 mm) nominal thickness and not less in depth than the cut end of the rafter. At valleys and hips there shall be a valley or hip rafter not less than 2-inch (51 mm) nominal thickness and not less in depth than the cut end of the rafter. Hip and valley rafters shall be supported at the ridge by a brace to a bearing partition or be designed to carry and distribute the specific load at that point. Where the roof pitch is less than three units vertical in 12 units horizontal (25-percent slope), structural members that support rafters and ceiling joists, such as ridge beams, hips and valleys, shall be designed as beams.R802.3.1 Ceiling joist and rafter connections.
+### R802.3 Framing details.
 
+
+Rafters shall be framed not more than 11/2-inches (38 mm) offset from each other to ridge board or directly opposite from each other with a gusset plate as a tie. Ridge board shall be not less than 1-inch (25 mm) nominal thickness and not less in depth than the cut end of the rafter. At valleys and hips there shall be a valley or hip rafter not less than 2-inch (51 mm) nominal thickness and not less in depth than the cut end of the rafter. Hip and valley rafters shall be supported at the ridge by a brace to a bearing partition or be designed to carry and distribute the specific load at that point. Where the roof pitch is less than three units vertical in 12 units horizontal (25-percent slope), structural members that support rafters and ceiling joists, such as ridge beams, hips and valleys, shall be designed as beams.R802.3.1 Ceiling joist and rafter connections.
 
 Ceiling joists and rafters shall be nailed to each other in accordance with Table R802.5.1(9), and the rafter shall be nailed to the top wall plate in accordance with Table R602.3(1). Ceiling joists shall be continuous or securely joined in accordance with Table R802.5.1(9) where they meet over interior partitions and are nailed to adjacent rafters to provide a continuous tie across the building where such joists are parallel to the rafters.
 
@@ -19240,8 +19592,10 @@ Collar ties shall be not less than 1 inch by 4 inches (25 mm by 102 mm) (nominal
 Ends of ceiling joists shall be lapped not less than 3 inches (76 mm) or butted over bearing partitions or beams and toenailed to the bearing member. Where ceiling joists are used to provide resistance to rafter thrust, lapped joists shall be nailed together in accordance with Table R802.5.1(9) and butted joists shall be tied together in a manner to resist such thrust. Joists that do not resist thrust shall be permitted to be nailed in accordance with Table R602.3(1).
 
 
-### R802.3.3 Blocking.Blocking shall be a minimum of utility grade lumber.R802.4 Allowable ceiling joist spans.Spans for ceiling joists shall be in accordance with Tables R802.4(1) and R802.4(2). For other grades and species and for other loading conditions, refer to the AWC STJR.TABLE R802.4(1)
+### R802.3.3 Blocking.
 
+
+Blocking shall be a minimum of utility grade lumber.R802.4 Allowable ceiling joist spans.Spans for ceiling joists shall be in accordance with Tables R802.4(1) and R802.4(2). For other grades and species and for other loading conditions, refer to the AWC STJR.TABLE R802.4(1)
 
 CEILING JOIST SPANS FOR COMMON LUMBER SPECIES (Uninhabitable attics without storage, live load = 10 psf, L/Δ = 240)
 
@@ -20441,8 +20795,10 @@ FIGURE R802.7.1.2
 CEILING JOIST TAPER CUT
 
 
-### R802.7.2 Engineered wood products.Cuts, notches and holes bored in trusses, structural composite lumber, structural glue-laminated members, cross-laminated timber members or I-joists are prohibited except where permitted by the manufacturer’s recommendations or where the effects of such alterations are specifically considered in the design of the member by a registered design professional.R802.8 Lateral support.
+### R802.7.2 Engineered wood products.
 
+
+Cuts, notches and holes bored in trusses, structural composite lumber, structural glue-laminated members, cross-laminated timber members or I-joists are prohibited except where permitted by the manufacturer’s recommendations or where the effects of such alterations are specifically considered in the design of the member by a registered design professional.R802.8 Lateral support.
 
 Roof framing members and ceiling joists having a depth-to-thickness ratio exceeding 5 to 1 based on nominal dimensions shall be provided with lateral support at points of bearing to prevent rotation. For roof rafters with ceiling joists attached in accordance with Table R602.3(1), the depth-to-thickness ratio for the total assembly shall be determined using the combined thickness of the rafter plus the attached ceiling joist.
 
@@ -20518,8 +20874,10 @@ Truss design drawings, prepared in conformance to Section R802.10.1, shall be pr
 Wood trusses shall be designed in accordance with accepted engineering practice. The design and manufacture of metal-plate-connected wood trusses shall comply with ANSI/TPI 1. The truss design drawings shall be prepared by a registered professional where required by the statutes of the jurisdiction in which the project is to be constructed in accordance with Section R106.1.
 
 
-### R802.10.2.1 Applicability limits.The provisions of this section shall control the design of truss roof framing when snow controls for buildings, not greater than 60 feet (18 288 mm) in length perpendicular to the joist, rafter or truss span, not greater than 36 feet (10 973 mm) in width parallel to the joist, rafter or truss span, not more than three stories above grade plane in height, and roof slopes not smaller than 3:12 (25 percent slope) or greater than 12:12 (100-percent slope). Truss roof framing constructed in accordance with the provisions of this section shall be limited to sites subjected to a maximum design wind speed of 140 miles per hour (63 m/ s), Exposure B or C, and a maximum ground snow load of 70 psf (3352 Pa). For consistent loading of all truss types, roof snow load is to be computed as: 0.7 pg.R802.10.3 Bracing.
+### R802.10.2.1 Applicability limits.
 
+
+The provisions of this section shall control the design of truss roof framing when snow controls for buildings, not greater than 60 feet (18 288 mm) in length perpendicular to the joist, rafter or truss span, not greater than 36 feet (10 973 mm) in width parallel to the joist, rafter or truss span, not more than three stories above grade plane in height, and roof slopes not smaller than 3:12 (25 percent slope) or greater than 12:12 (100-percent slope). Truss roof framing constructed in accordance with the provisions of this section shall be limited to sites subjected to a maximum design wind speed of 140 miles per hour (63 m/ s), Exposure B or C, and a maximum ground snow load of 70 psf (3352 Pa). For consistent loading of all truss types, roof snow load is to be computed as: 0.7 pg.R802.10.3 Bracing.
 
 Trusses shall be braced to prevent rotation and provide lateral stability in accordance with the requirements specified in the construction documents for the building and on the individual truss design drawings. In the absence of specific bracing requirements, trusses shall be braced in accordance with accepted industry practice such as the SBCA Building Component Safety Information (BCSI) Guide to Good Practice for Handling, Installing & Bracing of Metal Plate Connected Wood Trusses.
 
@@ -20530,8 +20888,10 @@ Trusses shall be braced to prevent rotation and provide lateral stability in acc
 Truss members shall not be cut, notched, drilled, spliced or otherwise altered in any way without the approval of a registered design professional. Alterations resulting in the addition of load such as HVAC equipment water heater that exceeds the design load for the truss shall not be permitted without verification that the truss is capable of supporting such additional loading.
 
 
-### R802.11 Roof tie-down.TABLE R802.11
+### R802.11 Roof tie-down.
 
+
+TABLE R802.11
 
 RAFTER OR TRUSS UPLIFT CONNECTION FORCES FROM WIND (ASD) (POUNDS PER CONNECTION)a, b, c, d, e, f, g, h
 
@@ -20612,8 +20972,10 @@ g.	Linear interpolation between tabulated roof spans and wind speeds shall be pe
 h.	The tabulated forces for a 12-inch on-center spacing shall be permitted to be used to determine the uplift load in pounds per linear foot.
 
 
-### R802.11.1 Uplift resistance.Roof assemblies shall have uplift resistance in accordance with Sections R802.11.1.1 and R802.11.1.2.
+### R802.11.1 Uplift resistance.
 
+
+Roof assemblies shall have uplift resistance in accordance with Sections R802.11.1.1 and R802.11.1.2.
 
 Where the uplift force does not exceed 200 pounds (90.8 kg), rafters and trusses spaced not more than 24 inches (610 mm) on center shall be permitted to be attached to their supporting wall assemblies in accordance with Table R602.3(1).
 
@@ -20663,8 +21025,10 @@ c.	Minimum 600Fb, 1,150,000 E.
 ### R803.2 Wood structural panel sheathing.
 
 
-### R803.2.1 Identification and grade.Wood structural panels shall conform to DOC PS 1, DOC PS 2, CSA O437 or CSA O325, and shall be identified for grade, bond classification and performance category by a grade mark or certificate of inspection issued by an approved agency. Wood structural panels shall comply with the grades specified in Table R503.2.1.1(1).R803.2.1.1 Exposure durability.
+### R803.2.1 Identification and grade.
 
+
+Wood structural panels shall conform to DOC PS 1, DOC PS 2, CSA O437 or CSA O325, and shall be identified for grade, bond classification and performance category by a grade mark or certificate of inspection issued by an approved agency. Wood structural panels shall comply with the grades specified in Table R503.2.1.1(1).R803.2.1.1 Exposure durability.
 
 Wood structural panels, when designed to be permanently exposed in outdoor applications, shall be of an exterior exposure durability. Wood structural panel roof sheathing exposed to the underside shall be permitted to be of interior type bonded with exterior glue, identified as Exposure 1.
 
@@ -20681,8 +21045,10 @@ The allowable unit stresses for fire-retardant-treated plywood, including fasten
 The maximum allowable spans for wood structural panel roof sheathing shall not exceed the values set forth in Table R503.2.1.1(1), or APA E30.
 
 
-### R803.2.3 Installation.Wood structural panel used as roof sheathing shall be installed with joints staggered or not staggered in accordance with Table R602.3(1), APA E30 for wood roof framing or with Table R804.3 for cold-formed steel roof framing.SECTION R804
+### R803.2.3 Installation.
 
+
+Wood structural panel used as roof sheathing shall be installed with joints staggered or not staggered in accordance with Table R602.3(1), APA E30 for wood roof framing or with Table R804.3 for cold-formed steel roof framing.SECTION R804
 COLD-FORMED STEEL ROOF FRAMING
 
 ESR804.1 General.
@@ -20690,8 +21056,10 @@ ESR804.1 General.
 Elements shall be straight and free of any defects that would significantly affect their structural performance. Cold-formed steel roof framing members shall be in accordance with the requirements of this section.
 
 
-### R804.1.1 Applicability limits.The provisions of this section shall control the construction of cold-formed steel roof framing for buildings not greater than 60 feet (18 288 mm) perpendicular to the joist, rafter or truss span, not greater than 40 feet (12 192 mm) in width parallel to the joist span or truss, less than or equal to three stories above grade plane and with roof slopes not less than 3:12 (25-percent slope) or greater than 12:12 (100-percent slope). Cold-formed steel roof framing constructed in accordance with the provisions of this section shall be limited to sites where the ultimate design wind speed is less than 139 miles per hour (62 m/s), Exposure Category B or C, and the ground snow load is less than or equal to 70 pounds per square foot (3350 Pa).R804.1.2 In-line framing.
+### R804.1.1 Applicability limits.
 
+
+The provisions of this section shall control the construction of cold-formed steel roof framing for buildings not greater than 60 feet (18 288 mm) perpendicular to the joist, rafter or truss span, not greater than 40 feet (12 192 mm) in width parallel to the joist span or truss, less than or equal to three stories above grade plane and with roof slopes not less than 3:12 (25-percent slope) or greater than 12:12 (100-percent slope). Cold-formed steel roof framing constructed in accordance with the provisions of this section shall be limited to sites where the ultimate design wind speed is less than 139 miles per hour (62 m/s), Exposure Category B or C, and the ground snow load is less than or equal to 70 pounds per square foot (3350 Pa).R804.1.2 In-line framing.
 
 Cold-formed steel roof framing constructed in accordance with Section R804 shall be located in line with load-bearing studs in accordance with Figure R804.1.2 and the tolerances specified as follows:
 
@@ -21083,8 +21451,10 @@ SPLICED CEILING JOISTS
 Cold-formed steel roof rafters shall be in accordance with this section.
 
 
-### R804.3.2.1 Minimum roof rafter sizes.Roof rafter size and thickness shall be determined in accordance with the limits set forth in Table R804.3.2.1(1) based on the horizontal projection of the roof rafter span. For determination of roof rafter sizes, reduction of roof spans shall be permitted where a roof rafter support brace is installed in accordance with Section R804.3.2.2. The reduced roof rafter span shall be taken as the larger of the distances from the roof rafter support brace to the ridge or to the heel measured horizontally.
+### R804.3.2.1 Minimum roof rafter sizes.
 
+
+Roof rafter size and thickness shall be determined in accordance with the limits set forth in Table R804.3.2.1(1) based on the horizontal projection of the roof rafter span. For determination of roof rafter sizes, reduction of roof spans shall be permitted where a roof rafter support brace is installed in accordance with Section R804.3.2.2. The reduced roof rafter span shall be taken as the larger of the distances from the roof rafter support brace to the ridge or to the heel measured horizontally.
 
 For the purpose of determining roof rafter sizes in Table R804.3.2.1(1), ultimate design wind speeds shall be converted to equivalent ground snow loads in accordance with Table R804.3.2.1(2). Roof rafter sizes shall be based on the higher of the ground snow load or the equivalent snow load converted from the ultimate design wind speed.TABLE R804.3.2.1(1)
 
@@ -21221,8 +21591,10 @@ The bottom flanges of roof rafters shall be continuously braced, at a maximum sp
 The bracing element shall be fastened to the bottom flange of each roof rafter with one No. 8 screw and shall be fastened to blocking with two No. 8 screws. Blocking shall be installed between roof rafters in-line with the continuous bracing at a maximum spacing of 12 feet (3658 mm) measured perpendicular to the roof rafters. The ends of continuous bracing shall be fastened to blocking or anchored to a stable building component with two No. 8 screws.
 
 
-### R804.3.3 Cutting and notching.Flanges and lips of load-bearing, cold-formed steel roof framing members shall not be cut or notched.R804.3.4 Headers.
+### R804.3.3 Cutting and notching.
 
+
+Flanges and lips of load-bearing, cold-formed steel roof framing members shall not be cut or notched.R804.3.4 Headers.
 
 Roof-ceiling framing above wall openings shall be supported on headers. The allowable spans for headers in load-bearing walls shall not exceed the values set forth in Section R603.6 and Tables R603.6(1) through R603.6(6).
 
@@ -21357,8 +21729,10 @@ ROOF VENTILATION
 ES
 
 
-### R806.1 Ventilation required.Enclosed attics and enclosed rafter spaces formed where ceilings are applied directly to the underside of roof rafters shall have cross ventilation for each separate space by ventilating openings protected against the entrance of rain or snow. Ventilation openings shall have a least dimension of 1/16 inch (1.6 mm) minimum and 1/4 inch (6.4 mm) maximum. Ventilation openings having a least dimension larger than 1/4 inch (6.4 mm) shall be provided with corrosion-resistant wire cloth screening, hardware cloth or similar material with openings having a least dimension of 1/16 inch (1.6 mm) minimum and 1/4 inch (6.4 mm) maximum. Openings in roof framing members shall conform to the requirements of Section R802.7. Required ventilation openings shall open directly to the outside air.R806.2 Minimum vent area.
+### R806.1 Ventilation required.
 
+
+Enclosed attics and enclosed rafter spaces formed where ceilings are applied directly to the underside of roof rafters shall have cross ventilation for each separate space by ventilating openings protected against the entrance of rain or snow. Ventilation openings shall have a least dimension of 1/16 inch (1.6 mm) minimum and 1/4 inch (6.4 mm) maximum. Ventilation openings having a least dimension larger than 1/4 inch (6.4 mm) shall be provided with corrosion-resistant wire cloth screening, hardware cloth or similar material with openings having a least dimension of 1/16 inch (1.6 mm) minimum and 1/4 inch (6.4 mm) maximum. Openings in roof framing members shall conform to the requirements of Section R802.7. Required ventilation openings shall open directly to the outside air.R806.2 Minimum vent area.
 
 The minimum net free ventilating area shall be 1/150 of the area of the vented space.
 
@@ -21431,8 +21805,10 @@ b.	Alternatively, sufficient continuous insulation shall be installed directly a
 
 ATTIC ACCESS
 
-### R807.1 Attic access.Buildings with combustible ceiling or roof construction shall have an attic access opening to attic areas that have a vertical height of 30 inches (762 mm) or greater over an area of not less than 30 square feet (2.8 m2). The vertical height shall be measured from the top of the ceiling framing members to the underside of the roof framing members.
+### R807.1 Attic access.
 
+
+Buildings with combustible ceiling or roof construction shall have an attic access opening to attic areas that have a vertical height of 30 inches (762 mm) or greater over an area of not less than 30 square feet (2.8 m2). The vertical height shall be measured from the top of the ceiling framing members to the underside of the roof framing members.
 
 The rough-framed opening shall be not less than 22 inches by 30 inches (559 mm by 762 mm) and shall be located in a hallway or other readily accessible location. Where located in a wall, the opening shall be not less than 22 inches wide by 30 inches high (559 mm wide by 762 mm high). Where the access is located in a ceiling, minimum unobstructed headroom in the attic space shall be 30 inches (762 mm) at some point above the access measured vertically from the bottom of ceiling framing members. See Section M1305.1.3 for access requirements where mechanical equipment is located in attics.
 
@@ -21559,8 +21935,10 @@ The requirements set forth in this section shall apply to the application of roo
 Roof assemblies shall be of materials that are compatible with each other and with the building or structure to which the materials are applied.
 
 
-### R904.3 Material specifications and physical characteristics.Roof covering materials shall conform to the applicable standards listed in this chapter.R904.4 Product identification.
+### R904.3 Material specifications and physical characteristics.
 
+
+Roof covering materials shall conform to the applicable standards listed in this chapter.R904.4 Product identification.
 
 Roof covering materials shall be delivered in packages bearing the manufacturer’s identifying marks and approved testing agency labels required. Bulk shipments of materials shall be accompanied by the same information issued in the form of a certificate or on a bill of lading by the manufacturer.
 
@@ -21574,8 +21952,10 @@ ESR905.1 Roof covering application.
 Roof coverings shall be applied in accordance with the applicable provisions of this section and the manufacturer’s installation instructions. Unless otherwise specified in this section, roof coverings shall be installed to resist the component and cladding loads specified in Table R301.2(2), adjusted for height and exposure in accordance with Table R301.2(3).
 
 
-### R905.1.1 Underlayment.Underlayment for asphalt shingles, clay and concrete tile, metal roof shingles, mineral-surfaced roll roofing, slate and slate-type shingles, wood shingles, wood shakes and metal roof panels shall conform to the applicable standards listed in this chapter. Underlayment materials required to comply with ASTM D 226, D 1970, D 4869 and D 6757 shall bear a label indicating compliance to the standard designation and, if applicable, type classification indicated in Table R905.1.1(1). Underlayment shall be applied in accordance with Table R905.1.1(2). Underlayment shall be attached in accordance with Table R905.1.1(3).
+### R905.1.1 Underlayment.
 
+
+Underlayment for asphalt shingles, clay and concrete tile, metal roof shingles, mineral-surfaced roll roofing, slate and slate-type shingles, wood shingles, wood shakes and metal roof panels shall conform to the applicable standards listed in this chapter. Underlayment materials required to comply with ASTM D 226, D 1970, D 4869 and D 6757 shall bear a label indicating compliance to the standard designation and, if applicable, type classification indicated in Table R905.1.1(1). Underlayment shall be applied in accordance with Table R905.1.1(2). Underlayment shall be attached in accordance with Table R905.1.1(3).
 
 Exceptions:
 
@@ -21772,8 +22152,10 @@ Metal panels	R905.10
 For SI: 1 inch = 25.4 mm.
 
 
-### R905.1.2 Ice barriers.In areas where there has been a history of ice forming along the eaves causing a backup of water as designated in Table R301.2(1), an ice barrier shall be installed for asphalt shingles, metal roof shingles, mineral-surfaced roll roofing, slate and slate-type shingles, wood shingles and wood shakes. The ice barrier shall consist of not fewer than two layers of underlayment cemented together, or a self-adhering polymer-modified bitumen sheet shall be used in place of normal underlayment and extend from the lowest edges of all roof surfaces to a point not less than 24 inches (610 mm) inside the exterior wall line of the building. On roofs with slope equal to or greater than 8 units vertical in 12 units horizontal, the ice barrier shall also be applied not less than 36 inches (914 mm) measured along the roof slope from the eave edge of the building.
+### R905.1.2 Ice barriers.
 
+
+In areas where there has been a history of ice forming along the eaves causing a backup of water as designated in Table R301.2(1), an ice barrier shall be installed for asphalt shingles, metal roof shingles, mineral-surfaced roll roofing, slate and slate-type shingles, wood shingles and wood shakes. The ice barrier shall consist of not fewer than two layers of underlayment cemented together, or a self-adhering polymer-modified bitumen sheet shall be used in place of normal underlayment and extend from the lowest edges of all roof surfaces to a point not less than 24 inches (610 mm) inside the exterior wall line of the building. On roofs with slope equal to or greater than 8 units vertical in 12 units horizontal, the ice barrier shall also be applied not less than 36 inches (914 mm) measured along the roof slope from the eave edge of the building.
 
 Exception: Detached accessory structures not containing conditioned floor area.R905.2 Asphalt shingles.
 
@@ -21792,8 +22174,10 @@ Asphalt shingles shall be fastened to solidly sheathed decks.
 Asphalt shingles shall be used only on roof slopes of two units vertical in 12 units horizontal (2:12) or greater. For roof slopes from two units vertical in 12 units horizontal (2:12) up to four units vertical in 12 units horizontal (4:12), double underlayment application is required in accordance with Section R905.1.1.
 
 
-### R905.2.3 Underlayment.Underlayment shall comply with Section R905.1.1.R905.2.4 Asphalt shingles.Asphalt shingles shall comply with ASTM D 3462.R905.2.4.1 Wind resistance of asphalt shingles.Asphalt shingles shall be tested in accordance with ASTM D 7158. Asphalt shingles shall meet the classification requirements of Table R905.2.4.1 for the appropriate ultimate design wind speed. Asphalt shingle packaging shall bear a label to indicate compliance with ASTM D 7158 and the required classification in Table R905.2.4.1.
+### R905.2.3 Underlayment.
 
+
+Underlayment shall comply with Section R905.1.1.R905.2.4 Asphalt shingles.Asphalt shingles shall comply with ASTM D 3462.R905.2.4.1 Wind resistance of asphalt shingles.Asphalt shingles shall be tested in accordance with ASTM D 7158. Asphalt shingles shall meet the classification requirements of Table R905.2.4.1 for the appropriate ultimate design wind speed. Asphalt shingle packaging shall bear a label to indicate compliance with ASTM D 7158 and the required classification in Table R905.2.4.1.
 
 Exception: Asphalt shingles not included in the scope of ASTM D 7158 shall be tested and labeled to indicate compliance with ASTM D 3161 and the required classification in Table R905.2.4.1.TABLE R905.2.4.1
 
@@ -21822,14 +22206,18 @@ For SI: 1 foot = 304.8 mm; 1 mph = 0.447 m/s.
 a.	The standard calculations contained in ASTM D 7158 assume Exposure Category B or C and building height of 60 feet or less. Additional calculations are required for conditions outside of these assumptions.
 
 
-### R905.2.5 Fasteners.Fasteners for asphalt shingles shall be galvanized steel, stainless steel, aluminum or copper roofing nails, minimum 12-gage [0.105 inch (3 mm)] shank with a minimum 3/8-inch-diameter (9.5 mm) head, complying with ASTM F 1667, of a length to penetrate through the roofing materials and not less than 3/4 inch (19.1 mm) into the roof sheathing. Where the roof sheathing is less than 3/4 inch (19.1 mm) thick, the fasteners shall penetrate through the sheathing.R905.2.6 Attachment.
+### R905.2.5 Fasteners.
 
+
+Fasteners for asphalt shingles shall be galvanized steel, stainless steel, aluminum or copper roofing nails, minimum 12-gage [0.105 inch (3 mm)] shank with a minimum 3/8-inch-diameter (9.5 mm) head, complying with ASTM F 1667, of a length to penetrate through the roofing materials and not less than 3/4 inch (19.1 mm) into the roof sheathing. Where the roof sheathing is less than 3/4 inch (19.1 mm) thick, the fasteners shall penetrate through the sheathing.R905.2.6 Attachment.
 
 Asphalt shingles shall have the minimum number of fasteners required by the manufacturer, but not less than four fasteners per strip shingle or two fasteners per individual shingle. Where the roof slope exceeds 21 units vertical in 12 units horizontal (21:12, 175-percent slope), shingles shall be installed as required by the manufacturer.
 
 
-### R905.2.7 Ice barrier.Where required, ice barriers shall comply with Section R905.1.2.R905.2.8 Flashing.
+### R905.2.7 Ice barrier.
 
+
+Where required, ice barriers shall comply with Section R905.1.2.R905.2.8 Flashing.
 
 Flashing for asphalt shingles shall comply with this section.
 
@@ -21908,8 +22296,10 @@ Concrete and clay tile shall be installed only over solid sheathing or spaced st
 Clay and concrete roof tile shall be installed on roof slopes of two and one-half units vertical in 12 units horizontal (21/2:12) or greater. For roof slopes from two and one-half units vertical in 12 units horizontal (21/2:12) to four units vertical in 12 units horizontal (4:12), double underlayment application is required in accordance with Section R905.3.3.
 
 
-### R905.3.3 Underlayment.Underlayment shall comply with Section R905.1.1.R905.3.4 Clay tile.
+### R905.3.3 Underlayment.
 
+
+Underlayment shall comply with Section R905.1.1.R905.3.4 Clay tile.
 
 Clay roof tile shall comply with ASTM C 1167.
 
@@ -21926,8 +22316,10 @@ Concrete roof tile shall comply with ASTM C 1492.
 Nails shall be corrosion resistant and not less than 11 gage, 5/16-inch (11 mm) head, and of sufficient length to penetrate the deck not less than 3/4 inch (19 mm) or through the thickness of the deck, whichever is less. Attaching wire for clay or concrete tile shall not be smaller than 0.083 inch (2 mm). Perimeter fastening areas include three tile courses but not less than 36 inches (914 mm) from either side of hips or ridges and edges of eaves and gable rakes.
 
 
-### R905.3.7 Application.Tile shall be applied in accordance with this chapter and the manufacturer’s installation instructions, based on the following:
+### R905.3.7 Application.
 
+
+Tile shall be applied in accordance with this chapter and the manufacturer’s installation instructions, based on the following:
 
 1.	Climatic conditions.
 
@@ -21979,8 +22371,10 @@ Metal roof shingles shall be applied to a solid or closely fitted deck, except w
 Metal roof shingles shall not be installed on roof slopes below three units vertical in 12 units horizontal (25-percent slope).
 
 
-### R905.4.3 Underlayment.Underlayment shall comply with Section R905.1.1.R905.4.3.1 Ice barrier.Where required, ice barriers shall comply with Section R905.1.2.R905.4.4 Material standards.
+### R905.4.3 Underlayment.
 
+
+Underlayment shall comply with Section R905.1.1.R905.4.3.1 Ice barrier.Where required, ice barriers shall comply with Section R905.1.2.R905.4.4 Material standards.
 
 Metal roof shingle roof coverings shall comply with Table R905.10.3(1). The materials used for metal roof shingle roof coverings shall be naturally corrosion resistant or be made corrosion resistant in accordance with the standards and minimum thicknesses listed in Table R905.10.3(2).
 
@@ -22015,8 +22409,10 @@ Mineral-surfaced roll roofing shall be fastened to solidly sheathed roofs.
 Mineral-surfaced roll roofing shall not be applied on roof slopes below one unit vertical in 12 units horizontal (8-percent slope).
 
 
-### R905.5.3 Underlayment.Underlayment shall comply with Section R905.1.1.R905.5.3.1 Ice barrier.Where required, ice barriers shall comply with Section R905.1.2.R905.5.4 Material standards.
+### R905.5.3 Underlayment.
 
+
+Underlayment shall comply with Section R905.1.1.R905.5.3.1 Ice barrier.Where required, ice barriers shall comply with Section R905.1.2.R905.5.4 Material standards.
 
 Mineral-surfaced roll roofing shall conform to ASTM D 3909 or ASTM D 6380, Class M.
 
@@ -22027,8 +22423,10 @@ Mineral-surfaced roll roofing shall conform to ASTM D 3909 or ASTM D 6380, Class
 Mineral-surfaced roll roofing shall be installed in accordance with this chapter and the manufacturer’s instructions.
 
 
-### R905.6 Slate shingles.The installation of slate shingles shall comply with the provisions of this section.R905.6.1 Deck requirements.
+### R905.6 Slate shingles.
 
+
+The installation of slate shingles shall comply with the provisions of this section.R905.6.1 Deck requirements.
 
 Slate shingles shall be fastened to solidly sheathed roofs.
 
@@ -22039,8 +22437,10 @@ Slate shingles shall be fastened to solidly sheathed roofs.
 Slate shingles shall be used only on slopes of four units vertical in 12 units horizontal (33-percent slope) or greater.
 
 
-### R905.6.3 Underlayment.Underlayment shall comply with Section R905.1.1.R905.6.3.1 Ice barrier.Where required, ice barriers shall comply with Section R905.1.2.R905.6.4 Material standards.
+### R905.6.3 Underlayment.
 
+
+Underlayment shall comply with Section R905.1.1.R905.6.3.1 Ice barrier.Where required, ice barriers shall comply with Section R905.1.2.R905.6.4 Material standards.
 
 Slate shingles shall comply with ASTM C 406.
 
@@ -22092,8 +22492,10 @@ In areas where the average daily temperature in January is 25°F (-4°C) or less
 Wood shingles shall be installed on slopes of three units vertical in 12 units horizontal (25-percent slope) or greater.
 
 
-### R905.7.3 Underlayment.Underlayment shall comply with Section R905.1.1.R905.7.3.1 Ice barrier.Where required, ice barriers shall comply with Section R905.1.2.R905.7.4 Material standards.
+### R905.7.3 Underlayment.
 
+
+Underlayment shall comply with Section R905.1.1.R905.7.3.1 Ice barrier.Where required, ice barriers shall comply with Section R905.1.2.R905.7.4 Material standards.
 
 Wood shingles shall be of naturally durable wood and comply with the requirements of Table R905.7.4.
 
@@ -22109,8 +22511,10 @@ durable wood
 1, 2 or 3	Cedar Shake and
 Shingle Bureau
 
-### R905.7.5 Application.Wood shingles shall be installed in accordance with this chapter and the manufacturer’s instructions. Wood shingles shall be laid with a side lap not less than 11/2 inches (38 mm) between joints in courses, and two joints shall not be in direct alignment in any three adjacent courses. Spacing between shingles shall be not less than 1/4 inch to 3/8 inch (6.4 mm to 9.5 mm). Weather exposure for wood shingles shall not exceed those set in Table R905.7.5(1). Fasteners for untreated (naturally durable) wood shingles shall be box nails in accordance with Table R905.7.5(2). Nails shall be stainless steel Type 304 or 316 or hot-dipped galvanized with a coating weight of ASTM A 153 Class D (1.0 oz/ft2). Alternatively, two 16-gage stainless steel Type 304 or 316 staples with crown widths 7/16 inch (11.1 mm) minimum, 3/4 inch (19.1 mm) maximum, shall be used. Fasteners installed within 15 miles (24 km) of salt water coastal areas shall be stainless steel Type 316. Fasteners for fire-retardant-treated shingles in accordance with Section R902 or pressure-impregnated-preservative-treated shingles of naturally durable wood in accordance with AWPA U1 shall be stainless steel Type 316. All fasteners shall have a minimum penetration into the sheathing of 3/4 inch (19.1 mm). For sheathing less than 3/4 inch in (19.1 mm) thickness, each fastener shall penetrate through the sheathing. Wood shingles shall be attached to the roof with two fasteners per shingle, positioned in accordance with the manufacturer’s installation instructions. Fastener packaging shall bear a label indicating the appropriate grade material or coating weight.TABLE R905.7.5(1)
+### R905.7.5 Application.
 
+
+Wood shingles shall be installed in accordance with this chapter and the manufacturer’s instructions. Wood shingles shall be laid with a side lap not less than 11/2 inches (38 mm) between joints in courses, and two joints shall not be in direct alignment in any three adjacent courses. Spacing between shingles shall be not less than 1/4 inch to 3/8 inch (6.4 mm to 9.5 mm). Weather exposure for wood shingles shall not exceed those set in Table R905.7.5(1). Fasteners for untreated (naturally durable) wood shingles shall be box nails in accordance with Table R905.7.5(2). Nails shall be stainless steel Type 304 or 316 or hot-dipped galvanized with a coating weight of ASTM A 153 Class D (1.0 oz/ft2). Alternatively, two 16-gage stainless steel Type 304 or 316 staples with crown widths 7/16 inch (11.1 mm) minimum, 3/4 inch (19.1 mm) maximum, shall be used. Fasteners installed within 15 miles (24 km) of salt water coastal areas shall be stainless steel Type 316. Fasteners for fire-retardant-treated shingles in accordance with Section R902 or pressure-impregnated-preservative-treated shingles of naturally durable wood in accordance with AWPA U1 shall be stainless steel Type 316. All fasteners shall have a minimum penetration into the sheathing of 3/4 inch (19.1 mm). For sheathing less than 3/4 inch in (19.1 mm) thickness, each fastener shall penetrate through the sheathing. Wood shingles shall be attached to the roof with two fasteners per shingle, positioned in accordance with the manufacturer’s installation instructions. Fastener packaging shall bear a label indicating the appropriate grade material or coating weight.TABLE R905.7.5(1)
 
 WOOD SHINGLE WEATHER EXPOSURE AND ROOF SLOPE
 
@@ -22198,8 +22602,10 @@ In areas where the average daily temperature in January is 25°F (-4°C) or less
 Wood shakes shall only be used on slopes of three units vertical in 12 units horizontal (25-percent slope) or greater.
 
 
-### R905.8.3 Underlayment.Underlayment shall comply with Section R905.1.1.R905.8.3.1 Ice barrier.Where required, ice barriers shall comply with Section R905.1.2.R905.8.4 Interlayment.
+### R905.8.3 Underlayment.
 
+
+Underlayment shall comply with Section R905.1.1.R905.8.3.1 Ice barrier.Where required, ice barriers shall comply with Section R905.1.2.R905.8.4 Interlayment.
 
 Interlayment shall comply with ASTM D 226, Type I.
 
@@ -22248,8 +22654,10 @@ Laboratory of the
 Texas Forest
 Services
 
-### R905.8.6 Application.Wood shakes shall be installed in accordance with this chapter and the manufacturer’s installation instructions. Wood shakes shall be laid with a side lap not less than 11/2 inches (38 mm) between joints in adjacent courses. Spacing between shakes in the same course shall be 3/8 inch to 5/8 inch (9.5 mm to 15.9 mm) including taper-sawn shakes. Weather exposures for wood shakes shall not exceed those set in Table R905.8.6. Fasteners for untreated (naturally durable) wood shakes shall be box nails in accordance with Table R905.7.5(2). Nails shall be stainless steel Type 304, or Type 316 or hot-dipped with a coating weight of ASTM A 153 Class D (1.0 oz/ft2). Alternatively, two 16-gage Type 304 or Type 316 stainless steel staples, with crown widths 7/16 inch (11.1 mm) minimum, 3/4 inch (19.1 mm) maximum, shall be used. Fasteners installed within 15 miles (24 km) of salt water coastal areas shall be stainless steel Type 316. Wood shakes shall be attached to the roof with two fasteners per shake positioned in accordance with the manufacturer’s installation instructions Fasteners for fire-retardant-treated (as defined in Section R902) shakes or pressure-impregnated-preservative-treated shakes of naturally durable wood in accordance with AWPA U1 shall be stainless steel Type 316. All fasteners shall have a minimum penetration into the sheathing of 3/4 inch (19.1 mm). Where the sheathing is less than 3/4 inch (19.1 mm) thick, each fastener shall penetrate through the sheathing. Fastener packaging shall bear a label indicating the appropriate grade material or coating weight.TABLE R905.8.6
+### R905.8.6 Application.
 
+
+Wood shakes shall be installed in accordance with this chapter and the manufacturer’s installation instructions. Wood shakes shall be laid with a side lap not less than 11/2 inches (38 mm) between joints in adjacent courses. Spacing between shakes in the same course shall be 3/8 inch to 5/8 inch (9.5 mm to 15.9 mm) including taper-sawn shakes. Weather exposures for wood shakes shall not exceed those set in Table R905.8.6. Fasteners for untreated (naturally durable) wood shakes shall be box nails in accordance with Table R905.7.5(2). Nails shall be stainless steel Type 304, or Type 316 or hot-dipped with a coating weight of ASTM A 153 Class D (1.0 oz/ft2). Alternatively, two 16-gage Type 304 or Type 316 stainless steel staples, with crown widths 7/16 inch (11.1 mm) minimum, 3/4 inch (19.1 mm) maximum, shall be used. Fasteners installed within 15 miles (24 km) of salt water coastal areas shall be stainless steel Type 316. Wood shakes shall be attached to the roof with two fasteners per shake positioned in accordance with the manufacturer’s installation instructions Fasteners for fire-retardant-treated (as defined in Section R902) shakes or pressure-impregnated-preservative-treated shakes of naturally durable wood in accordance with AWPA U1 shall be stainless steel Type 316. All fasteners shall have a minimum penetration into the sheathing of 3/4 inch (19.1 mm). Where the sheathing is less than 3/4 inch (19.1 mm) thick, each fastener shall penetrate through the sheathing. Fastener packaging shall bear a label indicating the appropriate grade material or coating weight.TABLE R905.8.6
 
 WOOD SHAKE WEATHER EXPOSURE AND ROOF SLOPE
 
@@ -22422,8 +22830,10 @@ Metal roof panels shall be secured to the supports in accordance with this chapt
 3.	Stainless steel fasteners are acceptable for metal roofs.
 
 
-### R905.10.5 Underlayment.Underlayment shall comply with Section R905.1.1.R905.11 Modified bitumen roofing.
+### R905.10.5 Underlayment.
 
+
+Underlayment shall comply with Section R905.1.1.R905.11 Modified bitumen roofing.
 
 The installation of modified bitumen roofing shall comply with the provisions of this section.
 
@@ -22519,8 +22929,10 @@ The installation of sprayed polyurethane foam roofing shall comply with the prov
 Sprayed polyurethane foam roofs shall have a design slope of not less than one-fourth unit vertical in 12 units horizontal (2-percent slope) for drainage.
 
 
-### R905.14.2 Material standards.Spray-applied polyurethane foam insulation shall comply with ASTM C 1029, Type III or IV or ASTM D 7425.R905.14.3 Application.
+### R905.14.2 Material standards.
 
+
+Spray-applied polyurethane foam insulation shall comply with ASTM C 1029, Type III or IV or ASTM D 7425.R905.14.3 Application.
 
 Foamed-in-place roof insulation shall be installed in accordance with this chapter and the manufacturer’s instructions. A liquid-applied protective coating that complies with Table R905.14.3 shall be applied not less than 2 hours nor more than 72 hours following the application of the foam.
 
@@ -22563,8 +22975,10 @@ Liquid-applied roofing shall comply with ASTM C 836, C 957, D 1227, D 3468, D 60
 Liquid-applied roofing shall be installed in accordance with this chapter and the manufacturer’s instructions.
 
 
-### R905.16 Photovoltaic shingles.The installation of photovoltaic shingles shall comply with the provisions of this section, Section R324 and NFPA 70.R905.16.1 Deck requirements.Photovoltaic shingles shall be applied to a solid or closely-fitted deck, except where the roof covering is specifically designed to be applied over spaced sheathing.R905.16.2 Deck slope.Photovoltaic shingles shall be used only on roof slopes of two units vertical in 12 units horizontal (2:12) or greater.R905.16.3 Underlayment.Unless otherwise noted, required underlayment shall conform to ASTM D 4869 or ASTM D6757.R905.16.4 Underlayment application.Underlayment shall be applied shingle fashion, parallel to and starting from the eave, lapped 2 inches (51 mm) and fastened sufficiently to hold in place.R905.16.4.1 Ice barrier.In areas where there has been a history of ice forming along the eaves causing a backup of water, as designated in Table R301.2(1), an ice barrier that consists of not less than two layers of underlayment cemented together or of a self-adhering polymer modified bitumen sheet shall be used in lieu of normal underlayment and extend from the lowest edges of all roof surfaces to a point not less than 24 inches (610 mm) inside the exterior wall line of the building.
+### R905.16 Photovoltaic shingles.
 
+
+The installation of photovoltaic shingles shall comply with the provisions of this section, Section R324 and NFPA 70.R905.16.1 Deck requirements.Photovoltaic shingles shall be applied to a solid or closely-fitted deck, except where the roof covering is specifically designed to be applied over spaced sheathing.R905.16.2 Deck slope.Photovoltaic shingles shall be used only on roof slopes of two units vertical in 12 units horizontal (2:12) or greater.R905.16.3 Underlayment.Unless otherwise noted, required underlayment shall conform to ASTM D 4869 or ASTM D6757.R905.16.4 Underlayment application.Underlayment shall be applied shingle fashion, parallel to and starting from the eave, lapped 2 inches (51 mm) and fastened sufficiently to hold in place.R905.16.4.1 Ice barrier.In areas where there has been a history of ice forming along the eaves causing a backup of water, as designated in Table R301.2(1), an ice barrier that consists of not less than two layers of underlayment cemented together or of a self-adhering polymer modified bitumen sheet shall be used in lieu of normal underlayment and extend from the lowest edges of all roof surfaces to a point not less than 24 inches (610 mm) inside the exterior wall line of the building.
 
 Exception: Detached accessory structures that contain no conditioned floor area.R905.16.4.2 Underlayment and high winds.Under-layment applied in areas subject to high winds [above 140 mph (63 m/s), in accordance with Figure R301.2(4)A] shall be applied with corrosion-resistant fasteners in accordance with the manufacturer’s installation instructions. Fasteners are to be applied along the overlap not farther apart than 36 inches (914 mm) on center.
 
@@ -22579,8 +22993,10 @@ ROOF INSULATION
 The use of above-deck thermal insulation shall be permitted provided such insulation is covered with an approved roof covering and complies with FM 4450 or UL 1256.
 
 
-### R906.2 Material standards.Above-deck thermal insulation board shall comply with the standards in Table R906.2.TABLE R906.2
+### R906.2 Material standards.
 
+
+Above-deck thermal insulation board shall comply with the standards in Table R906.2.TABLE R906.2
 
 MATERIAL STANDARDS FOR ROOF INSULATION
 
@@ -22633,8 +23049,10 @@ Rooftop-mounted photovoltaic panels and modules shall be listed and labeled in a
 
 REROOFING
 
-### R908.1 General.Materials and methods of application used for re-covering or replacing an existing roof covering shall comply with the requirements of Chapter 9.
+### R908.1 General.
 
+
+Materials and methods of application used for re-covering or replacing an existing roof covering shall comply with the requirements of Chapter 9.
 
 Exceptions:
 
@@ -22645,8 +23063,10 @@ Exceptions:
 The structural roof components shall be capable of supporting the roof covering system and the material and equipment loads that will be encountered during installation of the roof covering system.
 
 
-### R908.3 Roof replacement.Roof replacement shall include the removal of existing layers of roof coverings down to the roof deck.
+### R908.3 Roof replacement.
 
+
+Roof replacement shall include the removal of existing layers of roof coverings down to the roof deck.
 
 Exception: Where the existing roof assembly includes an ice barrier membrane that is adhered to the roof deck, the existing ice barrier membrane shall be permitted to remain in place and covered with an additional layer of ice barrier membrane in accordance with Section R905.R908.3.1 Roof re-cover.The installation of a new roof covering over an existing roof covering shall be permitted where any of the following conditions occur:
 
@@ -22839,8 +23259,10 @@ Masonry or concrete chimneys in Seismic Design Category D0, D1 or D2 shall be an
 Two 3/16-inch by 1-inch (5 mm by 25 mm) straps shall be embedded not less than 12 inches (305 mm) into the chimney. Straps shall be hooked around the outer bars and extend 6 inches (152 mm) beyond the bend. Each strap shall be fastened to not less than four floor ceiling or floor joists or rafters with two 1/2-inch (12.7 mm) bolts.
 
 
-### R1001.4.1.1 Cold-formed steel framing.Where cold-formed steel framing is used, the location where the 1/2-inch (12.7 mm) bolts are used to attach the straps to the framing shall be reinforced with not less than a 3-inch × 3-inch × 0.229-inch (76 mm × 76 mm × 5.8 mm) steel plate on top of the strap that is screwed to the framing with not fewer than seven No. 6 screws for each bolt.R1001.5 Firebox walls.
+### R1001.4.1.1 Cold-formed steel framing.
 
+
+Where cold-formed steel framing is used, the location where the 1/2-inch (12.7 mm) bolts are used to attach the straps to the framing shall be reinforced with not less than a 3-inch × 3-inch × 0.229-inch (76 mm × 76 mm × 5.8 mm) steel plate on top of the strap that is screwed to the framing with not fewer than seven No. 6 screws for each bolt.R1001.5 Firebox walls.
 
 Masonry fireboxes shall be constructed of solid masonry units, hollow masonry units grouted solid, stone or concrete. Where a lining of firebrick not less than 2 inches (51 mm) thick or other approved lining is provided, the minimum thickness of back and sidewalls shall each be 8 inches (203 mm) of solid masonry, including the lining. The width of joints between firebricks shall not be greater than 1/4 inch (6.4 mm). Where a lining is not provided, the total minimum thickness of back and side walls shall be 10 inches (254 mm) of solid masonry. Firebrick shall conform to ASTM C 27 or C 1261 and shall be laid with medium duty refractory mortar conforming to ASTM C 199.
 
@@ -22909,8 +23331,10 @@ Exception: Where the bottom of the firebox opening is raised not less than 8 inc
 Hearth extensions shall extend not less than 16 inches (406 mm) in front of and not less than 8 inches (203 mm) beyond each side of the fireplace opening. Where the fireplace opening is 6 square feet (0.6 m2) or larger, the hearth extension shall extend not less than 20 inches (508 mm) in front of and not less than 12 inches (305 mm) beyond each side of the fireplace opening.
 
 
-### R1001.11 Fireplace clearance.Wood beams, joists, studs and other combustible material shall have a clearance of not less than 2 inches (51 mm) from the front faces and sides of masonry fireplaces and not less than 4 inches (102 mm) from the back faces of masonry fireplaces. The airspace shall not be filled, except to provide fireblocking in accordance with Section R1001.12.
+### R1001.11 Fireplace clearance.
 
+
+Wood beams, joists, studs and other combustible material shall have a clearance of not less than 2 inches (51 mm) from the front faces and sides of masonry fireplaces and not less than 4 inches (102 mm) from the back faces of masonry fireplaces. The airspace shall not be filled, except to provide fireblocking in accordance with Section R1001.12.
 
 Exceptions:
 
@@ -22943,8 +23367,10 @@ MASONRY HEATERS
 A masonry heater is a heating appliance constructed of concrete or solid masonry, hereinafter referred to as masonry, that is designed to absorb and store heat from a solid-fuel fire built in the firebox by routing the exhaust gases through internal heat exchange channels in which the flow path downstream of the firebox includes flow in a horizontal or downward direction before entering the chimney and that delivers heat by radiation from the masonry surface of the heater.
 
 
-### R1002.2 Installation.Masonry heaters shall be installed in accordance with this section and comply with one of the following:
+### R1002.2 Installation.
 
+
+Masonry heaters shall be installed in accordance with this section and comply with one of the following:
 
 1.	Masonry heaters shall comply with the requirements of ASTM E 1602.
 
@@ -22959,8 +23385,10 @@ The firebox floor of a masonry heater shall be a minimum thickness of 4 inches (
 In Seismic Design Categories D0, D1 and D2, masonry heaters shall be anchored to the masonry foundation in accordance with Section R1003.3. Seismic reinforcing shall not be required within the body of a masonry heater whose height is equal to or less than 3.5 times its body width and where the masonry chimney serving the heater is not supported by the body of the heater. Where the masonry chimney shares a common wall with the facing of the masonry heater, the chimney portion of the structure shall be reinforced in accordance with Section R1003.
 
 
-### R1002.5 Masonry heater clearance.Combustible materials shall not be placed within 36 inches (914 mm) of the outside surface of a masonry heater in accordance with NFPA 211 Section 8-7 (clearances for solid-fuel-burning appliances), and the required space between the heater and combustible material shall be fully vented to permit the free flow of air around all heater surfaces.
+### R1002.5 Masonry heater clearance.
 
+
+Combustible materials shall not be placed within 36 inches (914 mm) of the outside surface of a masonry heater in accordance with NFPA 211 Section 8-7 (clearances for solid-fuel-burning appliances), and the required space between the heater and combustible material shall be fully vented to permit the free flow of air around all heater surfaces.
 
 Exceptions:
 
@@ -23013,8 +23441,10 @@ Masonry and concrete chimneys and foundations in Seismic Design Category D0, D1 
 Two 3/16-inch by 1-inch (5 mm by 25 mm) straps shall be embedded not less than 12 inches (305 mm) into the chimney. Straps shall be hooked around the outer bars and extend 6 inches (152 mm) beyond the bend. Each strap shall be fastened to not less than four floor joists with two 1/2-inch (12.7 mm) bolts.
 
 
-### R1003.4.1.1 Cold-formed steel framing.Where cold-formed steel framing is used, the location where the 1/2-inch (12.7 mm) bolts are used to attach the straps to the framing shall be reinforced with not less than a 3-inch × 3-inch × 0.229-inch (76 mm × 76 mm × 5.8 mm) steel plate on top of a strap that is screwed to the framing with not fewer than seven No. 6 screws for each bolt.R1003.5 Corbeling.
+### R1003.4.1.1 Cold-formed steel framing.
 
+
+Where cold-formed steel framing is used, the location where the 1/2-inch (12.7 mm) bolts are used to attach the straps to the framing shall be reinforced with not less than a 3-inch × 3-inch × 0.229-inch (76 mm × 76 mm × 5.8 mm) steel plate on top of a strap that is screwed to the framing with not fewer than seven No. 6 screws for each bolt.R1003.5 Corbeling.
 
 Masonry chimneys shall not be corbeled more than one-half of the chimney’s wall thickness from a wall or foundation, nor shall a chimney be corbeled from a wall or foundation that is less than 12 inches (305 mm) thick unless it projects equally on each side of the wall, except that on the second story of a two-story dwelling, corbeling of chimneys on the exterior of the enclosing walls may equal the wall thickness. The projection of a single course shall not exceed one-half the unit height or one-third of the unit bed depth, whichever is less.
 
@@ -23347,8 +23777,10 @@ Decorative shrouds shall not be installed at the termination of chimneys for fac
 An unvented gas log heater shall not be installed in a factory-built fireplace unless the fireplace system has been specifically tested, listed and labeled for such use in accordance with UL 127.
 
 
-### R1004.5 Gasketed fireplace doors.A gasketed fireplace door shall not be installed on a factory-built fireplace except where the fireplace system has been specifically tested, listed and labeled for such use in accordance with UL 127.SECTION R1005
+### R1004.5 Gasketed fireplace doors.
 
+
+A gasketed fireplace door shall not be installed on a factory-built fireplace except where the fireplace system has been specifically tested, listed and labeled for such use in accordance with UL 127.SECTION R1005
 FACTORY-BUILT CHIMNEYS
 
 ### R1005.1 Listing.
@@ -23419,8 +23851,10 @@ Exterior combustion air ducts for factory-built fireplaces shall be a listed com
 Listed combustion air ducts for masonry fireplaces shall be installed in accordance with the terms of their listing and the manufacturer’s instructions.
 
 
-### R1006.2 Exterior air intake.The exterior air intake shall be capable of supplying all combustion air from the exterior of the dwelling or from spaces within the dwelling ventilated with outdoor air such as nonmechanically ventilated crawl or attic spaces. The exterior air intake shall not be located within the garage or basement of the dwelling. The exterior air intake, for other than listed factory-built fireplaces, shall not be located at an elevation higher than the firebox. The exterior air intake shall be covered with a corrosion-resistant screen of 1/4-inch (6.4 mm) mesh.R1006.3 Clearance.
+### R1006.2 Exterior air intake.
 
+
+The exterior air intake shall be capable of supplying all combustion air from the exterior of the dwelling or from spaces within the dwelling ventilated with outdoor air such as nonmechanically ventilated crawl or attic spaces. The exterior air intake shall not be located within the garage or basement of the dwelling. The exterior air intake, for other than listed factory-built fireplaces, shall not be located at an elevation higher than the firebox. The exterior air intake shall be covered with a corrosion-resistant screen of 1/4-inch (6.4 mm) mesh.R1006.3 Clearance.
 
 Unlisted combustion air ducts shall be installed with a minimum 1-inch (25 mm) clearance to combustibles for all parts of the duct within 5 feet (1524 mm) of the duct outlet.
 
@@ -23431,8 +23865,10 @@ Unlisted combustion air ducts shall be installed with a minimum 1-inch (25 mm) c
 The combustion air passageway shall be not less than 6 square inches (3870 mm2) and not more than 55 square inches (0.035 m2), except that combustion air systems for listed fireplaces shall be constructed in accordance with the fireplace manufacturer’s instructions.
 
 
-### R1006.5 Outlet.The exterior air outlet shall be located in the back or side of the firebox chamber or shall be located outside of the firebox, at the level of the hearth and not greater than 24 inches (610 mm) from the firebox opening. The outlet shall be closable and designed to prevent burning material from dropping into concealed combustible spaces.
+### R1006.5 Outlet.
 
+
+The exterior air outlet shall be located in the back or side of the firebox chamber or shall be located outside of the firebox, at the level of the hearth and not greater than 24 inches (610 mm) from the firebox opening. The outlet shall be closable and designed to prevent burning material from dropping into concealed combustible spaces.
 
 ---
 
@@ -46892,4 +47328,4 @@ R308.6.9.1R609.3.1
 This document contains the complete 2015 International Residential Code as adopted by Cochise County.
 See Resolution 21-15 for local amendment details.
 
-Document generated: 2025-11-17 04:48:32
+Document generated: 2025-11-17 16:09:18
