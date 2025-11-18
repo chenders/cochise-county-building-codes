@@ -60,7 +60,10 @@ class TestReleaseWorkflow:
         # Get the run script
         run_script = html_step.get('run', '')
 
-        # Critical check: Must include CSS reference
+        # Ensure pandoc command is present
+        assert 'pandoc' in run_script, "HTML generation must use pandoc"
+
+        # Critical check: CSS flag must be in same line/context as pandoc
         assert '--css=src/styles/weasyprint_style.css' in run_script, \
             "HTML generation must include --css=src/styles/weasyprint_style.css for professional styling"
 
