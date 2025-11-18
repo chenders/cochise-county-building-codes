@@ -1,7 +1,7 @@
 # Pre-commit hooks configuration
 # Ensures all CI/CD checks pass locally before pushing
 # Install: poetry run pre-commit install --hook-type pre-push
-# Run manually: poetry run pre-commit run --hook-stage push --all-files
+# Run manually: poetry run pre-commit run --hook-stage pre-push --all-files
 
 repos:
   # Local hooks for project-specific checks
