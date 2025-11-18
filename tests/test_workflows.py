@@ -92,20 +92,30 @@ class TestReleaseWorkflow:
             "PDF generation should use WeasyPrint"
 
     def test_release_workflow_installs_weasyprint(self, release_workflow):
-        """Release workflow should install WeasyPrint."""
+        """Release workflow should install WeasyPrint via pip.
+
+        Note: WeasyPrint is installed via pip (not Poetry) in the workflow
+        because it requires system dependencies that are installed separately.
+        """
         jobs = release_workflow.get('jobs', {})
         build_job = jobs.get('build-release', {})
         steps = build_job.get('steps', [])
 
-        # Check for WeasyPrint installation
-        install_found = False
+        # Find the Python dependencies installation step
+        install_step = None
         for step in steps:
-            run_script = step.get('run', '')
-            if 'weasyprint' in run_script.lower():
-                install_found = True
+            if step.get('name') == 'Install Python dependencies':
+                install_step = step
                 break
 
-        assert install_found, "Workflow should install WeasyPrint"
+        assert install_step is not None, \
+            "Install Python dependencies step not found in workflow"
+
+        run_script = install_step.get('run', '')
+
+        # Check that WeasyPrint is installed via pip (not Poetry)
+        assert 'pip install weasyprint' in run_script, \
+            "WeasyPrint must be installed via pip in the 'Install Python dependencies' step"
 
     def test_css_file_exists(self):
         """The CSS file referenced in workflow must exist."""
