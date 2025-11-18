@@ -23,7 +23,7 @@ Automated extraction and processing of 2015 International Building Codes with Co
 - ✅ **IBC (International Building Code)** - Full code + 21 local amendments
 - ✅ **IRC (International Residential Code)** - Full code + 20 local amendments
 - ✅ Professional PDF generation with complete styling
-- ✅ 118 automated tests passing
+- ✅ 137 automated tests passing
 
 **Planned (Adopted Codes):**
 

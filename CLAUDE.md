@@ -27,7 +27,7 @@ Pandoc + WeasyPrint → HTML and PDF documents
 ### Key Directories
 - `data/` - JSON files: extracted code sections, parsed amendments, validation reports
 - `scripts/` - 40+ Python processing scripts
-- `tests/` - pytest test modules (6 modules, ~35 tests)
+- `tests/` - pytest test modules (7 modules, ~137 tests)
 - `src/markdown/` - Source markdown documents
 - `src/styles/` - CSS for WeasyPrint PDF generation
 - `output/` - **Generated artifacts (gitignored)** - PDFs, HTML, markdown
@@ -81,6 +81,8 @@ Test modules cover:
 - Amendment application logic (`test_amendments.py`)
 - HTML tag integrity (`test_amendment_html_tags.py`)
 - ICC artifact cleanup (`test_clean_historical_prompts.py`, `test_breadcrumb_cleanup.py`)
+- PDF styling and CSS generation (`test_styling.py`)
+- GitHub workflow configuration (`test_workflows.py`) - Prevents regression of PDF styling issues
 
 ## Amendment Formatting Conventions
 
@@ -135,9 +137,11 @@ Test modules cover:
 
 ### Release (`release.yml`)
 - Triggers on version tags (`v*`)
-- Builds IRC/IBC PDFs and HTML
+- Builds IRC/IBC PDFs and HTML with professional CSS styling
+- **CRITICAL**: HTML generation MUST include `--css=src/styles/weasyprint_style.css --embed-resources`
 - Creates distribution ZIP with checksums
 - Publishes GitHub Release
+- **NOTE**: `test_workflows.py` validates CSS inclusion to prevent unstyled PDFs
 
 ### Docker (`docker.yml`)
 - Validates Dockerfile and docker-compose
@@ -152,6 +156,8 @@ playwright >= 1.56.0
 requests >= 2.32.5
 beautifulsoup4 >= 4.14.2
 markdown >= 3.10
+pytest >= 9.0.1
+pyyaml >= 6.0
 ```
 
 ### System Tools
@@ -193,7 +199,7 @@ python3 scripts/add_section_links.py output/Cochise_County_IRC_2015.md
 - 124 local amendments
 - 97.6% amendment validation match rate
 - ~3 MB typical PDF size
-- ~35 pytest tests across 6 modules
+- 137 pytest tests across 7 modules
 
 ## Code Review Checklist
 When reviewing changes:

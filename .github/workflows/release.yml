@@ -86,13 +86,15 @@ jobs:
 
       - name: Generate HTML documents
         run: |
-          echo "Generating HTML files..."
+          echo "Generating HTML files with professional styling..."
           for md_file in output/*.md; do
             if [ -f "$md_file" ]; then
               html_file="${md_file%.md}.html"
               echo "  Converting $md_file..."
               pandoc "$md_file" \
                 -o "$html_file" \
+                --css=src/styles/weasyprint_style.css \
+                --embed-resources \
                 --standalone \
                 --toc \
                 --toc-depth=3 \
