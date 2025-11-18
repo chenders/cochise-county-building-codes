@@ -60,7 +60,8 @@ class TestReleaseWorkflow:
 
         # Critical check: Must include CSS reference
         assert '--css=src/styles/weasyprint_style.css' in run_script, \
-            "HTML generation must include --css=src/styles/weasyprint_style.css for professional styling"
+            ("HTML generation must include --css=src/styles/weasyprint_style.css "
+             "for professional styling")
 
         # Critical check: Must embed resources
         assert '--embed-resources' in run_script, \
