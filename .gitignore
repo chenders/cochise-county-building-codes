@@ -44,13 +44,24 @@ env/
 *~
 .DS_Store
 
-# Extracted text files (can be regenerated)
+# Extracted text files and directories (can be regenerated)
 cochise-building-safety-codes.txt
 cochise-local-amendments.txt
+scripts/irc_chapters/
+scripts/ipc_chapters/
+scripts/imc_chapters/
+scripts/ifc_chapters/
+scripts/ifgc_chapters/
+scripts/iebc_chapters/
+scripts/nec_chapters/
+scripts/iecc_chapters/
+scripts/ispsc_chapters/
 
 # JSON progress/cache files
 extraction_progress.json
 ibc_extracted.json
+irc_extraction_progress.json
+*_extraction_progress.json
 
 # Playwright browsers
 .playwright/
