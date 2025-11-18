@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Tests for GitHub workflow configuration to ensure professional styling."""
 
-import os
+from pathlib import Path
 import pytest
 import yaml
 
@@ -12,18 +12,13 @@ class TestReleaseWorkflow:
     @pytest.fixture
     def release_workflow(self):
         """Load the release workflow YAML."""
-        workflow_path = os.path.join(
-            os.path.dirname(__file__), '..', '.github', 'workflows', 'release.yml'
-        )
-        with open(workflow_path, 'r', encoding='utf-8') as f:
-            return yaml.safe_load(f)
+        workflow_path = Path(__file__).parent.parent / '.github' / 'workflows' / 'release.yml'
+        return yaml.safe_load(workflow_path.read_text(encoding='utf-8'))
 
     def test_workflow_exists(self):
         """Release workflow file should exist."""
-        workflow_path = os.path.join(
-            os.path.dirname(__file__), '..', '.github', 'workflows', 'release.yml'
-        )
-        assert os.path.exists(workflow_path), "release.yml workflow not found"
+        workflow_path = Path(__file__).parent.parent / '.github' / 'workflows' / 'release.yml'
+        assert workflow_path.exists(), "release.yml workflow not found"
 
     def test_html_generation_includes_css(self, release_workflow):
         """HTML generation step must include CSS stylesheet for professional styling.
@@ -122,10 +117,8 @@ class TestReleaseWorkflow:
 
     def test_css_file_exists(self):
         """The CSS file referenced in workflow must exist."""
-        css_path = os.path.join(
-            os.path.dirname(__file__), '..', 'src', 'styles', 'weasyprint_style.css'
-        )
-        assert os.path.exists(css_path), \
+        css_path = Path(__file__).parent.parent / 'src' / 'styles' / 'weasyprint_style.css'
+        assert css_path.exists(), \
             "src/styles/weasyprint_style.css must exist for styling to work"
 
     def test_css_has_page_setup(self):
@@ -134,13 +127,10 @@ class TestReleaseWorkflow:
         Note: This test assumes the CSS file exists. File existence is
         validated by test_css_file_exists().
         """
-        css_path = os.path.join(
-            os.path.dirname(__file__), '..', 'src', 'styles', 'weasyprint_style.css'
-        )
+        css_path = Path(__file__).parent.parent / 'src' / 'styles' / 'weasyprint_style.css'
 
         # Read CSS file (will fail if file doesn't exist, which is correct)
-        with open(css_path, 'r', encoding='utf-8') as f:
-            css_content = f.read()
+        css_content = css_path.read_text(encoding='utf-8')
 
         # Check for essential @page elements
         assert '@page' in css_content, "CSS must include @page rule"
@@ -157,11 +147,8 @@ class TestBuildWorkflow:
 
     def test_build_workflow_exists(self):
         """Build workflow file should exist."""
-        workflow_path = os.path.join(
-            os.path.dirname(__file__), '..', '.github', 'workflows', 'build.yml'
-        )
+        workflow_path = Path(__file__).parent.parent / '.github' / 'workflows' / 'build.yml'
         # This test is optional - build.yml may or may not exist
-        if os.path.exists(workflow_path):
-            with open(workflow_path, 'r', encoding='utf-8') as f:
-                content = yaml.safe_load(f)
+        if workflow_path.exists():
+            content = yaml.safe_load(workflow_path.read_text(encoding='utf-8'))
             assert content is not None
