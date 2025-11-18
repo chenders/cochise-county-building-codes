@@ -6,14 +6,18 @@ authors = [
     {name = "Chris"}
 ]
 readme = "README.md"
-requires-python = "^3.14"
+requires-python = "^3.11"
 dependencies = [
     "playwright (>=1.56.0,<2.0.0)",
     "requests (>=2.32.5,<3.0.0)",
     "beautifulsoup4 (>=4.14.2,<5.0.0)",
-    "markdown (>=3.10,<4.0)"
+    "markdown (>=3.10,<4.0)",
+    "pytest (>=9.0.1,<10.0.0)"
 ]
 
+
+[tool.poetry]
+package-mode = false
 
 [build-system]
 requires = ["poetry-core>=2.0.0,<3.0.0"]
