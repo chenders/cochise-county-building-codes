@@ -16,8 +16,8 @@ This document provides detailed information for advanced users who want to under
 ### Required Software
 
 ```bash
-# Python 3.x
-python3 --version  # Should be 3.7 or later
+# Python 3.10+
+python3 --version  # Should be 3.10 or later
 
 # Pandoc (document converter)
 brew install pandoc  # macOS
