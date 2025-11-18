@@ -126,23 +126,27 @@ class TestReleaseWorkflow:
             "src/styles/weasyprint_style.css must exist for styling to work"
 
     def test_css_has_page_setup(self):
-        """CSS must include @page rules for professional PDF layout."""
+        """CSS must include @page rules for professional PDF layout.
+
+        Note: This test assumes the CSS file exists. File existence is
+        validated by test_css_file_exists().
+        """
         css_path = os.path.join(
             os.path.dirname(__file__), '..', 'src', 'styles', 'weasyprint_style.css'
         )
 
-        if os.path.exists(css_path):
-            with open(css_path, 'r', encoding='utf-8') as f:
-                css_content = f.read()
+        # Read CSS file (will fail if file doesn't exist, which is correct)
+        with open(css_path, 'r', encoding='utf-8') as f:
+            css_content = f.read()
 
-            # Check for essential @page elements
-            assert '@page' in css_content, "CSS must include @page rule"
-            assert '@top-left' in css_content or '@top-right' in css_content, \
-                "CSS should include page headers"
-            assert '@bottom-left' in css_content or '@bottom-right' in css_content, \
-                "CSS should include page footers"
-            assert 'counter(page)' in css_content, \
-                "CSS should include page numbers"
+        # Check for essential @page elements
+        assert '@page' in css_content, "CSS must include @page rule"
+        assert '@top-left' in css_content or '@top-right' in css_content, \
+            "CSS should include page headers"
+        assert '@bottom-left' in css_content or '@bottom-right' in css_content, \
+            "CSS should include page footers"
+        assert 'counter(page)' in css_content, \
+            "CSS should include page numbers"
 
 
 class TestBuildWorkflow:
