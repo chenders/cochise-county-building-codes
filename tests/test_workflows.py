@@ -11,14 +11,20 @@ class TestReleaseWorkflow:
 
     @pytest.fixture
     def release_workflow(self):
-        """Load the release workflow YAML."""
+        """Load the release workflow YAML.
+
+        If the workflow file doesn't exist, this fixture will fail with
+        FileNotFoundError, which is sufficient validation.
+        """
         workflow_path = Path(__file__).parent.parent / '.github' / 'workflows' / 'release.yml'
         return yaml.safe_load(workflow_path.read_text(encoding='utf-8'))
 
-    def test_workflow_exists(self):
-        """Release workflow file should exist."""
-        workflow_path = Path(__file__).parent.parent / '.github' / 'workflows' / 'release.yml'
-        assert workflow_path.exists(), "release.yml workflow not found"
+    def test_workflow_structure(self, release_workflow):
+        """Release workflow should have valid structure."""
+        assert release_workflow is not None, "Failed to load release.yml workflow"
+        assert 'jobs' in release_workflow, "release.yml must define jobs"
+        assert 'build-release' in release_workflow['jobs'], \
+            "release.yml must have a 'build-release' job"
 
     def test_html_generation_includes_css(self, release_workflow):
         """HTML generation step must include CSS stylesheet for professional styling.
